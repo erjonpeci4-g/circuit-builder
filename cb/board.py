@@ -72,7 +72,7 @@ def place(head, parts, rng):
         fp = load(FOOT.get(foot, foot))
         shape[ref] = {p.GetNumber(): (p.GetPosition().x / 1e6, p.GetPosition().y / 1e6) for p in fp.Pads()}
     x0, y0 = 8.0, 3.5
-    height = max(rows * SLOT[1], len(head[3]) * 2.54) + 2
+    height = max(rows * SLOT[1], len(head[3]) * 2.54) + 3
     slots = [(x0 + (c + 0.5) * SLOT[0], y0 + (r + 0.5) * SLOT[1] - 2.5 + 1) for r in range(rows) for c in range(cols)]
     where = list(range(len(slots)))
     rng.shuffle(where)

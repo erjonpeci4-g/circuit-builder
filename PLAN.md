@@ -26,3 +26,11 @@ Drawing circuits with language models is a busy field. This project is not the f
 8. **The graphics card is held only while the model writes.** Answers are stored, simulation happens afterwards.
 9. **Board.** Own placement (simulated annealing) and own two-layer router; KiCad is the judge. Up to 16 parts plus supply capacitors, one connector, no mounting holes.
 10. **Low voltage only.** Nothing was built or measured in hardware.
+
+## Steps
+- [x] Search for existing work, licences, both simulators, textbook check
+- [x] 36 requests with reference solutions, grader and its test
+- [x] Tuner, repair step, board layout (all 36 reference circuits laid out without rule errors), app page
+- [ ] Compare the two models on practice, fix settings, sealed test once
+- [ ] Ready designs, app library, cross-check with Xyce 7.10
+- [ ] Documents, handoff, zip test
