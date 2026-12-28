@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use an inverting summing amplifier with two resistors equal. Gain = 1 / (1 + R2 / R1).\n```\nR1 in p 10k\nR2 in2 p 10k\nU1 p m out OPAMP\n```"}

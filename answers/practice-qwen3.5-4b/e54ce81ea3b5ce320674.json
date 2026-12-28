@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an inverting op-amp configuration where gain equals -Rf/Rin, requiring Rf = 10k and Rin = 1k to achieve -10V/V gain and 10k input resistance.\n```\nU1 in fb out OPAMP\nR1 in fb 1k\nR2 out fb 10k\n```"}

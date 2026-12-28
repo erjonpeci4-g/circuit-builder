@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "The op-amp in the inverting configuration with a gain of 2 shifts the signal by adding 1.5 V. A simple divider at the output reduces the range from 0 to 3 V to 0.4 to 2.6 V.\n```\nR1 vcc in 10k\nR2 in 0 10k\nR3 out 0 20k\nR4 out 0 10k\nU1 in out out OPAMP\n```"}

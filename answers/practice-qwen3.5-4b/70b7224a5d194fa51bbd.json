@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a high-pass filter with R=22k and C=0.33uF to attenuate low rumble below 100 Hz, and a low-pass filter with R=22k and C=0.33uF to attenuate high hiss above 10 kHz.\n```\nR1 in out 22k\nC1 in 0 0.33u\nR2 out out 22k\nC2 out 0 0.33u\n```"}

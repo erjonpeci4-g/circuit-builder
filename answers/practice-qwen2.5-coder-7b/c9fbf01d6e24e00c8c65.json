@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A resistor voltage divider provides the output: R1/(R1 + R2) = 3.3/5, so R2 = 1.7 R1. R1 draws at most 1mA from the supply: R1 = 5/1 mA = 5000 ohm.\n```\nR1 vcc out 5000\nR2 out 0 1.7*5000\n```"}

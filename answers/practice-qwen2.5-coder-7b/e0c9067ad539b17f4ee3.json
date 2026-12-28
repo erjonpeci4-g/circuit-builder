@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A 555 timer in astable mode with a 1 kHz frequency needs RC = 0.69 * T / 2, so R1 * C1 = 0.345 * 1s. The output voltage is about 2 * Vcc, so it swings 6 V.\n```\nR1 vcc p 10k\nR2 0 p 10k\nC1 vcc p 2.2n\nQ1 p b c NPN\nU1 p m out 555\nR3 m 0 100k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Two op-amp summing circuit. One inverting, one non-inverting. The output of each is added to the other through a resistor. The gain of each op-amp is 1 + R1 / R2, so R1 = R2 for unity gain.\n```\nR1 in p 10k\nR2 in2 p 10k\nU1 p m out1 OPAMP\nR3 out1 out 10k\nR4 in p 10k\nR5 in2 p 10k\nU2 p m out2 OPAMP\nR6 out2 out 10k\n```"}

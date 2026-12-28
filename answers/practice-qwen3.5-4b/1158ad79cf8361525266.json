@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an NPN transistor as a switch with a resistor divider to set the base threshold at 1.5 V. The divider ratio must be 1.5 V when the input is 1.5 V, so R1/R2 = 2/1.\n```\nR1 in b 5k\nR2 vcc b 2.5k\nQ1 b e out NPN\nR3 out 0 10k\n```"}

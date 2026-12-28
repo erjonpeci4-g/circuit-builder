@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "R1 vcc out 10k resistor sets the reference voltage using the voltage divider formula Vout = Vcc * (R2 / (R1 + R2)).\nU1 vcc out 0 op-amp with R1 feedback maintains the precise 3.3 V output despite the load variation.\n\n```text\nR1 vcc out 10k resistor\nU1 vcc out 0 op-amp\n```"}

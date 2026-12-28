@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an op-amp comparator with a reference voltage set to 1.5 V using a voltage divider from the 5 V supply to the negative input. Connect the input signal to the positive input and drive the output through a transistor to switch the load fully on or off.\n```\nR1 vcc n 10k\nR2 n 0 10k\nU1 p n m OPAMP\nD1 m out 1N4148\nR3 out in 1k\n```"}

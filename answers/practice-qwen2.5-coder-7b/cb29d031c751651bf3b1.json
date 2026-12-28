@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "The signal goes to the + input. Gain = 1 + Rf / Rg, so Rf / Rg must be 9. Rf = 10k and Rg = 1k go from the output to the - input. A diode in parallel with Rg flips the signal.\n```\nU1 in fb out OPAMP\nR1 vcc fb 5k\nR2 fb out 10k\nR3 fb 0 1k\nD1 fb 0 1N4148\n```"}

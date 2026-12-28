@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A capacitor charged through a resistor follows the input voltage, so use a capacitor to filter out the 1 kHz tone. A low-pass filter with a cutoff frequency of 1 kHz can be achieved with a resistor of 1k and a capacitor of 0.1u.\n```\nR1 in out 1k\nC1 out 0 0.1u\n```"}

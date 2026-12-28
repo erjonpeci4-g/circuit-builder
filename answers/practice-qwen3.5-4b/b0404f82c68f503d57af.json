@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To ensure exactly 10 mA flows through the LED regardless of voltage drops, use a transistor to source the current directly from the supply. The emitter resistor sets the current via Ohm's Law: $R = (V_{cc} - V_{LED}) / I \\approx (5 - 2) / 0.01 = 300 \\Omega$.\n```\nR1 vcc ledk 300\nQ1 vcc out e NPN\n```"}

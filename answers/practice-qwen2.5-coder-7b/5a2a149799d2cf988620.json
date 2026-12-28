@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "An op-amp with a non-inverting configuration, where the gain is adjusted by a current-to-voltage converter (R1 and R2).\n```\nR1 vcc out 1k\nR2 vcc 0 10k\nU1 in 0 out OPAMP\n```"}

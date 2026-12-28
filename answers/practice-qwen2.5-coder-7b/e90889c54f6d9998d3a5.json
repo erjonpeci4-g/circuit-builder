@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "R1 and R2 form a voltage divider that outputs -1 V for 10 \u00b5A. R3 scales the current to the voltage range.\n```\nR1 in vee 10k\nR2 vee 0 10k\nR3 in out 1k\n```"}

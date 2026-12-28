@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The signal goes to the + input. A capacitor at the - input filters low frequencies; a resistor at the output amplifies high frequencies.\n```\nC1 in 0 1n\nR1 out 0 1k\nU1 in fb out OPAMP\nR2 fb 0 10k\n```"}

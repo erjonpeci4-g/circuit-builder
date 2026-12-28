@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp in a voltage follower configuration with unity gain to copy the signal. The feedback resistor from output to the negative input ensures the output follows the input voltage.\n```\nU1 in out OPAMP\nR1 out 0 10k\n```"}

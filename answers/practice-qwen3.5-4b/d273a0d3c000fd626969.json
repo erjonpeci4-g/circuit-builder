@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use a common-emitter NPN transistor where the gain is roughly the collector resistor divided by the emitter resistor ($A_v \\approx -R_c/R_e$), setting $R_c=22k$ and $R_e=2k$ for a gain of -11.\n```\nQ1 in c e 0 NPN\nR1 c out 22k\nR2 e 0 2k\n```"}

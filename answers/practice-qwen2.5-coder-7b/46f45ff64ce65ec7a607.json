@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "The op-amp in non-inverting mode adds the offset voltage. With Vref = 1.5 V, we need a gain of 2. The divider R1/R2 = 2 gives R1 = 3k and R2 = 1.5k.\n```\nR1 vcc r 3k\nR2 r 0 1.5k\nU1 in r out OPAMP\n```"}

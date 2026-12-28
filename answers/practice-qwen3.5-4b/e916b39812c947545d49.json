@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "An astable multivibrator uses two transistors and a feedback network to generate a square wave with a frequency determined by the RC timing: $f \\approx 1 / (2 \\cdot R \\cdot C)$.\n```\nQ1 a 0 b NPN\nQ2 b 0 c NPN\nR1 a c 10k\nC1 a b 1u\nR2 b c 10k\n```"}

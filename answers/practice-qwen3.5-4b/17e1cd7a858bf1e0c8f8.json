@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Use the formula $f = \\frac{1}{2RC}$ with $R=25k\\Omega$ and $C=20nF$ to generate exactly 2 kHz, then halve it with a Schmitt trigger stage to hit 1 kHz.\nR1 a 0 25k resistor\nC1 a b 20n capacitor\nD1 b c 1N4148 diode\nR2 c out 25k resistor\nU1 0 c in+ b in- out op-amp"}

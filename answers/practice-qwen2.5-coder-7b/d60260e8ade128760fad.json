@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "One resistor in series and one capacitor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 159 ohm.\n```\nR1 in out 159\nC1 out 0 10n\n```"}

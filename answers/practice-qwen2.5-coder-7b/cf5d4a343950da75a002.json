@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "The signal goes to the base of a PNP transistor, which is then used as a current amplifier. R1 and R2 form a divider to set the base voltage. The output is taken across R3 and R4.\n```\nD1 in base 1N4148\nR1 base 0 1k\nR2 base 0 10k\nQ1 base 0 out PNP\nR3 out 0 10k\nR4 0 out 10k\n```"}

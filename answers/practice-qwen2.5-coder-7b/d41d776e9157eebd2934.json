@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "An op-amp in voltage follower mode can drive the load: R1 and R2 form a voltage divider to set the gain. \n```\nU1 vcc vee out OPAMP\nR1 vcc out 20k\nR2 out 0 40k\n```"}

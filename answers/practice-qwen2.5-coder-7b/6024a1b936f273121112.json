@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Two RC filters in series. The first filter's corner is f1 = 1 / (2 pi R1 C1), and the second's is f2 = 1 / (2 pi R2 C2). For f1 = 100 Hz, R1 = 10k, C1 = 100n. For f2 = 10 kHz, R2 = 1k, C2 = 1n.\n```\nR1 in out1 10k\nC1 out1 100n\nR2 out1 out 1k\nC2 out 0 1n\n```"}

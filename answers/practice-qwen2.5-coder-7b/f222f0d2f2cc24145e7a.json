@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "For filtering AC signals, a low-pass RC filter is used. The time constant R C = 40 ms for 0.1 V ripple with a 3 V peak suggests C = 0.1 uF and R = 400 k ohms.\n```\nR1 in out 400k\nC1 out 0 0.1u\n```"}

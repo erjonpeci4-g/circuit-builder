@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an inverting op-amp configuration where the input resistor sets the input resistance to 10k and the feedback resistor sets the gain to 10. The gain formula for an inverting amplifier is |Av| = Rf / Rin, so Rf = 100k and Rin = 10k.\n```\nU1 in fb out OPAMP\nR1 in fb 10k\nR2 fb out 100k\n```"}

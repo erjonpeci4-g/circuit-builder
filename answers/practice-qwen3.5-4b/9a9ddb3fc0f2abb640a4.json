@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "An op-amp configured as a Schmitt trigger with positive feedback and an RC loop at the input will oscillate; the period is $T = 2RC \\ln(\\frac{1+\\beta}{1-\\beta})$ where $\\beta$ is the feedback ratio.\n```\nR1 in 0 10k\nC1 in out 1n\nU1 0 vcc out OPAMP\nR2 out in 5k\n```"}

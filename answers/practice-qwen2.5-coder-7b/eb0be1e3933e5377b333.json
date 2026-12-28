@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "For a steeper filter, a second stage can be added. The first stage uses a single RC filter, and the second stage is a voltage divider with an additional capacitor for steeper roll-off.\n```\nR1 in vcc 10k\nC1 vcc 1n\nR2 vcc vee 10k\nC2 vee 0 1n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A high-pass filter with a corner frequency of 1 kHz using a series capacitor and shunt resistor. The cutoff frequency is calculated as $f_c = 1 / (2\\pi RC)$, setting $R=5k\\Omega$ and $C=32nF$.\n```\nC1 in out 32n\nR1 out 0 5k\n```"}

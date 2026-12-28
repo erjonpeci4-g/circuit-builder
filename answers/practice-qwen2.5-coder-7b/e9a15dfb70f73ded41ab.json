@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Two resistors in series to the + input and two resistors in parallel from the output to ground. The gain is (R2 + R3) / R1.\n```\nR1 in p 10k\nR2 in2 p 10k\nR3 out 0 10k\nR4 out 0 10k\nU1 p m out OPAMP\n```"}

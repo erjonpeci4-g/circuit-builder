@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in out 10k resistor connects the input signal directly to the output.\nC1 out 0 1uF capacitor acts as a filter to smooth the AC signal into a DC level.\nThe combination creates a rectified and filtered output where the average voltage follows the input peak.\n```text\nR1 in out 10k\nC1 out 0 1uF\n```"}

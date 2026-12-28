@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "For a single op-amp to shift the signal, use a non-inverting configuration with two resistors. The ratio of these resistors determines the shift amount.\n```\nR1 vcc out 1k\nR2 out 0 1k\nR3 in out 2k\nR4 out 0 2k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A low-pass filter averages the signal. With a 1000 ohm resistor and 100 nF capacitor, the time constant is 100 ms, which is much longer than the 40 ms required.\n```\nR1 in out 1k\nC1 out 0 100n\n```"}

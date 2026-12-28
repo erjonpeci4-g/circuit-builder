@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a high-pass filter to remove rumble below 100 Hz and a low-pass filter to cut hiss above 10 kHz. The high-pass corner is f_h = 1 / (2 * pi * R_h * C_h) and the low-pass corner is f_l = 1 / (2 * pi * R_l * C_l).\n```\nC1 in out 0.1u\nR1 out 0 1.6k\nR2 in 0 33k\nC2 in out 0.1u\n```"}

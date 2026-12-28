@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "A 555 timer is an astable multivibrator with a square wave output at its trigger pin. By setting R1 = 10k and C1 = 0.1u, it oscillates at 1 kHz: f = 1.44 / (R1 * C1).\n```\nR1 vcc p 10k\nR2 vcc p 10k\nC1 vcc gnd 0.1u\nU1 vcc gnd out 555\n```"}

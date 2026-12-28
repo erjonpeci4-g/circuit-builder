@@ -1,0 +1,1 @@
+{"seed": 103, "answer": "The first circuit's phase is off because the feedback resistor (R2) is too low. The second circuit's phase is off because the feedback resistor (R3) is too low. Increase R2 or R3 to shift the phase to the desired range."}

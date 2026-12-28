@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "An inverting op-amp configuration gives a gain of -Rf/Rin, so setting Rf=10k and Rin=1k yields -10 gain and 10k input resistance. The negative sign ensures the signal is inverted while meeting the specified voltage gain magnitude.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 10k\n```"}

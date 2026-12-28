@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a series resistor to drop the voltage: $R = (V_{supply} - V_{LED}) / I_{LED} \\approx (5 - 2) / 0.01 = 300$ ohms.\n```\nR1 vcc out 300\n```"}

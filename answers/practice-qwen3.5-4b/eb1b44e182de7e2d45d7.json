@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an RC timing circuit where the output voltage follows $V(t) = V_{cc}(1 - e^{-t/RC})$, solving for $RC$ with $2.5 = 5(1 - e^{-0.01/RC})$ yields $RC \\approx 0.004$ seconds.\n```\nR1 in out 40k\nC1 out 0 100n\n```"}

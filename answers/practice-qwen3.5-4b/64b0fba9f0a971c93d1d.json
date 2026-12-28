@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "R1 in out 10k and R2 in2 out 10k form a summing amplifier where Vout = -Vref*(Vin+Vin2)/Rf, achieving equal gain and potential inversion.\nThe formula Vout = -(Rf/Rin) * Vin ensures a gain magnitude of 1 (0 dB) when Rf equals Rin at 1 kHz.\n```\nR1 in out 10k\nR2 in2 out 10k\nU1 - - in out OPAMP\n```"}

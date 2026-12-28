@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use two stages of RC filters to achieve a steeper roll-off (second-order) while maintaining gain at low frequencies. The -3dB frequency for each stage is set to 1 kHz using the formula f = 1 / (2 * pi * R * C).\n```\nC1 in out1 10n\nR1 out1 out 16k\nC2 out out2 10n\nR2 out2 out 16k\n```"}

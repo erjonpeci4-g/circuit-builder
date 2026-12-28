@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A simple sine wave generator uses a transistor in a non-inverting configuration. The frequency is determined by the R C time constant and the feedback resistor.\n```\nC1 out 0 100n\nR1 vcc out 1k\nQ1 out 0 0 NPN\nR2 out vcc 1k\n```"}

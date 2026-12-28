@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A comparator switches the output transistor on or off when the input is above or below 1.5 V. The hysteresis is set with a resistor divider on the output.\n```\nR1 in 0 10k\nR2 out 0 1k\nR3 vcc out 10k\nU1 in - out 0 OPAMP\nQ1 out 0 vcc NPN\n```"}

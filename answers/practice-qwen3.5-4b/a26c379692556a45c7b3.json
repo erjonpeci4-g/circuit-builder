@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp comparator with a reference voltage set to 1.5 V using a voltage divider from the 5 V supply.\nThe output voltage is determined by the op-amp saturation: v_out \u2248 v_ref when v_in < v_ref, and v_out \u2248 vcc when v_in > v_ref.\n```\nR1 vcc p 10k\nR2 0 p 10k\nU1 p m out OPAMP\nR3 in m 1k\n```"}

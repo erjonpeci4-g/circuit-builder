@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To drive a high-impedance source, use a voltage follower with a high input impedance.\n```\nR1 in m 1M\nR2 m out 1k\nU1 0 m out OPAMP\n```"}

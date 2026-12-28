@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "An astable multivibrator with a timer capacitor C and a timer resistor R gives f = 1 / (2 * R * C * ln(2)). With R = 1k and C = 50n, f = 1000 Hz, and the swing is 2 * Vcc = 10 V.\n```\nC1 vcc out 50n\nR1 out 0 1k\n```"}

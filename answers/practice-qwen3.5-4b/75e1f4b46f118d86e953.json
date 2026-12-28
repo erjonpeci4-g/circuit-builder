@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a Sallen-Key active high-pass filter with two capacitors and three resistors to achieve a second-order response (twice as steep). The cutoff frequency is f_c = 1 / (2 pi R C) and the Q factor determines the slope and peaking.\n```\nC1 in out 1n\nR1 in out 3.2k\nR2 out 0 3.2k\nC2 out 0 1n\n```"}

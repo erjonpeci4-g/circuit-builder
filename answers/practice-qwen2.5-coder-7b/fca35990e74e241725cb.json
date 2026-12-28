@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Rf = R1 || R2. Gain = 1 + Rf / Rg. R1 = 9.2k and R2 = 910 ohm, so Rf = 1k and Rg = 1k. A diode at the input inverts the signal.\n```\nR1 in 0 9.2k\nR2 in 0 910\nD1 in 0\nU1 in fb out OPAMP\nR3 fb 0 1k\nR4 out fb 1k\n```"}

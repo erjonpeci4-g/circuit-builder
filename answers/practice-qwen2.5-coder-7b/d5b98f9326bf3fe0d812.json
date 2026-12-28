@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A 500 ohm resistor and 200 uF capacitor delay 10 ms; the op-amp follows the input after the delay.\n```\nR1 in 0 500\nC1 0 out 200u\nU1 in out 0 OPAMP\n```"}

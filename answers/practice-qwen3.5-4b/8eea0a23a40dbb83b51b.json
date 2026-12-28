@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "An op-amp configured as a Schmitt trigger with positive feedback creates a relaxation oscillator. The oscillation frequency is determined by the RC timing constant: f \u2248 1 / (2 * R * C).\n```\nR1 vcc out 10k\nR2 out 0 10k\nC1 out 0 100n\nU1 0 vcc out OPAMP\n```"}

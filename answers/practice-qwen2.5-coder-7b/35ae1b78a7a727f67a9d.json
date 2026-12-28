@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "A comparator switches fully on when the input is above a threshold. For a threshold of 1.5 V, the voltage divider R1 / (R1 + R2) = 0.5, so R2 = R1.\n```\nR1 in out 3k\nR2 in vcc 3k\nD1 out 0 1N4148\n```"}

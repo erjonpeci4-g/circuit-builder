@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "The signal goes from the base to the - input. Rf = 10k goes from the collector to the - input and Rg = 100k (1k and 100k side by side) from the - input to ground.\n```\nQ1 in b e NPN\nR1 e 0 1k\nR2 b 10k\nR3 b 0 100k\n```"}

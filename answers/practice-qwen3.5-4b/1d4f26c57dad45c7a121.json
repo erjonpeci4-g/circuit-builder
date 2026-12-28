@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use an inverting op-amp configuration with a feedback resistor and an input resistor to achieve a gain of -10 and an input impedance of 10k.\nThe gain magnitude is set by |Rf/Rin| = 10, so with Rin = 10k, Rf must be 100k, while the phase inversion is inherent to the inverting topology.\n```\nU1 in 0 out OPAMP\nR1 in 0 10k\nR2 out 0 100k\n```"}

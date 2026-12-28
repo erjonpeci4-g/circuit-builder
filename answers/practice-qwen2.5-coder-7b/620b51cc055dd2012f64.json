@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A simple RC low-pass filter will smooth out the tone. For a 1 kHz signal, we need a time constant much longer than 1 ms. C = 100 uF and R = 500 k ohms.\n```\nR1 in out 500k\nC1 out 0 100u\n```"}

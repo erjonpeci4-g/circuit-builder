@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an active Sallen-Key high-pass filter to achieve a steeper roll-off.\nThe transfer function for a second-order filter is $H(s) = \\frac{s^2}{s^2 + s\\frac{\\omega_0}{Q} + \\omega_0^2}$.\n```\nR1 in 1 10k\nR2 1 out 10k\nR3 out 2 10k\nC1 0 out 1n\nC2 1 2 1n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Two inputs connect to the op-amp's inverting input via equal resistors, summing their currents to create an inverted sum.\n```\nR1 in m 10k\nR2 in2 m 10k\nU1 m n out OPAMP\nR3 out n 10k\n```"}

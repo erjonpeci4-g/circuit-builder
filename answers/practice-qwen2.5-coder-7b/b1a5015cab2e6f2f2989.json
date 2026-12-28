@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A comparator switches the output based on the input. The threshold is set with resistors connected to the inverting input.\n```\nR1 in p 10k\nR2 vcc p 10k\nU1 p m out COMP\n```"}

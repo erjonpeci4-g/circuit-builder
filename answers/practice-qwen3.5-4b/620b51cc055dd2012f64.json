@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a capacitor in series with the input to block the AC tone, then a diode and large capacitor to rectify and smooth the DC level. The ripple voltage is approximated by $V_{ripple} \\approx I / (f \\cdot C)$, where $f$ is the line frequency (50 Hz) and $I$ is the load current.\n```\nC1 in out 10u\nD1 in out 1N4148\nC2 out 0 1000u\nR1 in 0 1k\n```"}

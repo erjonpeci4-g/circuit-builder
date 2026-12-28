@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An NPN transistor acts as a switch with its base biased by a voltage divider from the +5V supply. The threshold is set by the ratio of the two divider resistors so that the base voltage crosses the ~0.7V turn-on point near 1.5V.\n```\nR1 in b 10k\nR2 vcc b 10k\nQ1 b e out NPN\n```"}

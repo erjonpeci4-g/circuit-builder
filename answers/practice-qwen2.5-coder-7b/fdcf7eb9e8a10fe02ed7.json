@@ -1,0 +1,1 @@
+{"seed": 100, "answer": "The problem with the second circuit is that the feedback resistor is too small, which causes the phase shift to be too high. To fix this, we can increase the value of the feedback resistor to 4.7k ohm.\n```\nU1 in fb out OPAMP\nR1 in 0 10k\nR2 fb 0 2k\nR3 fb out 4.7k\n```"}

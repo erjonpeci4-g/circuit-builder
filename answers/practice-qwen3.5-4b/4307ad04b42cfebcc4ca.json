@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a voltage divider with a high-value resistor to set the voltage while limiting supply current.\nThe output voltage is $V_{out} = V_{cc} \\times \\frac{R_2}{R_1 + R_2}$ and current is $I = \\frac{V_{cc}}{R_1 + R_2}$.\n```\nR1 vcc out 100k\nR2 out 0 2k\n```"}

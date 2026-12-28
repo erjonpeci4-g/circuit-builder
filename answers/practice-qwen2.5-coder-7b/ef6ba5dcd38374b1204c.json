@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "The signal goes to the + input. Gain = 1 + Rf / Rg, so Rf / Rg must be 9. Rf = 10k goes from the output to the - input and Rg = 1k ohm from the - input to ground. A resistor from the input to the - input makes the input look like 10k to whatever drives it.\n```\nU1 in fb out OPAMP\nR1 in fb 10k\nR2 fb 0 1k\nR3 fb 0 10k\n```"}

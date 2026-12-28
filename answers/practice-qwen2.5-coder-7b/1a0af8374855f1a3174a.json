@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "One capacitor in parallel with a resistor to ground. The corner is f = 1 / (2 pi R C). With R = 10k, C = 10n, f = 1 / (2 pi * 10k * 10n) = 15.9 kHz.\n```\nR1 in out 10k\nC1 out 0 10n\n```"}

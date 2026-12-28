@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A high-pass filter followed by a low-pass filter with a steeper slope. The first filter uses a capacitor and resistor to roll off above 1 kHz, and the second uses a capacitor and resistor to roll off below 1 kHz.\n```\nC1 in vee 10n\nR1 vee out 10k\n\nR2 out vcc 20k\nC2 out 0 5n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "One resistor in series and one capacitor to ground for the low-pass filter, and another for the high-pass filter. The low-pass corner is f = 1 / (2 pi R1 C1), and the high-pass corner is f = 1 / (2 pi R2 C2). With C1 = C2 = 1n, R1 = 10k, R2 = 1k.\n```\nR1 in mid 10k\nC1 mid 0 1n\nR2 mid out 1k\nC2 out 0 1n\n```"}

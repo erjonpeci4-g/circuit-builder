@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Two cross-coupled transistors with a resistor and capacitor form a relaxation oscillator where the timing constant determines the frequency: f \u2248 1/(2RC).\n```\nR1 out 0 10k\nQ1 out 0 in1 NPN\nQ2 out 0 in2 PNP\nC1 in1 in2 1u\n```"}

@@ -1,0 +1,1 @@
+{"seed": 202, "answer": "An astable multivibrator using an op-amp with a capacitor and two resistors generates a square wave where the frequency is $f \\approx 1 / (4 \\cdot R \\cdot C)$.\n```\nR1 out in 10k\nR2 in 0 10k\nC1 in 0 1uF\nU1 in m out OPAMP\n```"}

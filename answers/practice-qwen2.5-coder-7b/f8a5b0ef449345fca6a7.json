@@ -1,0 +1,1 @@
+{"seed": 103, "answer": "The problem with the first circuit is that the voltage at the non-inverting input of the op-amp is always at 2.5 V due to the parallel combination of R2 and R3. The second circuit has the same issue. Instead, use a comparator to directly compare the input to 1.5 V.\n\n```\nR1 in p 10k\nR2 vcc p 10k\nD1 vcc 0 1N4148\nD2 in 0 1N4148\nQ1 0 out e NPN\n```"}

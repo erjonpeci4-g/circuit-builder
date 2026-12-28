@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A simple passive high-pass filter removes low frequencies. The cutoff frequency is calculated as $f_c = 1 / (2 \\pi R C)$. Using $R = 10\\text{k}\\Omega$, we need $C = 1 / (2 \\pi \\cdot 10000 \\cdot 300) \\approx 53\\text{nF}$ to set the corner at 53 Hz, which effectively blocks 30 Hz while passing 300 Hz.\n```\nR1 in out 10k\nC1 in 0 53n\n```"}

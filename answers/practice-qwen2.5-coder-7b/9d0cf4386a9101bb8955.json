@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A first-order low-pass filter: one capacitor and one resistor in series. f = 1 / (2 pi R C).\n```\nC1 in out 10n\nR1 out 0 10k\n```"}

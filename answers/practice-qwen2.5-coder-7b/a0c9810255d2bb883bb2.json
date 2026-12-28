@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "In the common-emitter configuration, the gain is -Rc / Re = 20, so Rc = 100k and Re = 5k. The input impedance is about Rin = (R1 + R2) || Rb.\n```\nR1 vcc b 82k\nR2 b 0 11k\nR3 in b 10k\nR4 vcc b 100k\nR5 b 0 5k\nQ1 out b e NPN\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "An op-amp in a current-to-voltage converter. Gain = 10000 ohms / 10 microamps = 1,000,000.\n```\nU1 vcc vee out OPAMP\nR1 in vcc 10\nR2 vcc out 1000\n```"}

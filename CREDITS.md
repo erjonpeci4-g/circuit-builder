@@ -6,7 +6,7 @@
 | Xyce (second simulator), Sandia National Laboratories | https://xyce.sandia.gov, build by HDL Containers (`hdlc/xyce`, pinned by digest) | GPL-3.0 |
 | KiCad 10.0.9 (board rule check, export, picture) and its footprints | https://www.kicad.org, official container `kicad/kicad:10.0.9` | GPL-3.0; libraries CC-BY-SA 4.0 with the KiCad exception |
 | Part shapes in `docker/models3d` | KiCad packages3D, tag 10.0.9 | CC-BY-SA 4.0 with the KiCad exception |
-| Qwen2.5-Coder 7B Instruct (draws the circuits) | https://ollama.com/library/qwen2.5-coder | Apache-2.0 |
+| Qwen3.5 4B, 4-bit (draws the circuits) | https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF in the tests, https://ollama.com/library/qwen3.5 in the full set-up | Apache-2.0 |
 | elkjs 0.12.2 (places the symbols in the circuit diagram), `app/elk.bundled.js` | https://github.com/kieler/elkjs | EPL-2.0 or GPL-3.0-or-later |
 | Instrument Sans, `app/InstrumentSans.ttf` | https://github.com/Instrument/instrument-sans | OFL 1.1, text in `app/OFL.txt` |
 

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "First filter to boost the signal around 1 kHz, then a second filter to weaken the signals above and below 1 kHz.\n```\nC1 in b 10n\nR1 b out 10k\nC2 out 0 1n\nR2 out 0 10k\n```"}

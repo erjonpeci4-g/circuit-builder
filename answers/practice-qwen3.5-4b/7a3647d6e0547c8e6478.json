@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a common-emitter amplifier where the emitter resistor sets the bias and the collector resistor provides gain, with the input resistor setting the impedance.\nGain \u2248 Rc / (Re || Rin) and output voltage Vout = Vcc * (Rc / (Rc + Re)).\n```\nQ1 in c b e NPN\nR1 c 0 10k\nR2 b 0 1k\nR3 in b 10k\n```"}

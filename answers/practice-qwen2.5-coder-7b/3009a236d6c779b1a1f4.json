@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "The signal goes to the + input. Gain = 1 + Rf / Rg, so Rf / Rg must be 9. Rf = 9k goes from the output to the - input and Rg = 5k (1k and 4k side by side) from the - input to ground.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 9k\nR3 fb 0 4k\nR4 in 0 10k\n```"}

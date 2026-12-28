@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "I need a first-order high-pass filter at 1 kHz followed by a first-order low-pass filter at 4 kHz to achieve a 40 dB/decade roll-off. The cutoff frequencies are set by f = 1 / (2 * pi * R * C), requiring R \u2248 16k for the high-pass and R \u2248 4k for the low-pass with a 10nF capacitor.\n```\nR1 in x 16k\nC1 x 0 10n\nR2 out y 4k\nC2 y 0 10n\n```"}

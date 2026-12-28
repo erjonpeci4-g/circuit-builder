@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a Sallen-Key topology with two capacitors and two resistors to achieve a -40 dB/decade rolloff.\nThe component values are calculated using the standard Sallen-Key formulas: C1 = C2 = 10nF, R1 = R2 = 1 / (2 * pi * 1000 * 10n) \u2248 16k\u03a9.\n```\nC1 in n1 10n\nC2 n1 n2 10n\nR1 in n1 16k\nR2 n2 out 16k\nU1 n1 n2 out OPAMP\n```"}

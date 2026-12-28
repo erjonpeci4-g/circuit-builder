@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A passive high-pass filter with one resistor and one capacitor in series. The cutoff frequency is f_c = 1 / (2 * pi * R * C). Using R = 10k and C = 0.027uF yields a cutoff of roughly 589 Hz, which satisfies the requirement to remove rumble below 300 Hz while passing 5 kHz.\n```\nR1 in out 10k\nC1 in out 27n\n```"}

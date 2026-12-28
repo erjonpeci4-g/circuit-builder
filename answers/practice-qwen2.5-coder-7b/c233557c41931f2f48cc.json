@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "A comparator with a hysteresis resistor near the output ensures the transition is sharp. The resistor at the output limits the current.\n```\nR1 in vcc 10k\nR2 vcc out 1k\nD1 out vcc 1N4148\nQ1 out 0 vcc NPN\nR3 out 0 2k\n```"}

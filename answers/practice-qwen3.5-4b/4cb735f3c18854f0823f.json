@@ -1,0 +1,1 @@
+{"seed": 200, "answer": "An op-amp comparator with positive feedback and an RC timing network oscillates automatically when the input is removed.\nThe frequency is f \u2248 1 / (2 * R * C) * ln((1+Rf/Rg)/(1-Rf/Rg)), and the swing is roughly the supply rails (5 V - (-5 V) = 10 V).\n```\nR1 out 0 10k\nC1 out 0 1u\nU1 vcc vee out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a differential op-amp to measure the current and convert it to a voltage. A current-to-voltage converter with a gain of -100 is needed.\n```\nU1 vcc vee out in -in OPAMP\nR1 in -in 200k\nR2 vcc out 200k\n```"}

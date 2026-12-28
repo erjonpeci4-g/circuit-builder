@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "The op-amp adds 1.5 V to the input signal. For a gain of 2, R2 = 2 * R1.\n```\nR1 vcc vee out 25k\nR2 vcc 0 25k\nU1 in vee out OPAMP\n```"}

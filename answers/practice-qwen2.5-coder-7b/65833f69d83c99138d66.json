@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Add a second input to the + input of an op-amp, and connect a resistor between the two inputs. With equal resistors, the voltage at the + input averages the two inputs.\n```\nR1 in p m 10k\nR2 in2 p m 10k\nU1 p m out OPAMP\nR3 out 0 10k\n```"}

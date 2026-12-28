@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Non-inverting configuration with a feedback resistor: gain = 1 + Rf / Rin and the input looks like Rin, so Rin = 5k and Rf = 10k.\n```\nR1 in 0 5k\nR2 out 0 10k\nU1 0 out 0 OPAMP\n```"}

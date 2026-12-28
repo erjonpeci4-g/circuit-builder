@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "A low-pass filter can smooth the voltage. The time constant R C should be much larger than the period of the input signal (1 ms), so R = 100k and C = 100u.\n```\nR1 in out 100k\nC1 out 0 100u\n```"}

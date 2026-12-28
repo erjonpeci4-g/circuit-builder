@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "A comparator with a hysteresis resistor keeps the output from oscillating when the input passes the threshold.\n```\nR1 in p 10k\nR2 vcc p 20k\nR3 p out 1k\nU1 p m out OPAMP\n```"}

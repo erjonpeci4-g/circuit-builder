@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "The signal goes through Rin to the base and Rf returns from the collector to ground; the emitter is grounded. Gain = 1 + Rf / Rin and the output voltage is Rf * Vin / (Rin + Rf), so Rf / Rin = 10 and Rf * Vin / (Rin + Rf) = 5V. Rf = 10k and Rin = 1k.\n```\nR1 in b 1k\nR2 out c 10k\nQ1 b e c NPN\n```"}

@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The op-amp is in a non-inverting configuration, which cannot be inverted. A common emitter amplifier with a base resistor and a collector resistor will achieve the desired gain and inversion.\n```\nR1 in 0 10k\nR2 vcc b 10k\nR3 b 0 5.6k\nC1 in b 1u\nQ1 out b e NPN\nR4 vcc out 510\n```"}

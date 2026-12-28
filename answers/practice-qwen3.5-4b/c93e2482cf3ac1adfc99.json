@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 vcc out 500 ohm sets the series resistance to limit current using Ohm's law: I = (5V - V_led) / 500 ohm \u2248 10 mA.\nR2 out vcc 500 ohm provides a voltage divider to stabilize the op-amp feedback for the control loop.\n```text\nR1 vcc out 500 ohm\nR2 out vcc 500 ohm\nU1 vcc out 0 OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "An op-amp in a differential configuration can amplify the sensor current. R1 and R2 set the gain: (R2 / (R1 + R2)) * 0.02 A = \u00b11 V. R1 = 2.5k, R2 = 2.5k.\n```\nU1 in vee out OPAMP\nR1 in 0 2.5k\nR2 vee out 2.5k\n```"}

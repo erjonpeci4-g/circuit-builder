@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A series resistor limits current to 10 mA for 5 V. Vf = 2V for a red LED, so Vdrop = 5V - 2V = 3V. R = Vdrop / I = 3V / 10mA = 300 ohms.\n```\nR1 vcc out 300\n```"}

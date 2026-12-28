@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "One op-amp configured as a high-pass filter with a corner frequency at 1 kHz. The corner frequency is given by f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k.\n```\nU1 in out vcc vee\nR1 in 0 15.9k\nC1 0 out 10n\n```"}

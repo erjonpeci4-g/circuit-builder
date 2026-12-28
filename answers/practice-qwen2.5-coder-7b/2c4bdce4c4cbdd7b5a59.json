@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "To achieve a slow rise in output after a 5V input, we can use a simple RC circuit to delay the signal. The RC time constant should be around 10ms to meet the requirement of passing 2.5V between 9 and 11ms.\n\n```plaintext\nR1 a b 10k        resistor\nC1 a 0 100n       capacitor\n```"}

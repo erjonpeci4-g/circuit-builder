@@ -33,7 +33,7 @@ Two open models were compared on the 18 practice requests, one run each.
 | Model | Full loop | Picked |
 |---|---|---|
 | Qwen3.5 4B, 4-bit | 15 of 18 | yes |
-| Qwen2.5-Coder 7B, 4-bit | 14 of 18 at the very best (11 done, 4 missed, 3 open when this was decided) | no |
+| Qwen2.5-Coder 7B, 4-bit | 12 of 18 (decided when 15 were done, 11 of them right, so 14 at the very best) | no |
 
 One run on 18 requests does not prove that the smaller model is better. It was picked because it was not worse, answers about twice as fast and leaves room on a 6 GB card.
 

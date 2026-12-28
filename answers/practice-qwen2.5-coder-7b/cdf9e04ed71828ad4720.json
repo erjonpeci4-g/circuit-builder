@@ -1,0 +1,1 @@
+{"seed": 202, "answer": "The issue with the first circuit is that it doesn't switch fully on or off, while the second circuit uses a diode that limits the output. Instead, we can use a comparator to directly switch the output on or off based on the input.\n\n```\nR1 in p 10k\nR2 vcc p 10k\nR3 out 0 10k\nD1 vcc out 1N4148\n```"}

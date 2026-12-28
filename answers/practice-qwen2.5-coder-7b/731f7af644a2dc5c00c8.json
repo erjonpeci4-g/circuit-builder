@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use two resistors to mix the signals at the + input of an op-amp, and ground at the - input. The gain is 1 + R2 / R1.\n```\nR1 in p 10k\nR2 in2 p 10k\nU1 p m out OPAMP\n```"}

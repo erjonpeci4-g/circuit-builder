@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "The signal goes to the base of the transistor through a resistor, and the emitter to ground. The collector goes to the output and through a resistor to ground. The gain is the ratio of the collector resistor to the base resistor.\n```\nR1 in b 1k\nR2 b e 1k\nQ1 b e c NPN\nR3 c out 100k\n```"}

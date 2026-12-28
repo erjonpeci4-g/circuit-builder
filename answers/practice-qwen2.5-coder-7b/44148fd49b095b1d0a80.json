@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Two RC filters, one for low frequencies, one for high frequencies. The first filter has C1 = 100n, R1 = 1 / (2 pi * 300 * 100n) = 51.3k. The second filter has C2 = 10n, R2 = 1 / (2 pi * 5000 * 10n) = 318 ohm.\n```\nR1 in a 51.3k\nC1 a 0 100n\nR2 a out 318\nC2 out 0 10n\n```"}

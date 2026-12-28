@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "I need a low-pass filter to attenuate 10 kHz and a high-pass filter to attenuate 100 Hz. The corner frequency formula is f = 1 / (2 * pi * R * C). For 100 Hz with C=100n, R \u2248 15.9k; for 10 kHz with C=100n, R \u2248 1.59k.\n```\nR1 in out 1.6k\nC1 out 0 100n\nR2 in out 16k\nC2 in 0 100n\n```"}

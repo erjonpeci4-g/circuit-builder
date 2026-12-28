@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "One resistor in series and one capacitor to ground for the low-pass filter. The corner is f = 1 / (2 pi R C). With C = 100n, R = 1 / (2 pi * 1000 * 100n) = 15.9k.\n\nTo achieve the steeper roll-off, add an inductor in parallel with the capacitor.\n```\nR1 in vcc 16k\nC1 vcc out 100n\nL1 vcc out 100m\n```"}

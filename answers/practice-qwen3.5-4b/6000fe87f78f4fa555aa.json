@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a voltage divider with a large top resistor to drop voltage while keeping supply current low, then tap the output.\nThe divider ratio sets the voltage: $V_{out} = 5V \\times (R2 / (R1 + R2)) = 3.3V$.\n```\nR1 vcc mid 150k\nR2 mid out 100k\n```"}

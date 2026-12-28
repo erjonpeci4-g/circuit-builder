@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A resistor and a capacitor form a voltage divider. The resistor must be 3.16k ohm to get 3.3V at the output: R = (5 - 3.3) / 0.1mA = 17000 ohm. The capacitor must be at least 100nF to filter the ripple, but it won't draw more than 1mA from the supply.\n```\nR1 vcc out 17k\nC1 out 0 100n\n```"}

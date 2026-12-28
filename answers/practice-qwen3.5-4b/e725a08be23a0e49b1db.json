@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An inverting amplifier with a gain of -50V/A scales the current to voltage; using an input resistor of 50k\u03a9 creates a virtual ground at the inverting input, ensuring near-zero output current when no signal exists.\n```\nU1 in 0 out OPAMP\nR1 in 0 50k\n```"}

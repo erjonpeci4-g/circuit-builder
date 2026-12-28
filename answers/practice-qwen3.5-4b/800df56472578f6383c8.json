@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a voltage divider to set the base voltage to roughly 1.5 V so the transistor can sink the required current. The formula is $V_{base} = V_{led} + V_{be}$ and $R_{set} = (V_{vcc} - V_{base}) / I_{led}$.\n```\nR1 vcc in 1.5k\nR2 in 0 10k\nQ1 in in 0 NPN\n```"}

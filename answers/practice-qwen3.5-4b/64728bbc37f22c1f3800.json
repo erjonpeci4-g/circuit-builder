@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To make the output reach 2.5 V in exactly 10 ms with a 5 V step, use the RC time constant formula $\\tau = R \\cdot C = \\frac{V_{out}}{V_{in}} \\cdot t_{target}$.\nSubstituting the values gives $\\tau = \\frac{2.5}{5} \\cdot 10 \\text{ ms} = 5 \\text{ ms}$, so we need a 500k resistor and a 10nF capacitor.\n```\nR1 in out 500k\nC1 out 0 10n\n```"}

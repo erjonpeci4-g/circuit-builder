@@ -1,0 +1,1 @@
+{"seed": 200, "answer": "The issue is that the capacitor is not providing enough filtering to stabilize the output. We need a larger value for C1 to reduce ripple and a smaller value for R1 to allow the capacitor to charge more quickly. Let's try R1 = 1 meg and C1 = 10 uF.\n```\nR1 in out 1meg\nC1 out 0 10u\n```"}

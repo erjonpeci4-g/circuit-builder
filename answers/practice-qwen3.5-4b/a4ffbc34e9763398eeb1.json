@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an op-amp in a non-inverting configuration where gain is 1 + (Rf/Rin), setting Rin=1k and Rf=20k to achieve the required gain of 21.\n```\nR1 in m 1k\nR2 m out 20k\nU1 0 m out OPAMP\n```"}

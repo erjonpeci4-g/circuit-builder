@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Limiting current, Vf = 1.8 V for a red LED, so I = Vf / R. For 10 mA, R = 1.8 / 0.01 = 180 ohms.\n```\nR1 vcc ledk 180\n```"}

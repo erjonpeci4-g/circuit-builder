@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "An astable multivibrator using an NPN transistor and a capacitor charges through a resistor to switch the transistor on and off, creating oscillations: $f \\approx \\frac{1}{0.69 \\cdot R \\cdot C}$.\n```\nQ1 0 in 0 NPN\nR1 in vcc 10k\nC1 in 0 1u\n```"}

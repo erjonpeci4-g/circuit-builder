@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A resistor between the supply and output limits the current and divides the voltage.\n```\nR1 vcc out 1k\n```"}

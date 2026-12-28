@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The circuit inverts the input signal, but the output needs to be fully on or off. The op-amp must be configured as a comparator, not an inverting amplifier. A comparator has a threshold and switches output based on the input relative to this threshold.\n```\nR1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 out 0 1k\nR4 vcc 0 1k\n```"}

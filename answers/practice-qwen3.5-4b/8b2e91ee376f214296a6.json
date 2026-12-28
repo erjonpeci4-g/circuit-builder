@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Sum the two input signals with equal gain and sum them at the op-amp output. The total gain is 2 (6 dB), so set the non-inverting amplifier gain to 1.\n```\nR1 in p 10k\nR2 in2 p 10k\nU1 p m out OPAMP\nR3 vcc m 10k\nR4 out m 10k\n```"}

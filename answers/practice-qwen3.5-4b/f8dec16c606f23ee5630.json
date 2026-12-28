@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 vcc out 470 ohm resistor to limit current from 5V to the LED.\nI_LED = (V_cc - V_LED) / R1, assuming a red LED drop of ~2V.\n```text\nR1 vcc out 470 ohm resistor\nD1 out ledk 1N4148 diode\n```"}

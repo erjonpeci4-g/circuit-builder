@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in 0 10k connects input to ground\nC1 in out 100n forms a high-pass filter to block bass\nR2 out 0 1k and C2 out in 1uF create an active treble boost with gain G = 1 + R2/C2/(R1*C1*s)"}

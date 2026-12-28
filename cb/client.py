@@ -66,6 +66,8 @@ class Bench:
 def chat(messages, seed, temperature, url=None, model=None, tokens=900):
     body = {'messages': messages, 'seed': seed, 'temperature': temperature, 'top_p': 0.95, 'max_tokens': tokens,
             'model': model or os.environ.get('CB_MODEL', 'local'), 'chat_template_kwargs': {'enable_thinking': False}}
+    if body['model'] != 'local':  # Ollama has its own switch for answering without thinking first
+        body['reasoning_effort'] = 'none'
     req = urllib.request.Request((url or os.environ.get('CB_LLM', 'http://127.0.0.1:8053')) + '/v1/chat/completions',
                                  json.dumps(body).encode(), {'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=600) as r:

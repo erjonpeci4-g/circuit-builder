@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use an op-amp with a current-to-voltage converter.\n```\nU1 in vee out OPAMP\nR1 in vee 10k\nR2 vcc out 100\n```"}

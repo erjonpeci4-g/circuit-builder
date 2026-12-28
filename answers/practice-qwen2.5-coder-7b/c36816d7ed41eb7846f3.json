@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an RC delay to wait 10 ms. R C = 10 ms, so R = 100k and C = 100n.\n```\nR1 in 0 100k\nC1 in out 100n\n```"}

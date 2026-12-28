@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "A square wave requires a Schmitt trigger for feedback. The RC time constant should be about 500 us for 1 kHz: 100k * 1u = 0.1 s. The feedback resistor R1 should be 2/3 of R2 for a non-inverting configuration.\n```\nR1 vcc out 10k\nR2 out 0 20k\nC1 out m 1u\nU1 p m out OPAMP\n```"}

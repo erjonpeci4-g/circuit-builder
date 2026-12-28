@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The signal is split into two paths. The low-frequency path has a gain of 1, while the high-frequency path has a gain of 10. The two paths are added together at the output.\n```\nR1 in m 100k\nC1 m 0 10n\nR2 in fb 1k\nC2 fb 0 1n\nR3 fb 0 10k\nU1 fb out OPAMP\nU2 fb 0 out OPAMP\n```"}

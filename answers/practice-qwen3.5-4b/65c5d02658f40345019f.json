@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use an op-amp in a summing amplifier configuration with feedback and input resistors to set the gain to 1. The feedback resistor Rf equals the input resistors R1 and R2 (both 10k), ensuring a gain of 1 for both signals.\n```text\nU1 0 in + 0 op-amp\nR1 in + 10k 10k resistor\nR2 in2 + 10k 10k resistor\nRf out - 10k 10k resistor\n```"}

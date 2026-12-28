@@ -1,0 +1,1 @@
+{"seed": 201, "answer": "The capacitors are too small, and the resistors are too large, causing the output to oscillate rather than settle. A low-pass filter can help stabilize the output. Let's try a simple RC filter with a larger capacitor and a smaller resistor.\n```\nR1 in out 1k\nC1 out 0 1000u\n```"}

@@ -38,8 +38,8 @@ def model():
     if reachable('http://127.0.0.1:8053/health'):
         return 'http://127.0.0.1:8053', 'local'
     tags = reachable('http://127.0.0.1:11434/api/tags')
-    if tags and any(m['name'].startswith('qwen2.5-coder:7b') for m in json.loads(tags)['models']):
-        return 'http://127.0.0.1:11434', 'qwen2.5-coder:7b'
+    if tags and any(m['name'].startswith('qwen3.5:4b') for m in json.loads(tags)['models']):
+        return 'http://127.0.0.1:11434', 'qwen3.5:4b'
     return None
 
 

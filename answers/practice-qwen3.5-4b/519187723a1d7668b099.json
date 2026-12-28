@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "To achieve a non-inverting gain of 20 (approx 26 dB), we use the standard non-inverting op-amp formula $A_v = 1 + R_f/R_{in}$.\nWe set $R_{in}=10\\text{k}\\Omega$ and $R_f=190\\text{k}\\Omega$ to meet the gain requirements while maintaining stability with the existing 10k load.\n\n```text\nU1 in 0 out OPAMP\nR1 in 0 10k\nR2 out 0 190k\n```"}

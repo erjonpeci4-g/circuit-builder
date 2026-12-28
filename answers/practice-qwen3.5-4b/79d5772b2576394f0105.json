@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "An astable multivibrator uses a resistor and capacitor to set the oscillation frequency and the transistor to provide gain for a large swing.\nThe frequency is calculated as $f \\approx 1 / (RC \\ln 2)$ and the swing is approximately $2 \\times (V_{CC} - V_{EE})$.\n```\nR1 out 0 47k\nC1 out 0 0.1u\nQ1 0 out e NPN\n```"}

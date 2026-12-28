@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "The op-amp in a non-inverting configuration shifts the input by adding a constant voltage. The gain is (R2 + R3) / R3. To shift the signal from -1V to 0V to 1V to 2V, the gain should be 1.5. So, R2 / R3 = 1.5, R3 = 1k, R2 = 1.5k.\n```\nR1 vcc out 1.5k\nR2 vcc 0 1k\nR3 0 out 1k\nU1 in out 0 OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an inverting amplifier with a gain of 2.5 and an offset of 1.5 V. The non-inverting input is at 1.5 V, and the gain is determined by R1 and R2.\n```\nR1 in 0 1k\nR2 0 out 1k\nR3 in 0 1k\nR4 0 out 1k\nU1 in 0 out OPAMP\n```"}

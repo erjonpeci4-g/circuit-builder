@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A comparator is used to switch the output based on the input voltage. R1 and R2 set the threshold, and R3 and R4 control the output voltage swing.\n```\nR1 in p 5k\nR2 vcc p 5k\nU1 p m out OPAMP\nR3 out 0 10k\nR4 vcc out 10k\n```"}

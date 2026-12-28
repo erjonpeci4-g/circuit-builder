@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The signal goes through Rin to the + input and Rf returns from the output to the - input; the + input is grounded. Gain = Rf / Rin and the input looks like Rin, so Rin = 250 ohm and Rf = 5k.\n```\nR1 in + 250\nR2 + out 5k\nU1 vcc + out OPAMP\n```"}

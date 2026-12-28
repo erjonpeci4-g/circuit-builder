@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a comparator to switch the output based on the input voltage. R1 and R2 set the threshold.\n```\nR1 in - 10k\nR2 vcc - 10k\nC1 - out 0 1u\nD1 in 0 1N4148\nQ1 vcc 0 out NPN\n```"}

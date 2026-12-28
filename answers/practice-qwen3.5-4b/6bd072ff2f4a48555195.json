@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The op-amp is configured as a differential amplifier to scale the small input current to a larger negative voltage while rejecting the common-mode voltage at the input.\nFormula: V_out = (R2/R1) * (V_in - V_ref), where V_ref is set to 0V via a resistor divider from vee.\n```\nR1 in 0 1k\nR2 out 0 10k\nU1 0 vee out op-amp\n```"}

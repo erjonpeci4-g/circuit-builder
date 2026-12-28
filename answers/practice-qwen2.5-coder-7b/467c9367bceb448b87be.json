@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "A second-order bandstop filter can achieve this. The corner frequencies can be set using R1, R2, C1, and C2.\n```\nR1 in out 1k\nC1 out vee 1n\nR2 vcc vee 2k\nC2 vcc out 1n\n```"}

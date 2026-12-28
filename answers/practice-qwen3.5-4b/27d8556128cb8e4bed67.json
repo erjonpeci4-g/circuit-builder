@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a common-emitter amplifier where the collector load is the external 100k load, setting the gain roughly to 10 with a 10k base resistor. The formula for voltage gain in a common-emitter stage is approximately -Rc / Re, so with Rc = 100k and Re = 10k, the gain is -10.\n```\nR1 in b 10k\nQ1 b c e NPN\nR2 c 0 10k\n```"}

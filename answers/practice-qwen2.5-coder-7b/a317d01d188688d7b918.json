@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A low-pass filter smooths the signal, and a voltage follower follows the peak. Use a simple RC circuit for the filter, and a transistor to amplify the peak.\n```\nR1 in out 10k\nC1 out 0 1u\nQ1 out 0 0 NPN\n```"}

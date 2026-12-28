@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "A low-pass filter with a time constant of 1 ms will pass the signal but block the AC component, leaving only the DC offset.\n```\nR1 in out 1k\nC1 out 0 100n\n```"}

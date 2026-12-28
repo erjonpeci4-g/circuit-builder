@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A high-pass filter with a corner frequency of 1 kHz uses the formula $f = 1 / (2\\pi RC)$. Setting $R = 10k$ and $C = 16n$ yields the required cutoff while maintaining flat gain at lower frequencies.\n```\nC1 in out 16n\nR1 out 0 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The base current is too small, so the gain is too low. Increase the base-emitter resistor to allow more base current.\n```\nR1 in b 10k\nR2 b e 100\nR3 out c 10\nQ1 b e c NPN\nR99 vcc e 9k\nR4 out vcc 18k\n```"}

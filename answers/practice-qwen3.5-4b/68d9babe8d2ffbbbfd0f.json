@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "To attenuate low rumble and high hiss while maintaining unity gain at 1 kHz, I will use a multiple-feedback notch filter topology that creates a deep null at the cutoff frequency.\nThe cutoff frequency is determined by the formula $f_c = \\frac{1}{2\\pi RC}$.\n```text\nR1 in a 0 resistor\nC1 in 0 100nF\nR2 a out 1k\nR3 out 0 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Rin = R1 || R2. Gain = 1 + Rf / Rg, so Rf / Rg = 9. Rf = 10k and Rg = 1k. C1 is a high-pass filter for the bass and C2 is a low-pass filter for the treble. C1 and C2 are chosen so that the frequency response is as desired.\n```\nR1 in m 1k\nR2 in m 10k\nC1 m 0 100n\nC2 m out 10n\nR3 out m 10k\nU1 0 m out OPAMP\n```"}

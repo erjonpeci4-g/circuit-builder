@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "R1 and R2 form a voltage divider. R1 = (5 - 3.3) * 100k / 3.3 = 45.45k ohm.\n```\nR1 vcc out 45.45k\nR2 out 0 100k\n```"}

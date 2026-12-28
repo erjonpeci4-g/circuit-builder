@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in out 10k resistor sets a gain of roughly 4.5 to meet the voltage swing requirements.\nU1 in - out op-amp provides the switching gain needed to reach 4.5V from 1.5V input.\n```text\nR1 in out 10k resistor\nU1 in - out op-amp\n```"}

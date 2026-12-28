@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in out 1k resistor to set the initial gain\nC1 in out 1uF capacitor to create the high-pass filter corner frequency at 30 Hz using the formula fc = 1/(2\u03c0RC)\nR2 out out 10k resistor for feedback to stabilize the op-amp gain while maintaining the specified attenuation at 5 kHz"}

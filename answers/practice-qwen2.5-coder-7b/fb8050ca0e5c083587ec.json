@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "One capacitor and one resistor in series with feedback from output to inverting input to create a peaking filter.\n```\nC1 in out 1n\nR1 in out 2k\nR2 out 0 1k\nC2 out in 1n\n```"}

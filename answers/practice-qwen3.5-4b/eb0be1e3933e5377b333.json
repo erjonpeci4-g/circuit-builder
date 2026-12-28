@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Two cascaded RC stages create a steeper roll-off than a single stage. The cutoff for each stage is f = 1 / (2 * pi * R * C), set to 1 kHz with C=1n and R=15.9k.\n```\nC1 in v1 1n\nR1 v1 out 16k\nC2 out v2 1n\nR2 v2 0 16k\n```"}

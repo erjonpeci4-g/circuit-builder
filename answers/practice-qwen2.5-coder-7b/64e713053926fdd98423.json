@@ -1,0 +1,1 @@
+{"seed": 203, "answer": "The current through R1 and C1 charges the capacitor, but it's not enough to raise the output above ground. Using a diode and resistor in parallel with R1 can help.\n```\nR1 in out 10meg\nC1 out 0 100u\nD1 in out 1N4148\nR2 out 0 1k\n```"}

@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 URL = 'http://127.0.0.1:8043'
-SIM, KICAD, MODEL = 'circuit-builder-sim', 'kicad/kicad:10.0.9', 'qwen2.5-coder:7b'
+SIM, KICAD, MODEL = 'circuit-builder-sim', 'kicad/kicad:10.0.9', 'qwen3.5:4b'
 
 
 def up():
@@ -41,7 +41,7 @@ def full():
         steps.append(('the board program KiCad, about 0.8 GB', ['docker', 'pull', KICAD]))
     listed = subprocess.run(['ollama', 'list'], capture_output=True, text=True).stdout
     if MODEL not in listed:
-        steps.append(('the AI model, 4.7 GB', ['ollama', 'pull', MODEL]))
+        steps.append(('the AI model, 3.4 GB', ['ollama', 'pull', MODEL]))
     for what, command in steps:
         print(f'Getting {what} (only the first time)...', flush=True)
         subprocess.run(command, check=True)

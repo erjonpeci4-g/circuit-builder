@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A non-inverting amplifier with a gain of 20, Rf = 100k and Rin = 5k.\n```\nR1 in m 5k\nR2 m vcc 100k\nU1 0 m out OPAMP\n```"}

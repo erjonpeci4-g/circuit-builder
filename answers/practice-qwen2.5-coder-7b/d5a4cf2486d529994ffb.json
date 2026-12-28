@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Two resistors in series and two capacitors in parallel. The corner frequencies are f1 = 1 / (2 pi R1 C1) and f2 = 1 / (2 pi R2 C2). With R1 = 1k, C1 = 10n, R2 = 1k, C2 = 5n, f1 = 159 Hz and f2 = 632 Hz.\n```\nR1 in out 1k\nC1 out 0 10n\nR2 out 0 1k\nC2 out 0 5n\n```"}

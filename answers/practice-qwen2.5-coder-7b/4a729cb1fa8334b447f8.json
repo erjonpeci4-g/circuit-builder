@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "For a 1 kHz tone, a simple RC filter can smooth the signal. To ensure a steady positive voltage following peaks, a diode is needed. C charges through R to follow the peaks.\n```\nR1 in 0 1k\nC1 in out 10n\nD1 out 0\n```"}

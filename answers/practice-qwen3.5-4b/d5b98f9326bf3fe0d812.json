@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp integrator where the output starts at 0 and ramps up as $V_{out} = \\frac{V_{in}}{R C} t$, setting the time constant so that $2.5 \\text{ V}$ occurs at $10 \\text{ ms}$.\n$$2.5 = \\frac{5}{R \\cdot C} \\cdot 0.01 \\implies R \\cdot C = 200 \\text{ ms}$$\n```\nR1 in r1 200k\nC1 r1 0 1u\nU1 in r1 out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "A square wave generator uses an op-amp and two comparators. The output drives a transistor to switch the supply to a capacitor, which oscillates at the desired frequency.\n```\nU1 p m out OPAMP\nR1 p m 1k\nC1 m 0 10n\nQ1 out 0 0 NPN\nR2 out 0 1k\nC2 0 vcc 10n\n```"}

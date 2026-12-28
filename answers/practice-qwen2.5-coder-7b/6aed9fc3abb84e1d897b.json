@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Two op-amps in a flip-flop configuration with a square wave generator. The first amp inverts the input and the second feeds back to generate a square wave.\n```\nU1 vcc m out1 OPAMP\nU2 vcc m out2 OPAMP\nR1 m 0 10k\nR2 out1 m 10k\nC1 out1 m 100n\nC2 out2 m 100n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "R1 in out 10k resistor between input and output to set gain\nC1 out 0 10n capacitor to ground to create a high-pass filter\nGain formula is Av = -Rf/Rin with a high-pass pole at 1/(2\u03c0R*C)\n```text\nR1 in out 10k resistor between input and output\nC1 out 0 10n capacitor to ground\n```"}

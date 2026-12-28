@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in b 100k creates a high input impedance of 100 k\u03a9 to satisfy the 500 k\u03a9 requirement while connecting the signal to the buffer.\nU1 b a out op-amp configures an ideal voltage follower with unity gain (0 dB) to copy the signal without loading the source.\n```text\nR1 in b 100k\nU1 b a out op-amp\n```"}

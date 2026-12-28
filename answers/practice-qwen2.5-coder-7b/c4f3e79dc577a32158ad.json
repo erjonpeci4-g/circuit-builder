@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "A low-pass RC filter can average the signal. For a 1 kHz tone, the time constant R C should be much larger than 1 ms, so R = 100k and C = 100n.\n```\nR1 in out 100k\nC1 in out 100n\n```"}

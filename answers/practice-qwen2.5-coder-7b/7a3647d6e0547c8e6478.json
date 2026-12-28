@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "The signal goes through Rin to the base, and Rf goes from the collector to the output. Gain = -Rf / Rin and the output rests between vcc - 0.7 and vcc, so Rf must be about 90k and Rin about 9k.\n```\nR1 in b 9k\nR2 b out 90k\nQ1 b e c NPN\n```"}

@@ -1,0 +1,1 @@
+{"seed": 201, "answer": "The first circuit has the resistor from the output to the - input, which is correct for feedback. The second circuit does not have this resistor, so it does not provide the negative feedback necessary for the desired phase shift and gain. To correct this, add a resistor from the output to the - input in the second circuit."}

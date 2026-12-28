@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "A comparator switches an NPN transistor, which controls the load resistor. The comparator's threshold is set by the voltage divider R1 / (R1 + R2).\n```\nR1 in vcc 1k\nR2 vcc out 1k\nQ1 out 0 vcc NPN\nR3 0 out 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a high-pass active filter where the gain is low at low frequencies and rises to 10 at high frequencies. The gain formula for the high-frequency plateau is -Rf / Rin, and the cutoff is set by f_c = 1 / (2 * pi * Rin * C).\n```\nU1 in 0 out OPAMP\nR1 0 in 10k\nR2 in m 10k\nR3 m out 100k\nC1 in m 10n\n```"}

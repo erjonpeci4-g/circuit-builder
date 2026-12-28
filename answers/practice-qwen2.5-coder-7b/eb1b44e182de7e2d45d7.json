@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an RC delay to wait 10 ms, then a transistor to charge the load slowly. R C = 10ms: 10k * 100u = 10ms.\n```\nR1 in 0 10k\nC1 0 delay 100u\nQ1 delay out e NPN\n```"}

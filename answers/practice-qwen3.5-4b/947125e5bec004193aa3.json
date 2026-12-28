@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use a high-pass filter to cut rumble below 100 Hz with R=47k and C=100n, and a low-pass filter to cut hiss above 10 kHz with R=47k and C=100n. The high-pass corner is f = 1 / (2 pi R C) \u2248 34 Hz and the low-pass corner is f \u2248 34 Hz, creating a bandpass centered at 1 kHz.\n```\nR1 in 0 47k\nC1 in 0 100n\nR2 out 0 47k\nC2 out 0 100n\n```"}

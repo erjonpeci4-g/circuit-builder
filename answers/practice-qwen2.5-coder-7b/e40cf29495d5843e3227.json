@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A comparator switches the transistor on when the input is above a threshold. A voltage divider biases the comparator's inverting input.\n```\nR1 in p 2k\nR2 vcc p 4k\nC1 p 0 10u\nU1 p m out OPAMP\nQ1 out 0 vcc NPN\n```"}

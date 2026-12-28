@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The signal is copied with a voltage follower, which has a high input impedance and a low output impedance.\n```\nR1 in out 10k\nU1 0 out in OPAMP\n```"}

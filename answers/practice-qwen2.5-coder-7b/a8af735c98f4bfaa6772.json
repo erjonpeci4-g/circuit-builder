@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "The signal goes through Rin to the - input and Rf returns from the output; the + input is grounded. Gain = -Rf / Rin and the input looks like Rin, so Rin = 10k and Rf = 200k.\n```\nR1 in m 10k\nR2 m out 200k\nU1 0 m out OPAMP\n```"}

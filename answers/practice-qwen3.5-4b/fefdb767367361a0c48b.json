@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The circuit uses an NPN transistor with a voltage divider at the base to set the DC level and a resistor at the emitter to provide gain. Gain \u2248 Re / (Rb1 || Rb2) and the output voltage is Vout \u2248 Vcc - Ic*RL, so Re \u2248 2.5k and Rb1 || Rb2 \u2248 2.5k.\n```\nQ1 in m 0 NPN\nR1 m b 10k\nR2 b m 2.5k\nR3 m out 2.5k\n```"}

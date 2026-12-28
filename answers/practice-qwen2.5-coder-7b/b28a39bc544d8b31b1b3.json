@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "This circuit uses two op-amps to scale and shift the signal. The first op-amp scales the signal to 0 to 2V, and the second shifts it to 0.5 to 2.5V.\n```\nR1 vcc a 1k\nR2 vee a 1k\nR3 a out 2k\nR4 a 0 2k\nR5 out 0 1k\nU1 in a vcc OPAMP\nU2 a vcc vee OPAMP\n```"}

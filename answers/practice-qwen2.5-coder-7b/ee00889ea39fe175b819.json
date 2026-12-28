@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The circuit needs a common mode feedback to ensure stability and correct the offset. A non-inverting summing amplifier with feedback can achieve this. The feedback resistor should be adjusted to balance the input resistors.\n```\nR1 in p 10k\nR2 in2 p 10k\nR3 out 0 10k\nR4 out1 0 10k\nR5 out1 p 10k\nR6 in2 p 10k\nR7 out p 10k\n```"}

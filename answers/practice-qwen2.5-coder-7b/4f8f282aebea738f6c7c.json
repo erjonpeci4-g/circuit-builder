@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A diode shorts the base to the collector. The signal goes through Rin to the base. Gain = -Rf / Rin, so Rf = 10 * Rin = 10 * 1k = 10k. R1 from the collector to the supply and R2 from the collector to ground.\n```\nR1 in base 1k\nR2 base 0 10k\nD1 base 0 diode\nR3 collector 0 10k\nR4 collector 0 1k\n```"}

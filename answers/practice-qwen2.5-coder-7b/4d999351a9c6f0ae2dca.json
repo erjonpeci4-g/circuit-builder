@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The signal goes to the base through a resistor, the collector to the output, and the emitter to ground. Gain = 1 + R2 / R1, so R2 = 9k and R1 = 1k.\n```\nR1 in b 1k\nQ1 b e c NPN\nR2 c out 9k\n```"}

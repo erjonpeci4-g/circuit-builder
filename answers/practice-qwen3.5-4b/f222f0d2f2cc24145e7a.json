@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "This is a voltage doubler circuit that uses a diode and capacitor to generate a DC rail of roughly 2x the input peak. The formula for the peak output voltage is V_out \u2248 2 * V_peak, so 3V becomes 6V.\n```\nC1 in 0 1u\nD1 in 0 1N4148\nR1 out 0 1k\n```"}

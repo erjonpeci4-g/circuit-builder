@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "For a comparator, the output is high when the inverting input is higher than the non-inverting input. A single resistor and diode form a voltage reference.\n```\nR1 in p 10k\nD1 vcc p 1N4148\nU1 p m out OPAMP\n```"}

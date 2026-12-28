@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Two op-amps in series, the second inverting. The gain is (R2 / R1 + 1). With R2 / R1 = 1, the gain is 2.\n```\nR1 in m 1k\nU1 p m out OPAMP\nR2 in2 m 1k\nU2 p m out OPAMP\n```"}

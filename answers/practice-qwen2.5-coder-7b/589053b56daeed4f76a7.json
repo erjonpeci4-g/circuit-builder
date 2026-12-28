@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "An op-amp amplifier with a gain of -100: R1 = R2 = 10k; R3 = 100.\n```\nU1 vcc vee out opamp\nR1 vcc out 10k\nR2 vee out 10k\nR3 in out 100\n```"}

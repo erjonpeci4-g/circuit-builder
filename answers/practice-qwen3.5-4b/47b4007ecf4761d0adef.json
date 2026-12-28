@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Use a common-emitter NPN stage with a voltage divider bias to set the operating point and an emitter resistor for gain, where gain is approximately -Rc/re.\n```\nR1 in b 10k\nR2 b 0 20k\nR3 e b 1k\nR4 c b 10k\nR5 e 0 4.7k\nQ1 c b e NPN\n```"}

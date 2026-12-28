@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a voltage divider to set the base voltage and an emitter resistor to provide negative feedback stability while limiting current.\nThe voltage at the base is $V_b = 5 \\text{ V} \\times \\frac{R_2}{R_1+R_2}$ and the output is $V_{out} \\approx V_b - 0.7 \\text{ V}$.\n```\nR1 vcc b 10k\nR2 b 0 10k\nR3 b out 1k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 201, "answer": "An astable multivibrator using an NPN transistor and a capacitor charges and discharges to generate a square wave.\nThe frequency is set by $f \\approx \\frac{1}{0.69(R_1 + 2R_2)C}$ and the swing is the full supply rail-to-rail voltage of 10 V.\n```\nQ1 0 out 1 NPN\nR1 out in 100k\nR2 0 in 10k\nC1 out in 1u\n```"}

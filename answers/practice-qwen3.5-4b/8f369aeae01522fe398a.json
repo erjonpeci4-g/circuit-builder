@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The op-amp is configured as a difference amplifier where the sensor current creates a voltage at the non-inverting input relative to ground, scaled by a gain of 100, while the inverting input sets the negative output rail.\n```\nR1 in 0 2M\nR2 vee out 2M\nU1 0 vee out op-amp\nR3 in out 2k\n```"}

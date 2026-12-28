@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use a passive RC low-pass filter where the gain at frequency f is given by 20*log10(1/sqrt(1+(f/fc)^2)) with cutoff fc = 1/(2\u03c0RC).\n```text\nR1 in 0 10k\nC1 in out 1u\n```"}

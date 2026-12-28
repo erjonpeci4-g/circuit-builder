@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Place a resistor from vcc to out to set the current using Ohm's law: Vout = (Vcc - Vf) / R. With a 2V drop across the resistor for 10mA, R = 200 ohms.\n```\nR1 vcc out 200\n```"}

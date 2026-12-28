@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an inverting common-emitter stage where the input resistor sets the impedance and the collector resistor provides the gain. The gain formula is approximately $-R_c / R_{in}$, so with $R_c = 90k\\Omega$ and $R_{in} = 10k\\Omega$, the gain is $-9$ (approx 19 dB).\n```\nR1 in b 10k\nR2 c b 90k\nQ1 b c e NPN\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "One op-amp in a non-inverting configuration with a simple RC filter. The corner frequency is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k.\n```\nU1 p m out OPAMP\nR1 in p 16k\nC1 p m 10n\nR2 m 0 15.9k\n```"}

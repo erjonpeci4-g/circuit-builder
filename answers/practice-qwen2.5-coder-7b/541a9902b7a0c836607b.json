@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "The op-amp amplifies the signal: + input at 0.5 V, - input at 0 V. R1 and R2 form a 1:2 voltage divider, and R3 and R4 adjust the gain to 2.\n```\nR1 vcc in 10k\nR2 in 0 10k\nR3 vcc out 5k\nR4 out 0 20k\nU1 vee in out OPAMP\n```"}

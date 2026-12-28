@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An op-amp voltage follower copies the input voltage with unity gain while presenting high input impedance to the source. The output directly drives the 1k load without loading the source, satisfying the gain and input resistance requirements.\n```\nR1 in m 500k\nU1 m out out OPAMP\n```"}

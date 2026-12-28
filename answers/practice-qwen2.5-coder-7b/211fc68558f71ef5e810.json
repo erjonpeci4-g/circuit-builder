@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "One resistor and one capacitor in series between in and vcc. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k.\n```\nR1 in vcc 16k\nC1 in vee 10n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The signal goes through Rin to the base and Rf returns from the collector to ground; the emitter is grounded. Gain = 1 + Rf / Rin and the output rests between 3 and 7 V when Rf = 9k and Rin = 900 ohm.\n```\nR1 in b 900\nR2 b e 1k\nR3 out c 9k\nQ1 b e c NPN\n```"}

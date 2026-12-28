@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a non-inverting op-amp configuration with a gain of 2 and a DC offset of 1.5 V to shift the range correctly. The formula for the non-inverting gain is $V_{out} = V_{in} \\times (1 + \\frac{R_f}{R_1}) + V_{offset}$, where $R_f = R_1$ gives a gain of 2.\n```\nR1 vcc 0 24k\nR2 vee 0 24k\nR3 in v 20k\nR4 v 0 20k\nU1 v v out OPAMP\n```"}

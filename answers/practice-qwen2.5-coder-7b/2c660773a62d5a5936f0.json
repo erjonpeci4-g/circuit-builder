@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "One capacitor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 300 * 10n) = 5.3k.\n```\nC1 in 0 10n\n```"}

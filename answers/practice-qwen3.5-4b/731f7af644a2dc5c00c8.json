@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Two inputs drive the non-inverting inputs of an op-amp through equal resistors, creating a summing amplifier with unity gain.\n```\nR1 in p 10k\nR2 in2 m 10k\nR3 0 m 5k\nU1 m m out OPAMP\n```"}

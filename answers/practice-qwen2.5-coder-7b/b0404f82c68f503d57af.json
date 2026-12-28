@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A series resistor limits the current to 10 mA for 5 V. The safe resistor is R = V / I = 5 / 0.01 = 500 ohms.\n```\nR1 vcc out 500\n```"}

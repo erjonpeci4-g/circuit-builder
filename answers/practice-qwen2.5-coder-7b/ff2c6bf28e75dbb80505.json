@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a non-inverting amplifier to shift the signal. The gain is (R2 + R3) / R2 = 2. The mid-point of the output range is 1.5 V, so (R2 + R3) / R2 * -1V + 1.5 = 1.5, giving R2 = 1k and R3 = 2k.\n```\nR1 vcc in 1k\nR2 in out 2k\nR3 vee out 2k\n```"}

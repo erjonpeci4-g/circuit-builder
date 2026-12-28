@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a non-inverting op-amp with a gain of 2 to move the signal up to 0 to 2 V, then add a fixed 1.5 V to shift it to 1.5 to 3.5 V.\n```\nR1 vcc in 1k\nR2 in 0 2k\nR3 vcc out 1k\nR4 out 0 1k\nU1 in vcc out OPAMP\n```"}

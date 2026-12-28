@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "An inverting Schmitt trigger with positive feedback and a high gain op-amp swings rail-to-rail between +5 V and -5 V, satisfying the 6 V peak-to-peak requirement. The frequency is set by the RC time constant at the inputs: $f = 1 / (4 \\cdot R \\cdot C)$.\n```\nU1 p m out OPAMP\nR1 p 0 10k\nR2 out p 10k\nC1 p 0 0.1u\n```"}

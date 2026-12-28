@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A buffer with a voltage follower configuration. The gain is 1, and the input impedance is high.\n```\nR1 in m 1M\nR2 m out 1k\nU1 0 m out OPAMP\n```"}

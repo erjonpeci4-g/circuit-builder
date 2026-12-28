@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A simple RC filter will average the signal. Choose R and C such that the time constant is much longer than the period of the signal, ensuring the output follows the peak.\n```\nR1 in out 1k\nC1 out 0 100n\n```"}

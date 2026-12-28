@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Two op-amps: one for each input, and one to sum the two outputs. The summing amplifier has R2 / R1 = R4 / R3.\n```\nR1 in p 10k\nR2 vcc p 20k\nU1 p m out1 OPAMP\nR3 in2 p 10k\nR4 vcc p 20k\nU2 m n out2 OPAMP\nR5 out1 n out 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A simple sine wave oscillator with a transistor: collector and emitter form a switch; capacitor charges and discharges through the resistor and base current.\n```\nR1 vcc b 1k\nC1 b 0 100n\nQ1 b out vcc NPN\nR2 vcc b 10k\n```"}

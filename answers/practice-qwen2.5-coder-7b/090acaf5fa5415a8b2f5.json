@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A divider reduces the input to a small fraction of its value, and a buffer drives the load without loading the source.\n```\nR1 in m 100k\nR2 m out 1k\nU1 0 m out OPAMP\n```"}

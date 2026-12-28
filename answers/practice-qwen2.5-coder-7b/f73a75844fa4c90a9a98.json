@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The first capacitor is too large for the given time constant. The time constant of R1 and C1 should be about 40 ms. This gives R1 = 200k and C1 = 2u.\n```\nR1 in out 200k\nC1 out 0 2u\n```"}

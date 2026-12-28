@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The signal must be shifted up by 1.5 V and scaled up by a factor of 2.5. A voltage divider on the output gives the correct range.\n```\nR1 in out 4.7k\nR2 in 0 10k\nR3 out 0 5k\nR4 out 0 10k\nU1 in vee out OPAMP\n```"}

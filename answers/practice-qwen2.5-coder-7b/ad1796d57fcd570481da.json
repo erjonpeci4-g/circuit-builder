@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "The signal goes to the base and collector goes to the output. Gain = collector current / base current, so collector current must be 10 times base current. R1 = 47k and R2 = 4.7k are in series and go from vcc to the base. R3 = 1k goes from the collector to the output.\n```\nU1 in b 0 NPN\nR1 vcc b 47k\nR2 vcc b 4.7k\nR3 b out 1k\n```"}

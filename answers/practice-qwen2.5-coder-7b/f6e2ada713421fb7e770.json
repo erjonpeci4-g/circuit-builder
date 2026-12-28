@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use an inverting op-amp for each input with a resistor divider for feedback, ensuring the sum is at the inverting input.\n```\nR1 in p 10k\nR2 in2 p 10k\nR3 p m 10k\nR4 m 0 10k\nU1 p m out OPAMP\nU2 p m out2 OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "A low-pass RC filter with a cutoff frequency of 1 kHz will block the AC component and pass the DC component. Choose R and C such that the time constant \u03c4 = RC is much greater than 40 ms. For a cutoff frequency of 1 kHz, \u03c4 = 1 ms, so R = 10 k\u03a9 and C = 1 \u00b5F.\n```\nR1 in out 10k\nC1 out 0 1u\n```"}

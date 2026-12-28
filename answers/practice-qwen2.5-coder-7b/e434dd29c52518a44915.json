@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "An op-amp in inverting mode amplifies the current: gain = 500.\n```\nR1 vcc in 20k\nR2 in out 20\nU1 vcc out in 0.05 V\n```"}

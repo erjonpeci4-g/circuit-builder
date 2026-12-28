@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in out 10k resistor sets the input resistance, R2 out 0 10k resistor provides negative feedback to set the gain, and C1 in R1 1uF capacitor forms a high-pass filter to remove frequencies below 300 Hz.\n```\nR1 in out 10k\nR2 out 0 10k\nC1 in R1 1uF\n```"}

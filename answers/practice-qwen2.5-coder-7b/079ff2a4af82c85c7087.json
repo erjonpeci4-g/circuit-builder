@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The input drives a voltage divider that sets the base voltage for a common emitter amplifier. The gain is about -Rc / Re, so Rc = 9k and Re = 900 ohm.\n```\nR1 in b 1k\nR2 in 0 9k\nR3 vcc b 10k\nR4 b 0 900\nQ1 vcc out b NPN\n```"}

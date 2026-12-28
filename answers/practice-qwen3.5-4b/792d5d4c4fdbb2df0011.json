@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a high-pass filter with R=47k and C=1n to attenuate 100 Hz to -8.5 dB, and a low-pass filter with R=3.3k and C=20n to attenuate 10 kHz to -8.5 dB, while maintaining 1 kHz gain near 0 dB.\n```\nR1 in out 47k\nC1 in 0 1n\nR2 out out 3.3k\nC2 out 0 20n\n```"}

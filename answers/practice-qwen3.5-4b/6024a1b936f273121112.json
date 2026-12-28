@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a high-pass filter to block low rumble and a low-pass filter to block high hiss. The corner frequencies are f_H = 1/(2\u03c0R_H C_H) and f_L = 1/(2\u03c0R_L C_L). With R_H = 10k and C_H = 10n for the high cutoff, and R_L = 10k and C_L = 10n for the low cutoff.\n```\nR1 in in1 10k\nC1 in1 in 10n\nR2 in2 out 10k\nC2 in2 0 10n\n```"}

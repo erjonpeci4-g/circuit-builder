@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Common emitter with emitter resistor: gain is about -Rc / Re, so Rc = 5.6k and Re = 510. The base resistor and signal source impedance are set so that about 0.9 mA flows and the output rests near half the supply; a capacitor couples the signal.\n```\nR1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510\n```"}

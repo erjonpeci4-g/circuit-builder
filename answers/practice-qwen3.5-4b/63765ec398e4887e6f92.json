@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Use a high-pass filter to cut below 100 Hz and a low-pass filter to cut above 10 kHz. The cutoff frequencies are set by f = 1 / (2 * pi * R * C), using R \u2248 15.9 k\u03a9 and C = 10 nF for both stages.\n```\nR1 in out 16k\nC1 in 0 10n\nR2 out out 16k\nC2 out 0 10n\n```"}

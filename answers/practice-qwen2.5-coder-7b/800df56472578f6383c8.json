@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A series resistor limits current to I = V / R, so R = 5 V / 10 mA = 500 ohms.\n```\nR1 vcc out 500\n```"}

@@ -1,0 +1,1 @@
+{"seed": 102, "answer": "The problem is that the capacitor is too big for the frequency, causing a significant ripple. To filter out the ripple, you need a lower capacitance. Also, to ensure the output stays above 2V, the resistor should be larger to reduce the current and thus the voltage drop.\n```\nR1 in out 10meg\nC1 out 0 1u\nR2 out 0 1k\n```"}

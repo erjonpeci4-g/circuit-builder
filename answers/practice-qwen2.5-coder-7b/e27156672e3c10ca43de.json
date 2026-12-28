@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Two identical RC delay circuits, one charging up to 5 V and the other discharging, oscillate with a frequency of 1 / (2 * pi * R * C).\n```\nR1 vcc a 1k\nC1 a out 100n\nR2 vee b 1k\nC2 b out 100n\n```"}

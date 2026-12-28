@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a rectifier diode to convert the AC signal to DC, then filter it with a capacitor to smooth the ripple. The capacitor size is determined by $C = I / (2 \\pi f V_{ripple})$, assuming a load current that keeps the ripple under 0.1 V.\n```\nD1 in out 1N4148\nC1 in 0 100u\n```"}

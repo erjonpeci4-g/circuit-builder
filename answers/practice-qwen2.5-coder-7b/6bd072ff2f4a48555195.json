@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "An op-amp in a non-inverting configuration scales the input current to voltage: 10 microamps * 50 ohm = 0.5 V.\n```\nR1 in out 50\nU1 in vcc vee out opamp\n```"}

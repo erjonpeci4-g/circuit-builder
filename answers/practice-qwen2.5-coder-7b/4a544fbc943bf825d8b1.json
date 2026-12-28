@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp to amplify the current: Vout = (R2 / (R1 + R2)) * Vin, where Vin = 20 microamps * 5V / 20mA = 5V.\n```\nR1 in 0 10k\nR2 0 out 5k\nU1 in 0 out 741\n```"}

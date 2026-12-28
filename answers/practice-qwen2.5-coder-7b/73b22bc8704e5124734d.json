@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "For the comparator output to switch at 1.5 V, the voltage difference between the non-inverting and inverting inputs should be 1.5 V. Use a voltage divider to set the non-inverting input to 1.5 V.\n```\nR1 in p 10k\nR2 vcc p 10k\nR3 vcc out 10k\nR4 in out 10k\n```"}

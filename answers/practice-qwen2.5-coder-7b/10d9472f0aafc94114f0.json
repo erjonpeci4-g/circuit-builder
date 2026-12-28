@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The signal goes to the base of Q1 through R1. The collector drives out through R2. The base is also grounded through R3. Gain = R2 / R1.\n```\nR1 in b 10k\nR2 out c 100k\nR3 b 0 10k\nQ1 b c e NPN\n```"}

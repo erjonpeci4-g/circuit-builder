@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a passive high-pass filter to remove rumble below 100 Hz and a passive low-pass filter to cut hiss above 10 kHz. The cutoff frequency is calculated as f = 1 / (2 * pi * R * C), setting RC time constants for 100 Hz and 10 kHz respectively.\n```\nC1 in out 31.8n\nR1 in 0 5k\nC2 out 0 15.9n\nR2 out 0 10k\n```"}
