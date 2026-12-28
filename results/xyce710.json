@@ -1,0 +1,10 @@
+{
+ "everyday_build": "DEVELOPMENT-202612250800-opensource (hdlc/xyce)",
+ "official_release": "7.10.0-opensource, built from source",
+ "measurements_compared": 94,
+ "largest_relative_difference": 0.0,
+ "verdicts_changed": 0,
+ "references_passed_with_7.10": 36,
+ "identical": 94,
+ "largest_change_in_curve_agreement": 0.0
+}

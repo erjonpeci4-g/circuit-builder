@@ -876,11 +876,11 @@
   "agreement": [
    {
     "ok": true,
-    "share_of_swing": 1.6199820289718314e-05
+    "share_of_swing": 1.0778657338339594e-06
    },
    {
     "ok": true,
-    "share_of_swing": 1.6199820289718314e-05
+    "share_of_swing": 1.0778657338339594e-06
    }
   ],
   "copies_ok": 100
@@ -914,11 +914,11 @@
   "agreement": [
    {
     "ok": true,
-    "share_of_swing": 4.100972926640606e-08
+    "share_of_swing": 0.0
    },
    {
     "ok": true,
-    "share_of_swing": 4.100972926640606e-08
+    "share_of_swing": 0.0
    }
   ],
   "copies_ok": 100
@@ -1716,11 +1716,11 @@
   "agreement": [
    {
     "ok": true,
-    "share_of_swing": 1.0778007251789185e-07
+    "share_of_swing": 0.0
    },
    {
     "ok": true,
-    "share_of_swing": 1.0778007251789185e-07
+    "share_of_swing": 0.0
    }
   ],
   "copies_ok": 100
@@ -1966,9 +1966,9 @@
  },
  {
   "task": "s13",
-  "passed": false,
-  "failed_at": "agrees",
-  "why": "the two simulators do not give the same answer",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
   "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k",
   "ngspice": [
    {
@@ -2024,12 +2024,12 @@
   ],
   "agreement": [
    {
-    "ok": false,
-    "share_of_swing": 0.022317971343655426
+    "ok": true,
+    "share_of_swing": 8.138675596743757e-08
    },
    {
-    "ok": false,
-    "share_of_swing": 0.022317971343655426
+    "ok": true,
+    "share_of_swing": 8.138675596743757e-08
    }
   ],
   "copies_ok": 100
@@ -2220,11 +2220,11 @@
   "agreement": [
    {
     "ok": true,
-    "share_of_swing": 0.00022095364573021428
+    "share_of_swing": 9.02668051905337e-07
    },
    {
     "ok": true,
-    "share_of_swing": 0.00022095364573021428
+    "share_of_swing": 9.02668051905337e-07
    }
   ],
   "copies_ok": 100
