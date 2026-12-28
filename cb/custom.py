@@ -4,12 +4,12 @@ import math
 from .tasks_source import PM5, STEP5, ac, chk, gain, load, sweep, tran
 
 KINDS = {
-    'low': {'say': 'lets slow signals through and cuts everything above', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [100, 300, 1000, 3000, 10000]},
-    'high': {'say': 'lets fast signals through and weakens everything below', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [50, 100, 300, 1000, 3000]},
-    'amp': {'say': 'makes a small signal bigger, by a factor of', 'unit': 'times', 'min': 2, 'max': 50, 'ready': [2, 5, 10, 20, 50]},
-    'volt': {'say': 'turns a 5 volt supply into a steady', 'unit': 'V', 'min': 0.5, 'max': 4.5, 'ready': [1, 1.8, 2.5, 3.3, 4]},
-    'tone': {'say': 'makes a repeating wave by itself, with a frequency of', 'unit': 'Hz', 'min': 20, 'max': 5000, 'ready': [100, 440, 1000, 2000]},
-    'delay': {'say': 'waits before it switches on, for', 'unit': 'ms', 'min': 1, 'max': 1000, 'ready': [5, 10, 50, 100, 500]},
+    'low': {'say': 'cuts everything above', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [100, 300, 1000, 3000, 10000]},
+    'high': {'say': 'weakens everything below', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [50, 100, 300, 1000, 3000]},
+    'amp': {'say': 'makes a signal bigger,', 'unit': 'times', 'min': 2, 'max': 50, 'ready': [2, 5, 10, 20, 50]},
+    'volt': {'say': 'turns 5 V into a steady', 'unit': 'V', 'min': 0.5, 'max': 4.5, 'ready': [1, 1.8, 2.5, 3.3, 4]},
+    'tone': {'say': 'makes its own wave at', 'unit': 'Hz', 'min': 20, 'max': 5000, 'ready': [100, 440, 1000, 2000]},
+    'delay': {'say': 'waits before switching,', 'unit': 'ms', 'min': 1, 'max': 1000, 'ready': [5, 10, 50, 100, 500]},
 }
 
 

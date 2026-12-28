@@ -4,6 +4,9 @@ import math
 import numpy as np
 
 
+FAR = 1e4  # nothing measurable counts as this far off; a lower limit would leave the tuner on flat ground
+
+
 def _window(r, c):
     keep = (r['x'] >= c.get('t0', 0)) & (r['x'] <= c.get('t1', 1e9))
     return r['x'][keep], r['out'][keep].real
@@ -73,10 +76,10 @@ def met(c, v):
 def miss(c, v):
     """0 in the middle of the allowed range, 1 at its edge, more outside. One-sided limits reach 0 one scale inside."""
     if math.isnan(v):
-        return 30.0
+        return FAR
     lo, hi, s = c['min'], c['max'], c['scale']
     if lo is not None and hi is not None:
         d = abs(v - (lo + hi) / 2) / ((hi - lo) / 2)
     else:
         d = 1 + ((lo - v) if hi is None else (v - hi)) / s
-    return min(max(d, 0.0), 30.0)
+    return min(max(d, 0.0), FAR)

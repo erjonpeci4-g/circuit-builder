@@ -385,7 +385,7 @@ def names_on_board(board, size):
         t.SetTextThickness(MM(0.12))
         t.SetTextAngleDegrees(0)
         x0, y0, x1, y1 = solid[ref]
-        w, h = 0.75 * len(ref) + 0.1, 0.95
+        w, h = 0.75 * len(ref) + 0.1, 1.35  # with a little air
         cx, cy, best = (x0 + x1) / 2, (y0 + y1) / 2, None
         for k, (x, y) in enumerate(((cx, y0 - h / 2), (cx, y1 + h / 2), (x1 + w / 2, cy), (x0 - w / 2, cy), (x0 + w / 2, y0 - h / 2), (x1 - w / 2, y0 - h / 2), (x0 + w / 2, y1 + h / 2), (x1 - w / 2, y1 + h / 2))):
             me = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
@@ -450,7 +450,7 @@ def make(job, out):
         cli('pcb', 'export', 'pos', '--format', 'csv', '--units', 'mm', '-o', made / 'positions.csv', b['file'])
         for side, layers in (('front', 'F.Cu,F.Mask,F.SilkS,Edge.Cuts'), ('back', 'B.Cu,Edge.Cuts')):
             cli('pcb', 'export', 'svg', '--mode-single', '--page-size-mode', '2', '--exclude-drawing-sheet', '--layers', layers, '-o', folder / f'{side}.svg', b['file'])
-        cli('pcb', 'render', '--side', 'top', '--background', 'transparent', '--quality', 'basic', '-w', '1600', '-h', '1100', '--zoom', '0.9', '--rotate', '-32,0,18', '-o', folder / 'board.png', b['file'])
+        cli('pcb', 'render', '--side', 'top', '--background', 'transparent', '--quality', 'basic', '--use-board-stackup-colors', '-w', '1200', '-h', '825', '--light-top', '0.6', '--light-side', '0.45', '--light-camera', '0.3', '--zoom', '0.9', '--rotate', '-32,0,18', '-o', folder / 'board.png', b['file'])
         r = {'name': job['name'], 'ok': True, 'seed': seed, 'errors': 0, 'unconnected': 0, 'warnings': len(drc['violations']), 'warning_kinds': sorted({v['type'] for v in drc['violations']}),
              'width_mm': round(b['size'][0], 1), 'height_mm': round(b['size'][1], 1), 'parts': [(x, v) for x, v, _ in b['parts']], 'track_mm': round(b['length'], 1), 'vias': b['vias'],
              'files': sorted(p.name for p in made.iterdir())}

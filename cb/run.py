@@ -5,7 +5,7 @@ python -m cb.run work <practice|sealed> <model name> [runs]    simulates, tunes,
 python -m cb.run work <practice|sealed> copy                   the baseline without AI
 
 "work" stops a request when it needs a new answer from the model and lists it in answers/<set>-<model>/wanted.json; "ask"
-writes those answers. The two take turns until nothing is wanted, so the graphics card is only held while the model
+writes those answers. The set "ready" holds the requests the app opens with: only the full loop runs on them. The two take turns until nothing is wanted, so the graphics card is only held while the model
 writes. Every answer and every result is stored, so an interrupted run continues where it stopped.
 """
 import hashlib
@@ -17,6 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .client import HERE, Bench, chat
+from .custom import ready
 from .grade import tasks
 from .propose import messages, nearest, netlist
 from .repair import repair
@@ -177,6 +178,11 @@ def one(d, task, run):
     return {'task': task['id'], 'run': run, 'rounds': rounds, 'final': graded(d, task, final)}
 
 
+def only_loop(d, task, run):
+    best, rounds = d.loop(task, run)
+    return {'task': task['id'], 'run': run, 'rounds': rounds, 'final': graded(d, task, {'full loop': best})}
+
+
 def graded(d, task, final):
     same = list(dict.fromkeys(r['netlist'] for r in final.values()))
     got = dict(zip(same, d.b.map('grade', [{'netlist': n, 'task': task} for n in same])))
@@ -199,7 +205,7 @@ def main():
     runs = int(sys.argv[4]) if len(sys.argv) > 4 else 1
     out = HERE / 'results' / f'{which}-{model}'
     out.mkdir(parents=True, exist_ok=True)
-    T, waiting = list(tasks((which,)).values()), []
+    T, waiting = ready() if which == 'ready' else list(tasks((which,)).values()), []
     with Bench() as b:
         d = Designer(b, book)
 
@@ -210,7 +216,7 @@ def main():
                 return
             t0 = time.time()
             try:
-                r = baseline(d, task) if run == 'copy' else one(d, task, run)
+                r = baseline(d, task) if run == 'copy' else only_loop(d, task, run) if which == 'ready' else one(d, task, run)
             except Waiting:
                 waiting.append(path.stem)
                 return

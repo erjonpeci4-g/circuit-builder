@@ -62,8 +62,8 @@ def design(job, kind, x):
             os.environ['CB_LLM'], os.environ['CB_MODEL'] = model()
             t = make_task(kind, x)
 
-            def step(what, rnd, _):
-                job['step'] = 'Trying part values in the first simulator' if what == 'answers' else 'Looking at the best design so far'
+            def step(what, rnd):
+                job['step'] = 'Finding part values you can buy' if what == 'answers' else 'Trying small changes to the wiring'
                 job['round'] = rnd + 1
             job['step'] = 'The AI is drawing circuits'
             with Bench() as b:
