@@ -53,7 +53,7 @@ class Notebook:
 
     def fill(self):
         f = self.folder / 'wanted.json'
-        todo = [(k, w) for k, w in json.loads(f.read_text(encoding='utf-8')).items() if not (self.folder / f'{k}.json').exists()]
+        todo = [(k, w) for k, w in (json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}).items() if not (self.folder / f'{k}.json').exists()]
         t0 = time.time()
 
         def one(x):
@@ -165,16 +165,16 @@ def one(d, task, run):
     raw, tuned = d.tried(task, nets, False), d.tried(task, nets, True)
     final = {'model alone, no examples': d.tried(task, plain[:1], False)[0], 'model alone': raw[0], 'best of 4, no tuning': pick(raw),
              '4 answers + tuning, no examples': pick(d.tried(task, plain, True)), 'one answer + tuning': tuned[0], '4 answers + tuning': pick(tuned)}
-    final['full loop'], rounds = d.loop(task, run)
-    final['4 answers + tuning + repair'] = rounds[0]['repaired']
-    if len(rounds) > 1:  # as many extra answers and repairs, but without telling the model what went wrong
-        best = rounds[0]['repaired']
-        for r in range(1, ROUNDS):
-            if not best['good']:
-                best = pick([best, d.repaired(task, d.tried(task, [netlist(a) for a in d.ask(task, run, 10 + r)], True))])
-        final['same, no feedback'] = best
-    else:
-        final['same, no feedback'] = final['full loop']
+    best = d.repaired(task, tuned)
+    final['4 answers + tuning + repair'] = best
+    try:
+        final['full loop'], rounds = d.loop(task, run)
+    finally:  # as many extra answers and repairs, but without telling the model what went wrong; asked for at the same time
+        extra = [] if best['good'] else d.ask(task, run, 10, n=ANSWERS * (ROUNDS - 1))
+    for i in range(0, len(extra), ANSWERS):
+        if not best['good']:
+            best = pick([best, d.repaired(task, d.tried(task, [netlist(a) for a in extra[i:i + ANSWERS]], True))])
+    final['same, no feedback'] = best
     return {'task': task['id'], 'run': run, 'rounds': rounds, 'final': graded(d, task, final)}
 
 
@@ -199,9 +199,11 @@ def baseline(d, task):
 
 def main():
     what, which, model = sys.argv[1:4]
+    if what == 'ask':  # several sets may share one turn on the card: "sealed,ready"
+        for w in which.split(','):
+            Notebook(HERE / 'answers' / f'{w}-{model}').fill()
+        return
     book = Notebook(HERE / 'answers' / f'{which}-{model}')
-    if what == 'ask':
-        return book.fill()
     runs = int(sys.argv[4]) if len(sys.argv) > 4 else 1
     out = HERE / 'results' / f'{which}-{model}'
     out.mkdir(parents=True, exist_ok=True)
