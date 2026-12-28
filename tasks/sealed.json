@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "s01",
+  "kind": "divider",
+  "group": "known kind",
+  "title": "1.8 V from a 3.3 V supply",
+  "story": "Make a steady 1.8 V from a 3.3 V supply for a circuit that behaves like 10 kilohm to ground.",
+  "ports": [
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 3.3
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "vcc",
+     "from": 3.3,
+     "to": 3.3,
+     "step": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output between 1.76 and 1.84 V",
+    "bench": 0,
+    "m": "v",
+    "min": 1.76,
+    "max": 1.84,
+    "unit": "V",
+    "scale": 0.040000000000000036,
+    "at": 3.3
+   },
+   {
+    "name": "draws at most 2 mA from the supply",
+    "bench": 0,
+    "m": "isupply",
+    "min": null,
+    "max": 2,
+    "unit": "mA",
+    "scale": 0.5,
+    "at": 3.3
+   }
+  ],
+  "reference": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 15k",
+  "max_parts": 6
+ },
+ {
+  "id": "s02",
+  "kind": "low-pass",
+  "group": "known kind",
+  "title": "Cut hiss above 5 kHz into a heavy load",
+  "story": "Weaken hiss above 5 kHz. The next stage is heavy, about 10 kilohm, and the wanted signal must hardly shrink.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     5000,
+     50000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between -1 and 0.1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": -1,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 5 kHz between -4.2 and -2.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 5000,
+    "min": -4.2,
+    "max": -2.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 50 kHz at most -18 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 50000,
+    "min": null,
+    "max": -18,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in out 1k\nC1 out 0 33n",
+  "max_parts": 6
+ },
+ {
+  "id": "s03",
+  "kind": "amplifier",
+  "group": "known kind",
+  "title": "100 times bigger, up to 20 kHz",
+  "story": "Amplify a small audio signal 100 times without turning it upside down, evenly over the whole hearing range up to 20 kHz. One op-amp is too slow for this.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     20000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between 39.3 and 40.7 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": 39.3,
+    "max": 40.7,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between 39.3 and 40.7 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 39.3,
+    "max": 40.7,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 20 kHz between 39 and 41 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 20000,
+    "min": 39,
+    "max": 41,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k",
+  "max_parts": 14
+ },
+ {
+  "id": "s04",
+  "kind": "inverting amplifier",
+  "group": "known kind",
+  "title": "Flip a signal and make it 4.7 times bigger, gently",
+  "story": "Amplify a signal 4.7 times and turn it upside down. The source is weak, so the input must look like at least 45 kilohm.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 1 kHz between 13.04 and 13.84 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 13.04,
+    "max": 13.84,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "bench": 0,
+    "m": "phase360",
+    "min": 170,
+    "max": 190,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   },
+   {
+    "name": "input resistance at 1 kHz at least 45 kilohm",
+    "bench": 0,
+    "m": "zin",
+    "min": 45,
+    "max": null,
+    "unit": "kohm",
+    "scale": 10,
+    "f": 1000
+   }
+  ],
+  "reference": "R1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP",
+  "max_parts": 8
+ },
+ {
+  "id": "s05",
+  "kind": "second-order high-pass",
+  "group": "known kind",
+  "title": "Cut sharply below 200 Hz",
+  "story": "Pass everything well above 200 Hz untouched and cut sharply below it, twice as steeply as a simple filter.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     50,
+     200,
+     2000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 50 Hz at most -21.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 50,
+    "min": null,
+    "max": -21.5,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 200 Hz between -4.2 and -2 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 200,
+    "min": -4.2,
+    "max": -2,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 2 kHz between -0.3 and 0.3 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 2000,
+    "min": -0.3,
+    "max": 0.3,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP",
+  "max_parts": 10
+ },
+ {
+  "id": "s06",
+  "kind": "LED driver",
+  "group": "known kind",
+  "title": "Let a weak 3.3 V pin switch a 9 V LED",
+  "story": "A 3.3 V control pin should switch an LED that runs from 9 V. The LED is already wired from the 9 V supply to \"out\", so pull current out of \"out\" when \"in\" is 3.3 V. The pin can only give 0.5 mA.",
+  "ports": [
+   "in",
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 9
+  },
+  "given": [
+   {
+    "ref": "RSENSE",
+    "kind": "R",
+    "nodes": [
+     "vcc",
+     "leda"
+    ],
+    "value": 1.0
+   },
+   {
+    "ref": "DLED",
+    "kind": "D",
+    "nodes": [
+     "leda",
+     "out"
+    ],
+    "value": "LED"
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "in",
+     "from": 0,
+     "to": 3.3,
+     "step": 3.3
+    },
+    "watch": [
+     "leda"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "name": "LED current between 4 and 6 mA when \"in\" is 3.3 V",
+    "bench": 0,
+    "m": "sense",
+    "min": 4,
+    "max": 6,
+    "unit": "mA",
+    "scale": 1.0,
+    "at": 3.3,
+    "ohm": 1,
+    "from_": 9
+   },
+   {
+    "name": "LED current at most 0.01 mA when \"in\" is 0 V",
+    "bench": 0,
+    "m": "sense",
+    "min": null,
+    "max": 0.01,
+    "unit": "mA",
+    "scale": 1,
+    "at": 0,
+    "ohm": 1,
+    "from_": 9
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\"",
+    "bench": 0,
+    "m": "iin",
+    "min": null,
+    "max": 0.5,
+    "unit": "mA",
+    "scale": 0.1,
+    "at": 3.3
+   }
+  ],
+  "reference": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 1.3k",
+  "max_parts": 8,
+  "only": "RCQD",
+  "must_use": [
+   "in"
+  ]
+ },
+ {
+  "id": "s07",
+  "kind": "active band-pass",
+  "group": "known kind",
+  "title": "Pick out a 1 kHz tone and lift it",
+  "story": "Pick out a 1 kHz tone, make it about 3 times stronger, and weaken everything far from it.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     10000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz at most -3 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": null,
+    "max": -3,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between 9 and 11 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 9,
+    "max": 11,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 10 kHz at most -3 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10000,
+    "min": null,
+    "max": -3,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP",
+  "max_parts": 10
+ },
+ {
+  "id": "s08",
+  "kind": "mixer",
+  "group": "known kind",
+  "title": "Mix two signals, one 2 times and one 5 times",
+  "story": "Add two signals: the first 2 times stronger, the second 5 times stronger. The result must be upside down.",
+  "ports": [
+   "in",
+   "in2",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in2": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 5.62,
+    "max": 6.42,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB",
+    "bench": 1,
+    "m": "gain",
+    "f": 1000,
+    "min": 13.58,
+    "max": 14.38,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "bench": 0,
+    "m": "phase360",
+    "min": 170,
+    "max": 190,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   }
+  ],
+  "reference": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP",
+  "max_parts": 10,
+  "must_use": [
+   "in",
+   "in2"
+  ]
+ },
+ {
+  "id": "s09",
+  "kind": "delay",
+  "group": "known kind",
+  "title": "Hold off for a moment after power arrives",
+  "story": "When 5 V arrives at the input, keep the output low for a moment, then let it rise.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.6,
+    "step": 0.0005,
+    "wave": {
+     "in": {
+      "kind": "step",
+      "v0": 0,
+      "v1": 5,
+      "t0": 0,
+      "rise": 1e-06
+     }
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output at most 1 V, 50 ms after the input rises",
+    "bench": 0,
+    "m": "v_at",
+    "min": null,
+    "max": 1,
+    "unit": "V",
+    "scale": 0.5,
+    "t": 0.05
+   },
+   {
+    "name": "output at least 4 V, 500 ms after the input rises",
+    "bench": 0,
+    "m": "v_at",
+    "min": 4,
+    "max": null,
+    "unit": "V",
+    "scale": 0.5,
+    "t": 0.5
+   }
+  ],
+  "reference": "R1 in out 27k\nC1 out 0 10u",
+  "max_parts": 6
+ },
+ {
+  "id": "s10",
+  "kind": "notch",
+  "group": "new kind",
+  "title": "Remove 50 Hz mains hum",
+  "story": "Remove the 50 Hz hum of the power grid while keeping slower and faster signals, using only resistors and capacitors.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     5,
+     50,
+     500
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 5 Hz between -3 and 0.1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 5,
+    "min": -3,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 50 Hz at most -15 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 50,
+    "min": null,
+    "max": -15,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 500 Hz between -3 and 0.1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 500,
+    "min": -3,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k",
+  "max_parts": 12,
+  "only": "RC"
+ },
+ {
+  "id": "s11",
+  "kind": "all-pass",
+  "group": "new kind",
+  "title": "Delay a tone by a quarter turn without changing its size",
+  "story": "Shift a 1 kHz tone back by a quarter of a cycle while leaving the strength of every frequency unchanged.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     10000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -0.4 and 0.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 10 kHz between -0.4 and 0.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10000,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "phase at 1 kHz between -100 and -80 degrees",
+    "bench": 0,
+    "m": "phase",
+    "min": -100,
+    "max": -80,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   }
+  ],
+  "reference": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP",
+  "max_parts": 10
+ },
+ {
+  "id": "s12",
+  "kind": "difference amplifier",
+  "group": "new kind",
+  "title": "Amplify only the difference of two wires",
+  "story": "Amplify the difference \"in\" minus \"in2\" 5 times and ignore anything the two wires have in common.",
+  "ports": [
+   "in",
+   "in2",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 0.5,
+     "in2": -0.5
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1,
+     "in2": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain for the difference at 1 kHz between 13.5 and 14.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 13.5,
+    "max": 14.5,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "bench": 0,
+    "m": "phase",
+    "min": -10,
+    "max": 10,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   },
+   {
+    "name": "gain for what both share at 1 kHz at most -20 dB",
+    "bench": 1,
+    "m": "gain",
+    "f": 1000,
+    "min": null,
+    "max": -20,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP",
+  "max_parts": 12,
+  "must_use": [
+   "in",
+   "in2"
+  ]
+ },
+ {
+  "id": "s13",
+  "kind": "Schmitt trigger",
+  "group": "new kind",
+  "title": "A switch that ignores jitter",
+  "story": "Switch cleanly even when the input jitters: the output goes low when the input rises past 3 V and goes high again only when it falls below 2 V.",
+  "ports": [
+   "in",
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.04,
+    "step": 1e-05,
+    "wave": {
+     "in": {
+      "kind": "triangle",
+      "v0": 0,
+      "v1": 5,
+      "f": 50
+     }
+    },
+    "watch": [
+     "in"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "name": "output drops when the rising input is between 2.85 and 3.15 V",
+    "bench": 0,
+    "m": "x_fall",
+    "min": 2.85,
+    "max": 3.15,
+    "unit": "V",
+    "scale": 0.1499999999999999,
+    "t0": 0.005
+   },
+   {
+    "name": "output returns when the falling input is between 1.85 and 2.15 V",
+    "bench": 0,
+    "m": "x_rise",
+    "min": 1.85,
+    "max": 2.15,
+    "unit": "V",
+    "scale": 0.1499999999999999,
+    "t0": 0.005
+   },
+   {
+    "name": "output swings at least 4.5 V",
+    "bench": 0,
+    "m": "pp",
+    "min": 4.5,
+    "max": null,
+    "unit": "V",
+    "scale": 1,
+    "t0": 0.005,
+    "t1": 0.04
+   }
+  ],
+  "reference": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k",
+  "max_parts": 8,
+  "bistable": true,
+  "must_use": [
+   "in"
+  ]
+ },
+ {
+  "id": "s14",
+  "kind": "constant current",
+  "group": "new kind",
+  "title": "Keep 2 mA flowing whatever the load",
+  "story": "Pull a steady 2 mA through a load that can change between 100 ohm and 2 kilohm. The load is already wired from the 9 V supply to \"out\".",
+  "ports": [
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 9
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "vcc",
+     "out"
+    ],
+    "value": 100.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "load",
+     "from": 100,
+     "to": 2000,
+     "step": 1900,
+     "ref": "RLOAD"
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "current between 1.8 and 2.2 mA with a 100 ohm load",
+    "bench": 0,
+    "m": "iload",
+    "min": 1.8,
+    "max": 2.2,
+    "unit": "mA",
+    "scale": 0.20000000000000007,
+    "at": 100,
+    "from_": 9
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 2 kilohm load",
+    "bench": 0,
+    "m": "iload",
+    "min": 1.8,
+    "max": 2.2,
+    "unit": "mA",
+    "scale": 0.20000000000000007,
+    "at": 2000,
+    "from_": 9
+   }
+  ],
+  "reference": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910",
+  "max_parts": 10,
+  "only": "RCQD"
+ },
+ {
+  "id": "s15",
+  "kind": "limiter",
+  "group": "new kind",
+  "title": "Protect an input from voltages that are too high",
+  "story": "Let small signals through but never let the output go beyond about 0.9 V in either direction, even when the input is at +5 V or -5 V.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "in",
+     "from": -5,
+     "to": 5,
+     "step": 0.2
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output at most 0.9 V when the input is 5 V",
+    "bench": 0,
+    "m": "v",
+    "min": 0.1,
+    "max": 0.9,
+    "unit": "V",
+    "scale": 0.3,
+    "at": 5
+   },
+   {
+    "name": "output at least -0.9 V when the input is -5 V",
+    "bench": 0,
+    "m": "v",
+    "min": -0.9,
+    "max": -0.1,
+    "unit": "V",
+    "scale": 0.3,
+    "at": -5
+   },
+   {
+    "name": "output between 0.17 and 0.21 V when the input is 0.2 V",
+    "bench": 0,
+    "m": "v",
+    "min": 0.17,
+    "max": 0.21,
+    "unit": "V",
+    "scale": 0.05,
+    "at": 0.2
+   }
+  ],
+  "reference": "R1 in out 2k\nD1 out 0 1N4148\nD2 0 out 1N4148",
+  "max_parts": 6,
+  "only": "RCD"
+ },
+ {
+  "id": "s16",
+  "kind": "precision rectifier",
+  "group": "new kind",
+  "title": "Keep only the upper half of a tiny wave",
+  "story": "Keep only the positive half of a tiny 0.2 V wave at 1 kHz and give zero during the negative half. A plain diode cannot do this because it wastes 0.6 V.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.004,
+    "step": 1e-06,
+    "wave": {
+     "in": {
+      "kind": "sine",
+      "amp": 0.2,
+      "f": 1000
+     }
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "highest output between 0.18 and 0.22 V",
+    "bench": 0,
+    "m": "max",
+    "min": 0.18,
+    "max": 0.22,
+    "unit": "V",
+    "scale": 0.020000000000000004,
+    "t0": 0.002,
+    "t1": 0.004
+   },
+   {
+    "name": "lowest output between -0.02 and 0.02 V",
+    "bench": 0,
+    "m": "min",
+    "min": -0.02,
+    "max": 0.02,
+    "unit": "V",
+    "scale": 0.02,
+    "t0": 0.002,
+    "t1": 0.004
+   },
+   {
+    "name": "average output between 0.054 and 0.074 V",
+    "bench": 0,
+    "m": "mean",
+    "min": 0.054,
+    "max": 0.074,
+    "unit": "V",
+    "scale": 0.009999999999999998,
+    "t0": 0.002,
+    "t1": 0.004
+   }
+  ],
+  "reference": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 10k",
+  "max_parts": 12
+ },
+ {
+  "id": "s17",
+  "kind": "fourth-order low-pass",
+  "group": "new kind",
+  "title": "Cut extremely sharply above 1 kHz",
+  "story": "Pass everything well below 1 kHz untouched and cut extremely sharply above it: at 4 kHz only a hundredth may be left.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     4000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -4.5 and -1.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -4.5,
+    "max": -1.5,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 4 kHz at most -40 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 4000,
+    "min": null,
+    "max": -40,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP",
+  "max_parts": 16
+ },
+ {
+  "id": "s18",
+  "kind": "integrator",
+  "group": "new kind",
+  "title": "Strength falls evenly with frequency",
+  "story": "Make each frequency weaker in proportion: 10 times amplification at 100 Hz, none at 1 kHz, and never more than 200 times for very slow signals.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     0.1,
+     100,
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 0.1 Hz at most 46 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 0.1,
+    "min": null,
+    "max": 46,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 100 Hz between 19 and 21 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": 19,
+    "max": 21,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -1 and 1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -1,
+    "max": 1,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP",
+  "max_parts": 10
+ }
+]

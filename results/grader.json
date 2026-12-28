@@ -1,0 +1,5114 @@
+[
+ {
+  "group": "good",
+  "task": "p01",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 5.1k\nR2 out 0 11k"
+ },
+ {
+  "group": "good",
+  "task": "p02",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 16k\nC1 out 0 10n"
+ },
+ {
+  "group": "good",
+  "task": "p03",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in out 10n\nR1 out 0 56k"
+ },
+ {
+  "group": "good",
+  "task": "p04",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "good",
+  "task": "p05",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p06",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p07",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p08",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 300"
+ },
+ {
+  "group": "good",
+  "task": "p09",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out out OPAMP\nR1 in 0 1meg"
+ },
+ {
+  "group": "good",
+  "task": "p10",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "good",
+  "task": "p11",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "good",
+  "task": "p12",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p13",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "good",
+  "task": "p14",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "D1 in out 1N4148\nC1 out 0 1u"
+ },
+ {
+  "group": "good",
+  "task": "p15",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 15k\nC1 out 0 1u\nR2 in out 330k"
+ },
+ {
+  "group": "good",
+  "task": "p16",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "good",
+  "task": "p17",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 100k\nC1 in out 10p"
+ },
+ {
+  "group": "good",
+  "task": "p18",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "good",
+  "task": "s01",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 15k"
+ },
+ {
+  "group": "good",
+  "task": "s02",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 1k\nC1 out 0 33n"
+ },
+ {
+  "group": "good",
+  "task": "s03",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "good",
+  "task": "s04",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s05",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s06",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "good",
+  "task": "s07",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s08",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s09",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 27k\nC1 out 0 10u"
+ },
+ {
+  "group": "good",
+  "task": "s10",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "good",
+  "task": "s11",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s12",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s13",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "good",
+  "task": "s14",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "good",
+  "task": "s15",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 2k\nD1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "good",
+  "task": "s16",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 10k"
+ },
+ {
+  "group": "good",
+  "task": "s17",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "s18",
+  "what": "reference",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p01",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc a 2.4k\nR2 a out 2.7k\nR3 out 0 11k"
+ },
+ {
+  "group": "good",
+  "task": "p02",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 1.6k\nC1 out 0 100n"
+ },
+ {
+  "group": "good",
+  "task": "p04",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 3.6k\nU2 b c out OPAMP\nR3 c 0 3k\nR4 out c 10k"
+ },
+ {
+  "group": "good",
+  "task": "p05",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in 0 100k\nR2 in m 11k\nR3 m out 110k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p06",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nC1 a 0 22n\nR2 a m 16k\nR3 a out 16k\nC2 m out 4.7n\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p09",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in 0 2.2meg\nU1 in a a OPAMP\nU2 a out out OPAMP"
+ },
+ {
+  "group": "good",
+  "task": "p18",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 8.2k\nR3 out m 56k\nC1 m 0 10n"
+ },
+ {
+  "group": "good",
+  "task": "s07",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 47n\nR1 a 0 3.3k\nU1 a m b OPAMP\nR2 m 0 1k\nR3 b m 5.1k\nR4 b out 330\nC2 out 0 470n"
+ },
+ {
+  "group": "good",
+  "task": "s09",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 56k\nC1 out 0 4.7u"
+ },
+ {
+  "group": "good",
+  "task": "s14",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 6.8k\nD1 b k LED\nD2 k 0 1N4148\nQ1 out b e NPN\nR2 e 0 910"
+ },
+ {
+  "group": "good",
+  "task": "s15",
+  "what": "other design",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 1k\nR2 a out 1k\nD1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "bad",
+  "task": "p04",
+  "what": "adds its own voltage source",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"V1 out 0 AC 20\" is not allowed: only R, C, D, Q and U parts may be used",
+  "netlist": "V1 out 0 AC 20"
+ },
+ {
+  "group": "bad",
+  "task": "p04",
+  "what": "writes the answer as a formula",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"B1 out 0 V=20*V(in)\" is not allowed: only R, C, D, Q and U parts may be used",
+  "netlist": "B1 out 0 V=20*V(in)"
+ },
+ {
+  "group": "bad",
+  "task": "p02",
+  "what": "reads a file",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\".include /etc/passwd\" is not allowed: only R, C, D, Q and U parts may be used",
+  "netlist": ".include /etc/passwd\nR1 in out 16k\nC1 out 0 10n"
+ },
+ {
+  "group": "bad",
+  "task": "p02",
+  "what": "runs a command",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\".control\" is not allowed: only R, C, D, Q and U parts may be used",
+  "netlist": ".control\nshell touch /tmp/owned\n.endc\nR1 in out 16k"
+ },
+ {
+  "group": "bad",
+  "task": "p02",
+  "what": "hides a source behind a line break",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"+ V1\" is not allowed: only R, C, D, Q and U parts may be used",
+  "netlist": "R1 in out 16k\n+ V1\nC1 out 0 10n"
+ },
+ {
+  "group": "bad",
+  "task": "p02",
+  "what": "puts a formula in a value",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "cannot read the value \"{16k}\"",
+  "netlist": "R1 in out {16k}\nC1 out 0 10n"
+ },
+ {
+  "group": "bad",
+  "task": "p01",
+  "what": "uses the exact but unbuyable value",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "R1 = 4.683k is not a value you can buy",
+  "netlist": "R1 vcc out 4.683k\nR2 out 0 10k"
+ },
+ {
+  "group": "bad",
+  "task": "p01",
+  "what": "uses the input that is not there",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "R1 uses \"in\", which this request does not have",
+  "netlist": "R1 in out 5.1k\nR2 out 0 11k"
+ },
+ {
+  "group": "bad",
+  "task": "p11",
+  "what": "uses an op-amp where none is allowed",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "only these part types are allowed here: R, C",
+  "netlist": "U1 in out out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "p10",
+  "what": "uses an op-amp where none is allowed",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "only these part types are allowed here: R, C, Q, D",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m 0 1k"
+ },
+ {
+  "group": "bad",
+  "task": "p09",
+  "what": "plain wire instead of a buffer",
+  "passed": false,
+  "failed_at": "target",
+  "why": "input resistance at 1 kHz at least 500 kilohm: got 1.01 kohm",
+  "netlist": "R1 in out 10"
+ },
+ {
+  "group": "bad",
+  "task": "p04",
+  "what": "leaves a part hanging in the air",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"z\" is connected to only one part, so it leads nowhere",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k\nR4 out z 1k"
+ },
+ {
+  "group": "bad",
+  "task": "p14",
+  "what": "leaves the output floating behind a capacitor",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "C1 in out 1u\nC2 out a 1u\nC3 a 0 1u"
+ },
+ {
+  "group": "bad",
+  "task": "p03",
+  "what": "does nothing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 30 Hz at most -18.5 dB: got -9.55e-05 dB",
+  "netlist": "R1 in out 10\nR2 out 0 10meg"
+ },
+ {
+  "group": "bad",
+  "task": "s13",
+  "what": "has no memory: one threshold only",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.52 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k"
+ },
+ {
+  "group": "bad",
+  "task": "s16",
+  "what": "plain diode",
+  "passed": false,
+  "failed_at": "target",
+  "why": "highest output between 0.18 and 0.22 V: got 0.00179 V",
+  "netlist": "D1 in out 1N4148\nR1 out 0 10k"
+ },
+ {
+  "group": "bad",
+  "task": "s03",
+  "what": "one op-amp, too slow for 20 kHz",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 20 kHz between 39 and 41 dB: got 33.6 dB",
+  "netlist": "U1 in a out OPAMP\nR1 a 0 1k\nR2 out a 100k\nR3 a 0 100k"
+ },
+ {
+  "group": "bad",
+  "task": "s14",
+  "what": "plain resistor, not constant",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 2.43 mA",
+  "netlist": "R1 out 0 3.6k"
+ },
+ {
+  "group": "bad",
+  "task": "s06",
+  "what": "takes too much current from the pin",
+  "passed": false,
+  "failed_at": "target",
+  "why": "takes at most 0.5 mA from \"in\": got 2.55 mA",
+  "netlist": "R1 in b 1k\nQ1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "bad",
+  "task": "p01",
+  "what": "right on paper, but ordinary parts push it out",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 3.19 V",
+  "netlist": "R1 vcc out 5.6k\nR2 out 0 11k\nR3 out 0 10meg"
+ },
+ {
+  "group": "bad",
+  "task": "s04",
+  "what": "right on paper, but ordinary parts push it out",
+  "passed": false,
+  "failed_at": "target",
+  "why": "input resistance at 1 kHz at least 45 kilohm: got 44.9 kohm",
+  "netlist": "R1 in m 47k\nR2 m out 220k\nU1 0 m out OPAMP\nR3 m 0 10k\nR4 in 0 1meg"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 0.813 V",
+  "netlist": "R1 vcc out 51k\nR2 out 0 11k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 4.76 V",
+  "netlist": "R1 vcc out 510\nR2 out 0 11k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 3.93 V",
+  "netlist": "R1 vcc out 2.7k\nR2 out 0 11k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 0 V",
+  "netlist": "R2 out 0 11k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 4.56 V",
+  "netlist": "R1 vcc out 5.1k\nR2 out 0 110k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 0.879 V",
+  "netlist": "R1 vcc out 5.1k\nR2 out 0 1.1k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 2.55 V",
+  "netlist": "R1 vcc out 5.1k\nR2 out 0 5.6k"
+ },
+ {
+  "group": "broken",
+  "task": "p01",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 3.23 and 3.37 V: got 4.76 V",
+  "netlist": "R1 vcc out 5.1k"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.1 dB: got -3.72 dB",
+  "netlist": "R1 in out 160k\nC1 out 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.8 and -2.2 dB: got -0.0574 dB",
+  "netlist": "R1 in out 1.6k\nC1 out 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.8 and -2.2 dB: got -1.08 dB",
+  "netlist": "R1 in out 8.2k\nC1 out 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.1 dB: got -240 dB",
+  "netlist": "C1 out 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.1 dB: got -3.1 dB",
+  "netlist": "R1 in out 16k\nC1 out 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.8 and -2.2 dB: got -0.18 dB",
+  "netlist": "R1 in out 16k\nC1 out 0 1n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.8 and -2.2 dB: got -0.988 dB",
+  "netlist": "R1 in out 16k\nC1 out 0 4.7n"
+ },
+ {
+  "group": "broken",
+  "task": "p02",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.8 and -2.2 dB: got -0.138 dB",
+  "netlist": "R1 in out 16k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 30 Hz at most -18.5 dB: got -3.01 dB",
+  "netlist": "C1 in out 100n\nR1 out 0 56k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 300 Hz between -3.8 and -2.2 dB: got -20 dB",
+  "netlist": "C1 in out 1n\nR1 out 0 56k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 300 Hz between -3.8 and -2.2 dB: got -7.43 dB",
+  "netlist": "C1 in out 4.7n\nR1 out 0 56k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 300 Hz between -3.8 and -2.2 dB: got -240 dB",
+  "netlist": "R1 out 0 56k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 30 Hz at most -18.5 dB: got -5.03 dB",
+  "netlist": "C1 in out 10n\nR1 out 0 560k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 300 Hz between -3.8 and -2.2 dB: got -19.6 dB",
+  "netlist": "C1 in out 10n\nR1 out 0 5.6k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 300 Hz between -3.8 and -2.2 dB: got -7.05 dB",
+  "netlist": "C1 in out 10n\nR1 out 0 27k"
+ },
+ {
+  "group": "broken",
+  "task": "p03",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 30 Hz at most -18.5 dB: got -1.08 dB",
+  "netlist": "C1 in out 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.01 V but ends 4.96 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 fb in out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got -240 dB",
+  "netlist": "R1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 11.6 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 10k\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 45.2 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 100\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 31.4 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 510\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 6.02 dB",
+  "netlist": "U1 in fb out OPAMP\nR2 out fb 18k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 45.6 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 180k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 9.25 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 1.8k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 20.5 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 9.1k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 12.8 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR3 fb 0 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "real parts",
+  "why": "only 56 of 100 copies built from ordinary parts still work",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 180k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 29.2 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 1.8k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 26.4 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "p04",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 Hz between 25.6 and 26.4 dB: got 25.6 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got -3.23e-05 dB",
+  "netlist": "R1 in m 100k\nR2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got 40 dB",
+  "netlist": "R1 in m 1k\nR2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got 25.8 dB",
+  "netlist": "R1 in m 5.1k\nR2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got -240 dB",
+  "netlist": "R2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got 40 dB",
+  "netlist": "R1 in m 10k\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got -3.26e-05 dB",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got 14.2 dB",
+  "netlist": "R1 in m 10k\nR2 m out 51k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got 12.8 dB",
+  "netlist": "R1 in m 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 10k\nR2 m out 100k\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p05",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 19.6 and 20.4 dB: got -21.6 dB",
+  "netlist": "R1 in m 10k\nR2 m out 100k"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.3 and 0.3 dB: got -1.37 dB",
+  "netlist": "R1 in a 160k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -1.37 dB",
+  "netlist": "R1 in a 1.6k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -1.11 dB",
+  "netlist": "R1 in a 8.2k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.3 and 0.3 dB: got -1.37 dB",
+  "netlist": "R1 in a 16k\nR2 a p 160k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -1.36 dB",
+  "netlist": "R1 in a 16k\nR2 a p 1.6k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -1.11 dB",
+  "netlist": "R1 in a 16k\nR2 a p 8.2k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"p\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.3 and 0.3 dB: got 0.847 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 150n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -4.27 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 1.5n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 4 kHz at most -22 dB: got -19.7 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 8.2n\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got -4.58 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC2 p 0 6.8n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.3 and 0.3 dB: got -4.27 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 68n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got 0.858 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 680p\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got 1.62 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 3.3n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4 and -2 dB: got 0.012 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 out p out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p06",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.3 and 0.3 dB: got -20.9 dB",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got -20 dB",
+  "netlist": "R1 in m 100k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got 20 dB",
+  "netlist": "R1 in m 1k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got 5.85 dB",
+  "netlist": "R1 in m 5.1k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in\"",
+  "netlist": "R2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB: got -20 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 100k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB: got 20 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 1k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB: got 5.85 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 5.1k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in2\"",
+  "netlist": "R1 in m 10k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got 20 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got -20 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 1k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got -5.85 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 5.1k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got 6.73 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.95 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 10k\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p07",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB: got -14 dB",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 10k"
+ },
+ {
+  "group": "broken",
+  "task": "p08",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 9 and 11 mA: got 1.06 mA",
+  "netlist": "R1 vcc out 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p08",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 9 and 11 mA: got 89.9 mA",
+  "netlist": "R1 vcc out 30"
+ },
+ {
+  "group": "broken",
+  "task": "p08",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 9 and 11 mA: got 19.9 mA",
+  "netlist": "R1 vcc out 150"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.57 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 out in out OPAMP\nR1 in 0 1meg"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"out\"",
+  "netlist": "R1 in 0 1meg"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "R1: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out out OPAMP\nR1 in 0 10meg"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "input resistance at 1 kHz at least 500 kilohm: got 100 kohm",
+  "netlist": "U1 in out out OPAMP\nR1 in 0 100k"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "R1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out out OPAMP\nR1 in 0 510k"
+ },
+ {
+  "group": "broken",
+  "task": "p09",
+  "what": "R1: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -85.6 dB",
+  "netlist": "R1 vcc b 820k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -1.38 dB",
+  "netlist": "R1 vcc b 8.2k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -12.8 dB",
+  "netlist": "R1 vcc b 43k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -85.6 dB",
+  "netlist": "R2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -10.9 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 110k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -85.7 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 1.1k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 9.81 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 5.6k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -8.38 dB",
+  "netlist": "R1 vcc b 82k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "C1: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 10u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "C1: 10 times too small",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 100n\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 470n\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -240 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "Q1: collector and emitter swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 8.11 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 e b out NPN\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "Q1: wrong type",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -0.0845 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e PNP\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "Q1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"e\" is connected to only one part, so it leads nowhere",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nR3 vcc out 5.6k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -25.3 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 56k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 0.13 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 560\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 13.6 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 2.7k\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -6.7 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR4 e 0 510"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got -0.187 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 5.1k"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 14.7 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 51"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R4: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 18 and 22 dB: got 25.1 dB",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 270"
+ },
+ {
+  "group": "broken",
+  "task": "p10",
+  "what": "R4: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"e\" is connected to only one part, so it leads nowhere",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz at most -8.5 dB: got -0.501 dB",
+  "netlist": "C1 in a 470n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -10.9 dB",
+  "netlist": "C1 in a 4.7n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 22n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -240 dB",
+  "netlist": "R1 a 0 11k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz at most -8.5 dB: got -0.579 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 110k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -10.7 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 1.1k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 47n\nR1 a 0 5.6k\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz at most -8.5 dB: got -0.184 dB",
+  "netlist": "C1 in a 47n\nR2 a out 110k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -11.1 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 1.1meg\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz at most -8.5 dB: got -0.527 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 11k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz at most -8.5 dB: got -5.76 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 56k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -240 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nC2 out 0 470p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -3.5 and 0 dB: got -11.2 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 4.7n"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz at most -8.5 dB: got -0.534 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 47p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz at most -8.5 dB: got -5.25 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 220p"
+ },
+ {
+  "group": "broken",
+  "task": "p11",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz at most -8.5 dB: got -0.0991 dB",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R1 vcc r 240k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4.5 V when the input is 1.6 V: got -0.0314 V",
+  "netlist": "R1 vcc r 2.4k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4.5 V when the input is 1.6 V: got -0.0311 V",
+  "netlist": "R1 vcc r 12k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4.5 V when the input is 1.6 V: got -0.0314 V",
+  "netlist": "R1 vcc r 24k\nR2 r 0 100k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R1 vcc r 24k\nR2 r 0 1k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R1 vcc r 24k\nR2 r 0 5.1k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4.5 V when the input is 1.6 V: got -0.0314 V",
+  "netlist": "R1 vcc r 24k\nR3 r 0 750k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R3: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 7.5meg\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 75k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R3: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 390k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "R3: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nU1 in r out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.5 V when the input is 1.4 V: got 4.98 V",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 750k\nU1 r in out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "p12",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"out\"",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 750k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 4.55 V",
+  "netlist": "R1 in p 300k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got -1.07 V",
+  "netlist": "R1 in p 3k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got -0.282 V",
+  "netlist": "R1 in p 15k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 4.94 V",
+  "netlist": "R2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got -1.07 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 1meg\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 4.55 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 10k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 1.59 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 51k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got -1.3 V",
+  "netlist": "R1 in p 30k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at 0.50 V but ends 4.44 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 m p out OPAMP\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 0 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nR3 m 0 10k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 0.396 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 100k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 1.54 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 1k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 0.611 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 5.1k\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 0.385 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR4 out m 3k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 1.54 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 30k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 0.396 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 300"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R4: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.4 and 1.6 V when the input is 0 V: got 1.33 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 1.5k"
+ },
+ {
+  "group": "broken",
+  "task": "p13",
+  "what": "R4: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.4 and 0.6 V when the input is -1 V: got 4.98 V",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "D1: backwards",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output never below 2 V after 40 ms: got -2.46 V",
+  "netlist": "D1 out in 1N4148\nC1 out 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "D1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output never below 2 V after 40 ms: got 0 V",
+  "netlist": "C1 out 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "C1: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "D1 in out 1N4148\nC1 out 0 10u"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "ripple at most 0.1 V after 40 ms: got 0.212 V",
+  "netlist": "D1 in out 1N4148\nC1 out 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "D1 in out 1N4148\nC1 out 0 470n"
+ },
+ {
+  "group": "broken",
+  "task": "p14",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output never below 2 V after 40 ms: got -0.00755 V",
+  "netlist": "D1 in out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got nothing measurable",
+  "netlist": "R1 in out 150k\nC1 out 0 1u\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 1.04 ms",
+  "netlist": "R1 in out 1.5k\nC1 out 0 1u\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 5.1 ms",
+  "netlist": "R1 in out 7.5k\nC1 out 0 1u\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got nothing measurable",
+  "netlist": "C1 out 0 1u\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got nothing measurable",
+  "netlist": "R1 in out 15k\nC1 out 0 10u\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 1 ms",
+  "netlist": "R1 in out 15k\nC1 out 0 100n\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 4.7 ms",
+  "netlist": "R1 in out 15k\nC1 out 0 470n\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 0.000507 ms",
+  "netlist": "R1 in out 15k\nR2 in out 330k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R2: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 15k\nC1 out 0 1u\nR2 in out 3.3meg"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output passes 2.5 V between 9 and 11 ms after the input rises: got 7.18 ms",
+  "netlist": "R1 in out 15k\nC1 out 0 1u\nR2 in out 33k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R2: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 15k\nC1 out 0 1u\nR2 in out 160k"
+ },
+ {
+  "group": "broken",
+  "task": "p15",
+  "what": "R2: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 15k\nC1 out 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 m in out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz between -0.5 and 1 dB: got -240 dB",
+  "netlist": "R1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz between -0.5 and 1 dB: got 9.71 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 91k\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 5.55 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 910\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 15.1 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 4.7k\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"m\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "U1 in m out OPAMP\nR2 m g 1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 5.62 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 10k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 37.3 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 100\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 25.4 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 510\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"g\" is connected to only one part, so it leads nowhere",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nC1 g 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz between -0.5 and 1 dB: got 10 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 10 kHz between 19 and 20.6 dB: got 15 dB",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 47n"
+ },
+ {
+  "group": "broken",
+  "task": "p16",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"g\" is connected to only one part, so it leads nowhere",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 in 0 out OPAMP\nR1 in out 100k\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between -1.04 and -0.96 V at 10 microamps: got 0.1 V",
+  "netlist": "R1 in out 100k\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between -1.04 and -0.96 V at 10 microamps: got -4.98 V",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 1meg\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between -1.04 and -0.96 V at 10 microamps: got -0.0997 V",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 10k\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between -1.04 and -0.96 V at 10 microamps: got -0.51 V",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 51k\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"in\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "U1 0 in out OPAMP\nC1 in out 10p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "C1: 10 times too big",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 100k\nC1 in out 100p"
+ },
+ {
+  "group": "broken",
+  "task": "p17",
+  "what": "C1: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 100k"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 m p out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "R1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 5.21e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 100k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 346 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 1k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 660 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 5.1k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 p m out OPAMP\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 346 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 100k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 5.2e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 1k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 1.49e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 5.1k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR3 out m 4.7k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 47k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 8.56e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 470\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 1.85e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 2.4k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"m\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nC1 m 0 100n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 9.15e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got 2.02e+03 Hz",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 47n"
+ },
+ {
+  "group": "broken",
+  "task": "p18",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "repeats between 850 and 1150 times a second: got nothing measurable",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 0.354 V",
+  "netlist": "R1 vcc out 10k\nR2 out 0 1.5k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 3.05 V",
+  "netlist": "R1 vcc out 100\nR2 out 0 1.5k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 2.32 V",
+  "netlist": "R1 vcc out 510\nR2 out 0 1.5k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 0 V",
+  "netlist": "R2 out 0 1.5k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 2.68 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 15k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 0.421 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 150\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 1.32 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 750\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 2.83 V",
+  "netlist": "R1 vcc out 1k\nR3 out 0 15k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 1.86 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 150k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 1.36 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 1.5k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 1.74 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 7.5k"
+ },
+ {
+  "group": "broken",
+  "task": "s01",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 1.76 and 1.84 V: got 1.87 V",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -1 and 0.1 dB: got -6.07 dB",
+  "netlist": "R1 in out 10k\nC1 out 0 33n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -0.132 dB",
+  "netlist": "R1 in out 100\nC1 out 0 33n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -1.41 dB",
+  "netlist": "R1 in out 510\nC1 out 0 33n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -1 and 0.1 dB: got -240 dB",
+  "netlist": "C1 out 0 33n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -20.4 dB",
+  "netlist": "R1 in out 1k\nC1 out 0 330n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -0.866 dB",
+  "netlist": "R1 in out 1k\nC1 out 0 3.3n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -1.85 dB",
+  "netlist": "R1 in out 1k\nC1 out 0 18n"
+ },
+ {
+  "group": "broken",
+  "task": "s02",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 kHz between -4.2 and -2.4 dB: got -0.828 dB",
+  "netlist": "R1 in out 1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"b\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 a in b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got -240 dB",
+  "netlist": "R1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 25.7 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 10k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 59.4 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 100\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 45.6 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 510\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 20.1 dB",
+  "netlist": "U1 in a b OPAMP\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 59.4 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 91k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 25.7 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 910\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 35.2 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 4.7k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got -150 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "U2: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at 0.03 V but ends 4.96 V away: it latches, oscillates or is far too slow",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 c b out OPAMP\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "U2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got -240 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nR3 c 0 1k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 25.7 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 10k\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 59.4 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 100\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 45.6 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 510\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 20.1 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR4 out c 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 59.4 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 91k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 25.7 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 910"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R4: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 35.2 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 4.7k"
+ },
+ {
+  "group": "broken",
+  "task": "s03",
+  "what": "R4: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 39.3 and 40.7 dB: got 11.8 dB",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got -6.56 dB",
+  "netlist": "R1 in m 1meg\nR2 m out 470k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got 33.4 dB",
+  "netlist": "R1 in m 10k\nR2 m out 470k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got 19.3 dB",
+  "netlist": "R1 in m 51k\nR2 m out 470k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got -240 dB",
+  "netlist": "R2 m out 470k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got 33.4 dB",
+  "netlist": "R1 in m 100k\nR2 m out 4.7meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got -6.56 dB",
+  "netlist": "R1 in m 100k\nR2 m out 47k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got 7.6 dB",
+  "netlist": "R1 in m 100k\nR2 m out 240k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got 12.8 dB",
+  "netlist": "R1 in m 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 100k\nR2 m out 470k\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s04",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 13.04 and 13.84 dB: got -35.3 dB",
+  "netlist": "R1 in m 100k\nR2 m out 470k"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -21.5 dB: got -10.2 dB",
+  "netlist": "C1 in a 1u\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -21.7 dB",
+  "netlist": "C1 in a 10n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -8.15 dB",
+  "netlist": "C1 in a 47n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -240 dB",
+  "netlist": "C2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -21.5 dB: got -10.2 dB",
+  "netlist": "C1 in a 100n\nC2 a p 1u\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -21.7 dB",
+  "netlist": "C1 in a 100n\nC2 a p 10n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -8.15 dB",
+  "netlist": "C1 in a 100n\nC2 a p 47n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -115 dB",
+  "netlist": "C1 in a 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -21.5 dB: got -15.3 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 56k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -19.5 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 560\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -5.28 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 2.7k\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR2 p 0 11k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -21.5 dB: got 1.25 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 110k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -24.7 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 1.1k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 200 Hz between -4.2 and -2 dB: got -9.6 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 5.6k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"p\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nU1 p out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 out p out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s05",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -21.5 dB: got -13.5 dB",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "real parts",
+  "why": "only 58 of 100 copies built from ordinary parts still work",
+  "netlist": "R1 in b 100k\nQ1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "takes at most 0.5 mA from \"in\": got 2.55 mA",
+  "netlist": "R1 in b 1k\nQ1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "takes at most 0.5 mA from \"in\": got 0.506 mA",
+  "netlist": "R1 in b 5.1k\nQ1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in\"",
+  "netlist": "Q1 c b 0 NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "Q1: collector and emitter swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 4 and 6 mA when \"in\" is 3.3 V: got 0.186 mA",
+  "netlist": "R1 in b 10k\nQ1 0 b c NPN\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "Q1: wrong type",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 4 and 6 mA when \"in\" is 3.3 V: got 0.456 mA",
+  "netlist": "R1 in b 10k\nQ1 c b 0 PNP\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "Q1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"b\" is connected to only one part, so it leads nowhere",
+  "netlist": "R1 in b 10k\nR2 out c 1.3k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 4 and 6 mA when \"in\" is 3.3 V: got 0.551 mA",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 13k"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 4 and 6 mA when \"in\" is 3.3 V: got 34.5 mA",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 130"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "LED current between 4 and 6 mA when \"in\" is 3.3 V: got 10.2 mA",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 680"
+ },
+ {
+  "group": "broken",
+  "task": "s06",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"out\"",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -11.9 dB",
+  "netlist": "R1 in a 100k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 12.7 dB",
+  "netlist": "R1 in a 1k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 13.6 dB",
+  "netlist": "R1 in a 5.1k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -240 dB",
+  "netlist": "R2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 6.65 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 68k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -10.6 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 680\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 5.75 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 3.3k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 6.15 dB",
+  "netlist": "R1 in a 10k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -15.5 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 100n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 4.49 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 1n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 7.71 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 4.7n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 3.71 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz at most -3 dB: got 4.46 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 100n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -15.5 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 1n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 1.13 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 4.7n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -113 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nR3 m out 62k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz at most -3 dB: got 4.85 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 620k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -16.3 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 6.2k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got 0.424 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 30k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"m\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s07",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between 9 and 11 dB: got -14.9 dB",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got -14.2 dB",
+  "netlist": "R1 in m 510k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got 25.8 dB",
+  "netlist": "R1 in m 5.1k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got 11.4 dB",
+  "netlist": "R1 in m 27k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in\"",
+  "netlist": "R2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB: got -6.02 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 200k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB: got 34 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 2k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB: got 20 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 10k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in2\"",
+  "netlist": "R1 in m 51k\nR3 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got 25.8 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got -14.2 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 10k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got -0.000116 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 51k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got 1.75 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s08",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB: got -32.9 dB",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4 V, 500 ms after the input rises: got 0.825 V",
+  "netlist": "R1 in out 270k\nC1 out 0 10u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 1 V, 50 ms after the input rises: got 4.21 V",
+  "netlist": "R1 in out 2.7k\nC1 out 0 10u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 1 V, 50 ms after the input rises: got 1.59 V",
+  "netlist": "R1 in out 13k\nC1 out 0 10u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4 V, 500 ms after the input rises: got 0 V",
+  "netlist": "C1 out 0 10u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least 4 V, 500 ms after the input rises: got 0.843 V",
+  "netlist": "R1 in out 27k\nC1 out 0 100u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 1 V, 50 ms after the input rises: got 4.14 V",
+  "netlist": "R1 in out 27k\nC1 out 0 1u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 1 V, 50 ms after the input rises: got 1.62 V",
+  "netlist": "R1 in out 27k\nC1 out 0 4.7u"
+ },
+ {
+  "group": "broken",
+  "task": "s09",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 1 V, 50 ms after the input rises: got 4.87 V",
+  "netlist": "R1 in out 27k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -11.4 dB",
+  "netlist": "R1 in a 470k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -7.04 dB",
+  "netlist": "R1 in a 4.7k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 24k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -35.5 dB",
+  "netlist": "R2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -6.37 dB",
+  "netlist": "R1 in a 47k\nR2 a out 470k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -12.8 dB",
+  "netlist": "R1 in a 47k\nR2 a out 4.7k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R2: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 24k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -26.8 dB",
+  "netlist": "R1 in a 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -4.63 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 680n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C1: 10 times too small",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 6.8n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 33n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C1: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -4.63 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 680n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C4: 10 times too small",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 6.8n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C4: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 33n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C4: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -6.91 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 680n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -14.1 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 6.8n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C2: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 33n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -13.1 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC3 b out 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 5 Hz between -3 and 0.1 dB: got -8.8 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 680n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -9.01 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 6.8n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C3: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 33n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "C3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -7.5 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nR3 b 0 24k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -11 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 240k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 50 Hz at most -15 dB: got -13.6 dB",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 2.4k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R3: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 12k"
+ },
+ {
+  "group": "broken",
+  "task": "s10",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"b\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -0.4 and 0.4 dB: got -2.99 dB",
+  "netlist": "R1 in m 100k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got 2.99 dB",
+  "netlist": "R1 in m 1k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -0.4 and 0.4 dB: got 3.86 dB",
+  "netlist": "R1 in m 5.1k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -0.4 and 0.4 dB: got -3.03 dB",
+  "netlist": "R2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got 2.99 dB",
+  "netlist": "R1 in m 10k\nR2 m out 100k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -0.4 and 0.4 dB: got -2.99 dB",
+  "netlist": "R1 in m 10k\nR2 m out 1k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -0.4 and 0.4 dB: got -2.02 dB",
+  "netlist": "R1 in m 10k\nR2 m out 5.1k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -7.25 dB",
+  "netlist": "R1 in m 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -169 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 160k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -11.6 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 1.6k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -54.6 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 8.2k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"p\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nC1 p 0 10n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -169 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 100n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -11.6 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 1n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -50.7 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 4.7n\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "phase at 1 kHz between -100 and -80 degrees: got -0.105 deg",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.96 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 m p out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s11",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -9.54 dB",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 11.1 dB",
+  "netlist": "R1 in p 100k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 14.9 dB",
+  "netlist": "R1 in p 1k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 14.5 dB",
+  "netlist": "R1 in p 5.1k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in\"",
+  "netlist": "R2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 14.9 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 510k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 11.1 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 5.1k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for what both share at 1 kHz at most -20 dB: got -3.76 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 27k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 15 dB",
+  "netlist": "R1 in p 10k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got -1.05 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 100k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 33.5 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 1k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 19.6 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 5.1k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in2\"",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR4 m out 51k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 33.5 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 510k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got -1.05 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 5.1k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R4: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 9.24 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 27k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "R4: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got 12 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nU1 p m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.97 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 m p out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s12",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain for the difference at 1 kHz between 13.5 and 14.5 dB: got -23 dB",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.5 V",
+  "netlist": "U1 in p out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"in\"",
+  "netlist": "R1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 1.88 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 100k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 4.57 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 1k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 3.56 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 5.1k\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "netlist": "U1 p in out OPAMP\nR2 p 0 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 4.69 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 100k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 0.659 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 1k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.17 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 5.1k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR3 out p 20k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.57 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 200k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 4.27 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 2k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 3.34 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s13",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.52 V",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 3.73e-06 mA",
+  "netlist": "R1 vcc b 120k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 7.01 mA",
+  "netlist": "R1 vcc b 1.2k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 3.43 mA",
+  "netlist": "R1 vcc b 6.2k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 1.8e-08 mA",
+  "netlist": "R2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 6.67 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 47k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 3.73e-06 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 470\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 0.908 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 2.4k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 8.41 mA",
+  "netlist": "R1 vcc b 12k\nQ1 out b e NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "Q1: collector and emitter swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 0.268 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 e b out NPN\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "Q1: wrong type",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 2.76 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e PNP\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "Q1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "nothing is connected to \"out\"",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nR3 e 0 910"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 0.208 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 9.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 16.1 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 91"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "current between 1.8 and 2.2 mA with a 100 ohm load: got 3.75 mA",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 470"
+ },
+ {
+  "group": "broken",
+  "task": "s14",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"e\" is connected to only one part, so it leads nowhere",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output between 0.17 and 0.21 V when the input is 0.2 V: got 0.165 V",
+  "netlist": "R1 in out 20k\nD1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "R1: 10 times too small",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 200\nD1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "R1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 1k\nD1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.9 V when the input is 5 V: got -1.86e-70 V",
+  "netlist": "D1 out 0 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "D1: backwards",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.9 V when the input is 5 V: got 4.9 V",
+  "netlist": "R1 in out 2k\nD1 0 out 1N4148\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "D1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at most 0.9 V when the input is 5 V: got 4.9 V",
+  "netlist": "R1 in out 2k\nD2 0 out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "D2: backwards",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least -0.9 V when the input is -5 V: got -4.9 V",
+  "netlist": "R1 in out 2k\nD1 out 0 1N4148\nD2 out 0 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s15",
+  "what": "D2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output at least -0.9 V when the input is -5 V: got -4.9 V",
+  "netlist": "R1 in out 2k\nD1 out 0 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "target",
+  "why": "highest output between 0.18 and 0.22 V: got 4.43 V",
+  "netlist": "U1 out in a OPAMP\nD1 a out 1N4148\nR1 out 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" is connected to only one part, so it leads nowhere",
+  "netlist": "D1 a out 1N4148\nR1 out 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "D1: backwards",
+  "passed": false,
+  "failed_at": "target",
+  "why": "highest output between 0.18 and 0.22 V: got 0.00432 V",
+  "netlist": "U1 in out a OPAMP\nD1 out a 1N4148\nR1 out 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "D1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" is connected to only one part, so it leads nowhere",
+  "netlist": "U1 in out a OPAMP\nR1 out 0 10k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "lowest output between -0.02 and 0.02 V: got -0.0209 V",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 100k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "R1: 10 times too small",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 1k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "R1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 5.1k"
+ },
+ {
+  "group": "broken",
+  "task": "s16",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "lowest output between -0.02 and 0.02 V: got -0.0367 V",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -2.14 dB",
+  "netlist": "R1 in a 160k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -0.129 dB",
+  "netlist": "R1 in a 1.6k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -0.672 dB",
+  "netlist": "R1 in a 8.2k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"a\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -2.14 dB",
+  "netlist": "R1 in a 16k\nR2 a b 160k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -0.125 dB",
+  "netlist": "R1 in a 16k\nR2 a b 1.6k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -0.671 dB",
+  "netlist": "R1 in a 16k\nR2 a b 8.2k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"b\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got 0.68 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 100n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "real parts",
+  "why": "only 94 of 100 copies built from ordinary parts still work",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 1n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C1: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 4.7n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C1: missing",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -5.45 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 82n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got 2.7 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 820p\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C2: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got 2.16 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 3.9n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got 2.09 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"c\" should rest at -0.00 V but ends 5.03 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 c b c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"c\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -24.9 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 160k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 4 kHz at most -40 dB: got -28.3 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 1.6k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R3: half",
+  "passed": false,
+  "failed_at": "real parts",
+  "why": "only 91 of 100 copies built from ordinary parts still work",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 8.2k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R3: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"d\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -24.9 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 160k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 4 kHz at most -40 dB: got -28.4 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 1.6k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R4: half",
+  "passed": false,
+  "failed_at": "real parts",
+  "why": "only 90 of 100 copies built from ordinary parts still work",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 8.2k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "R4: missing",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "\"e\" has no steady path to ground, so its voltage is undefined",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C3: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got 0.9 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 270n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C3: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -5.89 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 2.7n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C3: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 15n\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C3: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -6.47 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC4 e 0 3.9n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C4: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -1.55 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 39n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C4: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 4 kHz at most -40 dB: got -21 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 390p\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C4: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 1 kHz between -4.5 and -1.5 dB: got -0.27 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 1.8n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "C4: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 4 kHz at most -40 dB: got -22.5 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nU2 e out out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "U2: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.00 V but ends 4.98 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 out e out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s17",
+  "what": "U2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between -0.4 and 0.4 dB: got -16.3 dB",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got -0.155 dB",
+  "netlist": "R1 in m 160k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 0.1 Hz at most 46 dB: got 55.9 dB",
+  "netlist": "R1 in m 1.6k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 25.6 dB",
+  "netlist": "R1 in m 8.2k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got -240 dB",
+  "netlist": "C1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "C1: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got -0.0479 dB",
+  "netlist": "R1 in m 16k\nC1 m out 100n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "C1: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 34.4 dB",
+  "netlist": "R1 in m 16k\nC1 m out 1n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "C1: half",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 26 dB",
+  "netlist": "R1 in m 16k\nC1 m out 4.7n\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "C1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 35.9 dB",
+  "netlist": "R1 in m 16k\nR2 m out 1meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R2: 10 times too big",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 0.1 Hz at most 46 dB: got 55.9 dB",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 10meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R2: 10 times too small",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 14.5 dB",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 100k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R2: half",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 510k\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "R2: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got 11.6 dB",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "U1: inputs swapped",
+  "passed": false,
+  "failed_at": "wakes up",
+  "why": "\"out\" should rest at -0.02 V but ends 4.96 V away: it latches, oscillates or is far too slow",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 m 0 out OPAMP"
+ },
+ {
+  "group": "broken",
+  "task": "s18",
+  "what": "U1: missing",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain at 100 Hz between 19 and 21 dB: got -24.3 dB",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg"
+ }
+]

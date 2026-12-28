@@ -1,0 +1,1233 @@
+[
+ {
+  "id": "p01",
+  "kind": "divider",
+  "group": "practice",
+  "title": "3.3 V from a 5 V supply",
+  "story": "Make a steady 3.3 V from a 5 V supply for a sensor input that behaves like 100 kilohm to ground.",
+  "ports": [
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "vcc",
+     "from": 5,
+     "to": 5,
+     "step": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output between 3.23 and 3.37 V",
+    "bench": 0,
+    "m": "v",
+    "min": 3.23,
+    "max": 3.37,
+    "unit": "V",
+    "scale": 0.07000000000000006,
+    "at": 5
+   },
+   {
+    "name": "draws at most 1 mA from the supply",
+    "bench": 0,
+    "m": "isupply",
+    "min": null,
+    "max": 1,
+    "unit": "mA",
+    "scale": 0.3,
+    "at": 5
+   }
+  ],
+  "reference": "R1 vcc out 5.1k\nR2 out 0 11k",
+  "max_parts": 6
+ },
+ {
+  "id": "p02",
+  "kind": "low-pass",
+  "group": "practice",
+  "title": "Cut everything above 1 kHz",
+  "story": "Pass slow signals and weaken everything above 1 kHz. A simple gentle filter is enough.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     10000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": -0.4,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -3.8 and -2.2 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -3.8,
+    "max": -2.2,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 10 kHz at most -18.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10000,
+    "min": null,
+    "max": -18.5,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in out 16k\nC1 out 0 10n",
+  "max_parts": 6
+ },
+ {
+  "id": "p03",
+  "kind": "high-pass",
+  "group": "practice",
+  "title": "Remove rumble below 300 Hz",
+  "story": "Remove slow rumble below 300 Hz and pass everything faster. A simple gentle filter is enough.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     30,
+     300,
+     5000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 30 Hz at most -18.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 30,
+    "min": null,
+    "max": -18.5,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 300 Hz between -3.8 and -2.2 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 300,
+    "min": -3.8,
+    "max": -2.2,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 5 kHz between -0.4 and 0.1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 5000,
+    "min": -0.4,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "C1 in out 10n\nR1 out 0 56k",
+  "max_parts": 6
+ },
+ {
+  "id": "p04",
+  "kind": "amplifier",
+  "group": "practice",
+  "title": "Make a signal 20 times bigger",
+  "story": "Amplify a small signal 20 times without turning it upside down.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     10,
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 10 Hz between 25.6 and 26.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10,
+    "min": 25.6,
+    "max": 26.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between 25.6 and 26.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 25.6,
+    "max": 26.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "bench": 0,
+    "m": "phase",
+    "min": -10,
+    "max": 10,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   }
+  ],
+  "reference": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k",
+  "max_parts": 8
+ },
+ {
+  "id": "p05",
+  "kind": "inverting amplifier",
+  "group": "practice",
+  "title": "Flip a signal and make it 10 times bigger",
+  "story": "Amplify a signal 10 times and turn it upside down. The input must look like about 10 kilohm to whatever drives it.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 1 kHz between 19.6 and 20.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 19.6,
+    "max": 20.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "bench": 0,
+    "m": "phase360",
+    "min": 170,
+    "max": 190,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
+   },
+   {
+    "name": "input resistance at 1 kHz between 9 and 11 kilohm",
+    "bench": 0,
+    "m": "zin",
+    "min": 9,
+    "max": 11,
+    "unit": "kohm",
+    "scale": 1.0,
+    "f": 1000
+   }
+  ],
+  "reference": "R1 in m 10k\nR2 m out 100k\nU1 0 m out OPAMP",
+  "max_parts": 8
+ },
+ {
+  "id": "p06",
+  "kind": "second-order low-pass",
+  "group": "practice",
+  "title": "Cut sharply above 1 kHz",
+  "story": "Pass everything well below 1 kHz untouched and cut sharply above it, twice as steeply as a simple filter.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     4000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz between -0.3 and 0.3 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": -0.3,
+    "max": 0.3,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -4 and -2 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -4,
+    "max": -2,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 4 kHz at most -22 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 4000,
+    "min": null,
+    "max": -22,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP",
+  "max_parts": 10
+ },
+ {
+  "id": "p07",
+  "kind": "mixer",
+  "group": "practice",
+  "title": "Mix two signals equally",
+  "story": "Add two signals together at equal strength. The result may be upside down.",
+  "ports": [
+   "in",
+   "in2",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in2": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB",
+    "bench": 1,
+    "m": "gain",
+    "f": 1000,
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP",
+  "max_parts": 10,
+  "must_use": [
+   "in",
+   "in2"
+  ]
+ },
+ {
+  "id": "p08",
+  "kind": "LED driver",
+  "group": "practice",
+  "title": "Light an LED at 10 mA from 5 V",
+  "story": "Light a red LED from a 5 V supply at a safe 10 mA. The LED is already wired from \"out\" to ground.",
+  "ports": [
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 5
+  },
+  "given": [
+   {
+    "ref": "DLED",
+    "kind": "D",
+    "nodes": [
+     "out",
+     "ledk"
+    ],
+    "value": "LED"
+   },
+   {
+    "ref": "RSENSE",
+    "kind": "R",
+    "nodes": [
+     "ledk",
+     "0"
+    ],
+    "value": 1.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "vcc",
+     "from": 5,
+     "to": 5,
+     "step": 1
+    },
+    "watch": [
+     "ledk"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "name": "LED current between 9 and 11 mA",
+    "bench": 0,
+    "m": "sense",
+    "min": 9,
+    "max": 11,
+    "unit": "mA",
+    "scale": 1.0,
+    "at": 5,
+    "ohm": 1
+   }
+  ],
+  "reference": "R1 vcc out 300",
+  "max_parts": 4
+ },
+ {
+  "id": "p09",
+  "kind": "buffer",
+  "group": "practice",
+  "title": "Protect a weak signal from a heavy load",
+  "story": "Copy a signal exactly while barely loading its source, and drive a 1 kilohm load.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 1 kHz between -0.3 and 0.3 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -0.3,
+    "max": 0.3,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "input resistance at 1 kHz at least 500 kilohm",
+    "bench": 0,
+    "m": "zin",
+    "min": 500,
+    "max": null,
+    "unit": "kohm",
+    "scale": 200,
+    "f": 1000
+   }
+  ],
+  "reference": "U1 in out out OPAMP\nR1 in 0 1meg",
+  "max_parts": 6
+ },
+ {
+  "id": "p10",
+  "kind": "transistor amplifier",
+  "group": "practice",
+  "title": "Amplify 10 times with one transistor",
+  "story": "Amplify a small signal about 10 times from a 9 V battery without any op-amp. Being upside down is fine.",
+  "ports": [
+   "in",
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 9
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     1000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "vcc",
+     "from": 9,
+     "to": 9,
+     "step": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 1 kHz between 18 and 22 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": 18,
+    "max": 22,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "output rests between 3 and 7 V",
+    "bench": 1,
+    "m": "v",
+    "min": 3,
+    "max": 7,
+    "unit": "V",
+    "scale": 2.0,
+    "at": 9
+   }
+  ],
+  "reference": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510",
+  "max_parts": 10,
+  "only": "RCQD"
+ },
+ {
+  "id": "p11",
+  "kind": "band-pass",
+  "group": "practice",
+  "title": "Keep only the voice band",
+  "story": "Keep the middle of the voice band around 1 kHz and weaken both low rumble and high hiss, using only resistors and capacitors.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     100,
+     1000,
+     10000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 100 Hz at most -8.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 100,
+    "min": null,
+    "max": -8.5,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 1 kHz between -3.5 and 0 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 1000,
+    "min": -3.5,
+    "max": 0,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 10 kHz at most -8.5 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10000,
+    "min": null,
+    "max": -8.5,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p",
+  "max_parts": 8,
+  "only": "RC"
+ },
+ {
+  "id": "p12",
+  "kind": "comparator",
+  "group": "practice",
+  "title": "Alarm when a voltage passes 1.5 V",
+  "story": "Switch the output fully on when the input is above 1.5 V and fully off when it is below.",
+  "ports": [
+   "in",
+   "vcc"
+  ],
+  "supply": {
+   "vcc": 5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "in",
+     "from": 1.4,
+     "to": 1.6,
+     "step": 0.1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output at most 0.5 V when the input is 1.4 V",
+    "bench": 0,
+    "m": "v",
+    "min": null,
+    "max": 0.5,
+    "unit": "V",
+    "scale": 1,
+    "at": 1.4
+   },
+   {
+    "name": "output at least 4.5 V when the input is 1.6 V",
+    "bench": 0,
+    "m": "v",
+    "min": 4.5,
+    "max": null,
+    "unit": "V",
+    "scale": 1,
+    "at": 1.6
+   }
+  ],
+  "reference": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP",
+  "max_parts": 8,
+  "dc": {
+   "in": 1.0
+  },
+  "must_use": [
+   "in"
+  ]
+ },
+ {
+  "id": "p13",
+  "kind": "level shifter",
+  "group": "practice",
+  "title": "Move a +/-1 V signal up to 0.5 to 2.5 V",
+  "story": "A sensor swings between -1 V and +1 V, but the next chip only accepts positive voltages. Add 1.5 V and keep the size the same.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "in",
+     "from": -1,
+     "to": 1,
+     "step": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output between 0.4 and 0.6 V when the input is -1 V",
+    "bench": 0,
+    "m": "v",
+    "min": 0.4,
+    "max": 0.6,
+    "unit": "V",
+    "scale": 0.09999999999999998,
+    "at": -1
+   },
+   {
+    "name": "output between 1.4 and 1.6 V when the input is 0 V",
+    "bench": 0,
+    "m": "v",
+    "min": 1.4,
+    "max": 1.6,
+    "unit": "V",
+    "scale": 0.10000000000000009,
+    "at": 0
+   },
+   {
+    "name": "output between 2.4 and 2.6 V when the input is 1 V",
+    "bench": 0,
+    "m": "v",
+    "min": 2.4,
+    "max": 2.6,
+    "unit": "V",
+    "scale": 0.10000000000000009,
+    "at": 1
+   }
+  ],
+  "reference": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k",
+  "max_parts": 10
+ },
+ {
+  "id": "p14",
+  "kind": "peak detector",
+  "group": "practice",
+  "title": "Turn a 1 kHz tone into a steady voltage",
+  "story": "Turn a 1 kHz tone with 3 V peaks into a steady positive voltage that follows its peak.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 100000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.05,
+    "step": 5e-06,
+    "wave": {
+     "in": {
+      "kind": "sine",
+      "amp": 3,
+      "f": 1000
+     }
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output never below 2 V after 40 ms",
+    "bench": 0,
+    "m": "min",
+    "min": 2,
+    "max": null,
+    "unit": "V",
+    "scale": 0.5,
+    "t0": 0.04,
+    "t1": 0.05
+   },
+   {
+    "name": "ripple at most 0.1 V after 40 ms",
+    "bench": 0,
+    "m": "pp",
+    "min": null,
+    "max": 0.1,
+    "unit": "V",
+    "scale": 0.1,
+    "t0": 0.04,
+    "t1": 0.05
+   }
+  ],
+  "reference": "D1 in out 1N4148\nC1 out 0 1u",
+  "max_parts": 6,
+  "only": "RCD"
+ },
+ {
+  "id": "p15",
+  "kind": "delay",
+  "group": "practice",
+  "title": "Wait 10 ms before switching",
+  "story": "When 5 V arrives at the input, the output should climb slowly and pass 2.5 V after 10 ms.",
+  "ports": [
+   "in"
+  ],
+  "supply": {},
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 1000000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.05,
+    "step": 2e-05,
+    "wave": {
+     "in": {
+      "kind": "step",
+      "v0": 0,
+      "v1": 5,
+      "t0": 0,
+      "rise": 1e-06
+     }
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output passes 2.5 V between 9 and 11 ms after the input rises",
+    "bench": 0,
+    "m": "t_cross",
+    "min": 9,
+    "max": 11,
+    "unit": "ms",
+    "scale": 1.0,
+    "level": 2.5
+   }
+  ],
+  "reference": "R1 in out 15k\nC1 out 0 1u\nR2 in out 330k",
+  "max_parts": 6
+ },
+ {
+  "id": "p16",
+  "kind": "treble boost",
+  "group": "practice",
+  "title": "Boost the treble 10 times, leave the bass",
+  "story": "Leave low notes alone and make high notes 10 times stronger.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "ac",
+    "f": [
+     50,
+     10000
+    ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "gain at 50 Hz between -0.5 and 1 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 50,
+    "min": -0.5,
+    "max": 1,
+    "unit": "dB",
+    "scale": 3
+   },
+   {
+    "name": "gain at 10 kHz between 19 and 20.6 dB",
+    "bench": 0,
+    "m": "gain",
+    "f": 10000,
+    "min": 19,
+    "max": 20.6,
+    "unit": "dB",
+    "scale": 3
+   }
+  ],
+  "reference": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n",
+  "max_parts": 10
+ },
+ {
+  "id": "p17",
+  "kind": "light sensor amplifier",
+  "group": "practice",
+  "title": "Turn a tiny sensor current into a voltage",
+  "story": "A light sensor pushes 0 to 20 microamps into \"in\". Turn every 10 microamps into -1 V.",
+  "ports": [
+   "in",
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "in",
+     "from": 0,
+     "to": 2e-05,
+     "step": 1e-05
+    },
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "output between -0.05 and 0.05 V with no current",
+    "bench": 0,
+    "m": "v",
+    "min": -0.05,
+    "max": 0.05,
+    "unit": "V",
+    "scale": 0.05,
+    "at": 0
+   },
+   {
+    "name": "output between -1.04 and -0.96 V at 10 microamps",
+    "bench": 0,
+    "m": "v",
+    "min": -1.04,
+    "max": -0.96,
+    "unit": "V",
+    "scale": 0.040000000000000036,
+    "at": 1e-05
+   },
+   {
+    "name": "output between -2.08 and -1.92 V at 20 microamps",
+    "bench": 0,
+    "m": "v",
+    "min": -2.08,
+    "max": -1.92,
+    "unit": "V",
+    "scale": 0.08000000000000007,
+    "at": 2e-05
+   }
+  ],
+  "reference": "U1 0 in out OPAMP\nR1 in out 100k\nC1 in out 10p",
+  "max_parts": 8,
+  "current_ports": [
+   "in"
+  ],
+  "must_use": [
+   "in"
+  ]
+ },
+ {
+  "id": "p18",
+  "kind": "oscillator",
+  "group": "practice",
+  "title": "Make a 1 kHz tone from nothing",
+  "story": "Produce a repeating 1 kHz wave with no input at all.",
+  "ports": [
+   "vcc",
+   "vee"
+  ],
+  "supply": {
+   "vcc": 5,
+   "vee": -5
+  },
+  "given": [
+   {
+    "ref": "RLOAD",
+    "kind": "R",
+    "nodes": [
+     "out",
+     "0"
+    ],
+    "value": 10000.0
+   }
+  ],
+  "benches": [
+   {
+    "kind": "tran",
+    "stop": 0.02,
+    "step": 5e-06,
+    "wave": {},
+    "uic": true,
+    "watch": []
+   }
+  ],
+  "checks": [
+   {
+    "name": "repeats between 850 and 1150 times a second",
+    "bench": 0,
+    "m": "freq",
+    "min": 850,
+    "max": 1150,
+    "unit": "Hz",
+    "scale": 150.0,
+    "t0": 0.008,
+    "t1": 0.02
+   },
+   {
+    "name": "swings at least 6 V from top to bottom",
+    "bench": 0,
+    "m": "pp",
+    "min": 6,
+    "max": null,
+    "unit": "V",
+    "scale": 3,
+    "t0": 0.008,
+    "t1": 0.02
+   }
+  ],
+  "reference": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n",
+  "max_parts": 10,
+  "bistable": true
+ }
+]

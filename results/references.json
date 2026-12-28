@@ -1,0 +1,2378 @@
+[
+ {
+  "task": "p01",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 5.1k\nR2 out 0 11k",
+  "ngspice": [
+   {
+    "name": "output between 3.23 and 3.37 V",
+    "unit": "V",
+    "value": 3.3011223816097477,
+    "min": 3.23,
+    "max": 3.37,
+    "ok": true
+   },
+   {
+    "name": "draws at most 1 mA from the supply",
+    "unit": "mA",
+    "value": 0.33311325850789264,
+    "min": null,
+    "max": 1,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output between 3.23 and 3.37 V",
+    "unit": "V",
+    "value": 3.30112238161,
+    "min": 3.23,
+    "max": 3.37,
+    "ok": true
+   },
+   {
+    "name": "draws at most 1 mA from the supply",
+    "unit": "mA",
+    "value": 0.33311325850789997,
+    "min": null,
+    "max": 1,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 2.5224267119483557e-13
+   },
+   {
+    "ok": true,
+    "share_of_range": 1.5026636097042516e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p02",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 16k\nC1 out 0 10n",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.18018768366185955,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -3.8 and -2.2 dB",
+    "unit": "dB",
+    "value": -3.1024785049989494,
+    "min": -3.8,
+    "max": -2.2,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.090130025973384,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.18018768366211946,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -3.8 and -2.2 dB",
+    "unit": "dB",
+    "value": -3.1024785049988184,
+    "min": -3.8,
+    "max": -2.2,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.090130025972954,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 4.3009005008275544e-13,
+    "phase_deg": 3.3573144264663073e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 3.0549894140402763e-12,
+    "phase_deg": 6.6284728745812854e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p03",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in out 10n\nR1 out 0 56k",
+  "ngspice": [
+   {
+    "name": "gain at 30 Hz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.04667450634065,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 300 Hz between -3.8 and -2.2 dB",
+    "unit": "dB",
+    "value": -3.0120479894275283,
+    "min": -3.8,
+    "max": -2.2,
+    "ok": true
+   },
+   {
+    "name": "gain at 5 kHz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.015619069621353539,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 30 Hz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.04667450634028,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 300 Hz between -3.8 and -2.2 dB",
+    "unit": "dB",
+    "value": -3.0120479894276153,
+    "min": -3.8,
+    "max": -2.2,
+    "ok": true
+   },
+   {
+    "name": "gain at 5 kHz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.015619069621623068,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 3.664444372902414e-13,
+    "phase_deg": 5.148208792032804e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.3471806364071044e-12,
+    "phase_deg": 3.928687404742976e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p04",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k",
+  "ngspice": [
+   {
+    "name": "gain at 10 Hz between 25.6 and 26.4 dB",
+    "unit": "dB",
+    "value": 26.020422884911607,
+    "min": 25.6,
+    "max": 26.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 25.6 and 26.4 dB",
+    "unit": "dB",
+    "value": 26.01894345775877,
+    "min": 25.6,
+    "max": 26.4,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -1.0575152991489563,
+    "min": -10,
+    "max": 10,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 10 Hz between 25.6 and 26.4 dB",
+    "unit": "dB",
+    "value": 26.020422884912996,
+    "min": 25.6,
+    "max": 26.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 25.6 and 26.4 dB",
+    "unit": "dB",
+    "value": 26.01894345776077,
+    "min": 25.6,
+    "max": 26.4,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -1.0575152991487415,
+    "min": -10,
+    "max": 10,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.9961578557650747e-12,
+    "phase_deg": 2.1485084393382057e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 2.1697367997451667e-12,
+    "phase_deg": 2.1081145723069804e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p05",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 m out 100k\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 1 kHz between 19.6 and 20.4 dB",
+    "unit": "dB",
+    "value": 19.999459336135295,
+    "min": 19.6,
+    "max": 20.4,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.42076585718837,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz between 9 and 11 kilohm",
+    "unit": "kohm",
+    "value": 10.000608126242472,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 1 kHz between 19.6 and 20.4 dB",
+    "unit": "dB",
+    "value": 19.999459336135132,
+    "min": 19.6,
+    "max": 20.4,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.42076585718843,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz between 9 and 11 kilohm",
+    "unit": "kohm",
+    "value": 10.00060812624274,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.6682865171372025e-13,
+    "phase_deg": 4.110912737252534e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 4.271970676831167e-13,
+    "phase_deg": 2.968124004479685e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p06",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": 0.008012913518278209,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -4 and -2 dB",
+    "unit": "dB",
+    "value": -2.7192218800800694,
+    "min": -4,
+    "max": -2,
+    "ok": true
+   },
+   {
+    "name": "gain at 4 kHz at most -22 dB",
+    "unit": "dB",
+    "value": -24.32533208716453,
+    "min": null,
+    "max": -22,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": 0.008012913518619266,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -4 and -2 dB",
+    "unit": "dB",
+    "value": -2.7192218800803003,
+    "min": -4,
+    "max": -2,
+    "ok": true
+   },
+   {
+    "name": "gain at 4 kHz at most -22 dB",
+    "unit": "dB",
+    "value": -24.32533208716402,
+    "min": null,
+    "max": -22,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 5.053075924739077e-13,
+    "phase_deg": 1.2943650960634007e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 2.0713753981567073e-12,
+    "phase_deg": 5.841518384534522e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p07",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 in2 m 10k\nR3 m out 10k\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -6.0043633506400666e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -6.0043633506400666e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain from \"in\" at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -6.0043633725304513e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -6.0043633725304513e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 2.179380074410456e-13,
+    "phase_deg": 2.3183332417633466e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 2.179380074410456e-13,
+    "phase_deg": 2.3183332417633466e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 4.300900500827767e-13,
+    "phase_deg": 2.7809990011463736e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p08",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 300",
+  "ngspice": [
+   {
+    "name": "LED current between 9 and 11 mA",
+    "unit": "mA",
+    "value": 10.131263599373996,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "LED current between 9 and 11 mA",
+    "unit": "mA",
+    "value": 10.131439181820001,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 0.0001755824460047961
+   },
+   {
+    "ok": true,
+    "share_of_range": 1.8250883272313884e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p09",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out out OPAMP\nR1 in 0 1meg",
+  "ngspice": [
+   {
+    "name": "gain at 1 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -1.3925054423589963e-05,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz at least 500 kilohm",
+    "unit": "kohm",
+    "value": 1000.0,
+    "min": 500,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 1 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -1.3925054668529533e-05,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz at least 500 kilohm",
+    "unit": "kohm",
+    "value": 1000.0,
+    "min": 500,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 2.449391765045384e-13,
+    "phase_deg": 4.062666125760439e-15
+   },
+   {
+    "ok": true,
+    "gain_db": 4.349116874155434e-13,
+    "phase_deg": 2.9718340589661095e-14
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p10",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510",
+  "ngspice": [
+   {
+    "name": "gain at 1 kHz between 18 and 22 dB",
+    "unit": "dB",
+    "value": 19.671870067440523,
+    "min": 18,
+    "max": 22,
+    "ok": true
+   },
+   {
+    "name": "output rests between 3 and 7 V",
+    "unit": "V",
+    "value": 4.66540920252005,
+    "min": 3,
+    "max": 7,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 1 kHz between 18 and 22 dB",
+    "unit": "dB",
+    "value": 19.671913096142333,
+    "min": 18,
+    "max": 22,
+    "ok": true
+   },
+   {
+    "name": "output rests between 3 and 7 V",
+    "unit": "V",
+    "value": 4.665246684947,
+    "min": 3,
+    "max": 7,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 4.30287018115327e-05,
+    "phase_deg": 8.758044935825413e-07
+   },
+   {
+    "ok": true,
+    "share_of_range": 0.00016251757304974745
+   },
+   {
+    "ok": true,
+    "gain_db": 4.30311341361524e-05,
+    "phase_deg": 8.914273727636042e-06
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p11",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.319230724462734,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -3.5 and 0 dB",
+    "unit": "dB",
+    "value": -0.9927210202759339,
+    "min": -3.5,
+    "max": 0,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.64732650149028,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 100 Hz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.319230724462995,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -3.5 and 0 dB",
+    "unit": "dB",
+    "value": -0.9927210202754994,
+    "min": -3.5,
+    "max": 0,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.647326501489811,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 4.686631487448848e-13,
+    "phase_deg": 1.6572608237361115e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.812950802752534e-12,
+    "phase_deg": 7.582919144403572e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p12",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc r 24k\nR2 r 0 10k\nR3 r 0 750k\nU1 in r out OPAMP",
+  "ngspice": [
+   {
+    "name": "output at most 0.5 V when the input is 1.4 V",
+    "unit": "V",
+    "value": -0.02827773309360098,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 1.6 V",
+    "unit": "V",
+    "value": 4.979956925980361,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "output at most 0.5 V when the input is 1.4 V",
+    "unit": "V",
+    "value": -0.02827693431466,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 1.6 V",
+    "unit": "V",
+    "value": 4.979950251549,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 1.3326914203755534e-06
+   },
+   {
+    "ok": true,
+    "share_of_range": 2.8099309091467204e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p13",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k",
+  "ngspice": [
+   {
+    "name": "output between 0.4 and 0.6 V when the input is -1 V",
+    "unit": "V",
+    "value": 0.5003893360692182,
+    "min": 0.4,
+    "max": 0.6,
+    "ok": true
+   },
+   {
+    "name": "output between 1.4 and 1.6 V when the input is 0 V",
+    "unit": "V",
+    "value": 1.5003880092425792,
+    "min": 1.4,
+    "max": 1.6,
+    "ok": true
+   },
+   {
+    "name": "output between 2.4 and 2.6 V when the input is 1 V",
+    "unit": "V",
+    "value": 2.50038668241594,
+    "min": 2.4,
+    "max": 2.6,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "output between 0.4 and 0.6 V when the input is -1 V",
+    "unit": "V",
+    "value": 0.5003893360692,
+    "min": 0.4,
+    "max": 0.6,
+    "ok": true
+   },
+   {
+    "name": "output between 1.4 and 1.6 V when the input is 0 V",
+    "unit": "V",
+    "value": 1.500388009243,
+    "min": 1.4,
+    "max": 1.6,
+    "ok": true
+   },
+   {
+    "name": "output between 2.4 and 2.6 V when the input is 1 V",
+    "unit": "V",
+    "value": 2.500386682416,
+    "min": 2.4,
+    "max": 2.6,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 2.1038754231426285e-13
+   },
+   {
+    "ok": true,
+    "share_of_range": 2.1671582195115615e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p14",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "D1 in out 1N4148\nC1 out 0 1u",
+  "ngspice": [
+   {
+    "name": "output never below 2 V after 40 ms",
+    "unit": "V",
+    "value": 2.4360708865792526,
+    "min": 2,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "ripple at most 0.1 V after 40 ms",
+    "unit": "V",
+    "value": 0.02175544372523186,
+    "min": null,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output never below 2 V after 40 ms",
+    "unit": "V",
+    "value": 2.43608432874,
+    "min": 2,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "ripple at most 0.1 V after 40 ms",
+    "unit": "V",
+    "value": 0.02174341460400031,
+    "min": null,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_swing": 1.6199820289718314e-05
+   },
+   {
+    "ok": true,
+    "share_of_swing": 1.6199820289718314e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p15",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 15k\nC1 out 0 1u\nR2 in out 330k",
+  "ngspice": [
+   {
+    "name": "output passes 2.5 V between 9 and 11 ms after the input rises",
+    "unit": "ms",
+    "value": 10.009399317784117,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output passes 2.5 V between 9 and 11 ms after the input rises",
+    "unit": "ms",
+    "value": 10.009401118000564,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_swing": 4.100972926640606e-08
+   },
+   {
+    "ok": true,
+    "share_of_swing": 4.100972926640606e-08
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p16",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n",
+  "ngspice": [
+   {
+    "name": "gain at 50 Hz between -0.5 and 1 dB",
+    "unit": "dB",
+    "value": 0.4124321375237847,
+    "min": -0.5,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between 19 and 20.6 dB",
+    "unit": "dB",
+    "value": 20.056189016206663,
+    "min": 19,
+    "max": 20.6,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 50 Hz between -0.5 and 1 dB",
+    "unit": "dB",
+    "value": 0.41243213752210917,
+    "min": -0.5,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between 19 and 20.6 dB",
+    "unit": "dB",
+    "value": 20.056189016205575,
+    "min": 19,
+    "max": 20.6,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.6740724819366677e-12,
+    "phase_deg": 6.170303458534645e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.173609275243629e-12,
+    "phase_deg": 1.803377209266925e-11
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p17",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 0 in out OPAMP\nR1 in out 100k\nC1 in out 10p",
+  "ngspice": [
+   {
+    "name": "output between -0.05 and 0.05 V with no current",
+    "unit": "V",
+    "value": 0.00029999969612350884,
+    "min": -0.05,
+    "max": 0.05,
+    "ok": true
+   },
+   {
+    "name": "output between -1.04 and -0.96 V at 10 microamps",
+    "unit": "V",
+    "value": -0.9996989863793464,
+    "min": -1.04,
+    "max": -0.96,
+    "ok": true
+   },
+   {
+    "name": "output between -2.08 and -1.92 V at 20 microamps",
+    "unit": "V",
+    "value": -1.999697972454817,
+    "min": -2.08,
+    "max": -1.92,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "output between -0.05 and 0.05 V with no current",
+    "unit": "V",
+    "value": 0.0002999996961235,
+    "min": -0.05,
+    "max": 0.05,
+    "ok": true
+   },
+   {
+    "name": "output between -1.04 and -0.96 V at 10 microamps",
+    "unit": "V",
+    "value": -0.9996989863793,
+    "min": -1.04,
+    "max": -0.96,
+    "ok": true
+   },
+   {
+    "name": "output between -2.08 and -1.92 V at 20 microamps",
+    "unit": "V",
+    "value": -1.999697972455,
+    "min": -2.08,
+    "max": -1.92,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 9.148246998543326e-14
+   },
+   {
+    "ok": true,
+    "share_of_range": 2.481350975939848e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "p18",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n",
+  "ngspice": [
+   {
+    "name": "repeats between 850 and 1150 times a second",
+    "unit": "Hz",
+    "value": 955.9506704357005,
+    "min": 850,
+    "max": 1150,
+    "ok": true
+   },
+   {
+    "name": "swings at least 6 V from top to bottom",
+    "unit": "V",
+    "value": 9.804648771608235,
+    "min": 6,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "repeats between 850 and 1150 times a second",
+    "unit": "Hz",
+    "value": 952.2337013373398,
+    "min": 850,
+    "max": 1150,
+    "ok": true
+   },
+   {
+    "name": "swings at least 6 V from top to bottom",
+    "unit": "V",
+    "value": 9.809777933599,
+    "min": 6,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_frequency": 0.0038882436231428845
+   },
+   {
+    "ok": true,
+    "share_of_frequency": 0.0038882436231428845
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s01",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 15k",
+  "ngspice": [
+   {
+    "name": "output between 1.76 and 1.84 V",
+    "unit": "V",
+    "value": 1.8000000000000003,
+    "min": 1.76,
+    "max": 1.84,
+    "ok": true
+   },
+   {
+    "name": "draws at most 2 mA from the supply",
+    "unit": "mA",
+    "value": 1.5,
+    "min": null,
+    "max": 2,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output between 1.76 and 1.84 V",
+    "unit": "V",
+    "value": 1.8,
+    "min": 1.76,
+    "max": 1.84,
+    "ok": true
+   },
+   {
+    "name": "draws at most 2 mA from the supply",
+    "unit": "mA",
+    "value": 1.5,
+    "min": null,
+    "max": 2,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 2.220446049250313e-16
+   },
+   {
+    "ok": true,
+    "share_of_range": 1.233581138472396e-16
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s02",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 1k\nC1 out 0 33n",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between -1 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.8293965024007879,
+    "min": -1,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 5 kHz between -4.2 and -2.4 dB",
+    "unit": "dB",
+    "value": -3.58848174752573,
+    "min": -4.2,
+    "max": -2.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 50 kHz at most -18 dB",
+    "unit": "dB",
+    "value": -20.361895565002236,
+    "min": null,
+    "max": -18,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between -1 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.8293965024009958,
+    "min": -1,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 5 kHz between -4.2 and -2.4 dB",
+    "unit": "dB",
+    "value": -3.5884817475264725,
+    "min": -4.2,
+    "max": -2.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 50 kHz at most -18 dB",
+    "unit": "dB",
+    "value": -20.361895565002275,
+    "min": null,
+    "max": -18,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 7.406034943129561e-13,
+    "phase_deg": 1.3879834781516176e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.916133841673781e-12,
+    "phase_deg": 6.322783508760743e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s03",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between 39.3 and 40.7 dB",
+    "unit": "dB",
+    "value": 40.172668824926774,
+    "min": 39.3,
+    "max": 40.7,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 39.3 and 40.7 dB",
+    "unit": "dB",
+    "value": 40.17192214101165,
+    "min": 39.3,
+    "max": 40.7,
+    "ok": true
+   },
+   {
+    "name": "gain at 20 kHz between 39 and 41 dB",
+    "unit": "dB",
+    "value": 39.8760947070261,
+    "min": 39,
+    "max": 41,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between 39.3 and 40.7 dB",
+    "unit": "dB",
+    "value": 40.17266882492652,
+    "min": 39.3,
+    "max": 40.7,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 39.3 and 40.7 dB",
+    "unit": "dB",
+    "value": 40.17192214101,
+    "min": 39.3,
+    "max": 40.7,
+    "ok": true
+   },
+   {
+    "name": "gain at 20 kHz between 39 and 41 dB",
+    "unit": "dB",
+    "value": 39.876094707026105,
+    "min": 39,
+    "max": 41,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.6499642952728308e-12,
+    "phase_deg": 2.289623129358608e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.195788806974365e-12,
+    "phase_deg": 1.332148068354581e-11
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s04",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 1 kHz between 13.04 and 13.84 dB",
+    "unit": "dB",
+    "value": 13.441788003220712,
+    "min": 13.04,
+    "max": 13.84,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.70007602658796,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz at least 45 kilohm",
+    "unit": "kohm",
+    "value": 100.00180402452183,
+    "min": 45,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 1 kHz between 13.04 and 13.84 dB",
+    "unit": "dB",
+    "value": 13.441788003219957,
+    "min": 13.04,
+    "max": 13.84,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.70007602658794,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   },
+   {
+    "name": "input resistance at 1 kHz at least 45 kilohm",
+    "unit": "kohm",
+    "value": 100.00180402452324,
+    "min": 45,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 7.569970612443633e-13,
+    "phase_deg": 3.218638414446802e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 9.006818537608169e-13,
+    "phase_deg": 6.026170634422789e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s05",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 50 Hz at most -21.5 dB",
+    "unit": "dB",
+    "value": -24.347827511406482,
+    "min": null,
+    "max": -21.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 200 Hz between -4.2 and -2 dB",
+    "unit": "dB",
+    "value": -3.21012413173364,
+    "min": -4.2,
+    "max": -2,
+    "ok": true
+   },
+   {
+    "name": "gain at 2 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -0.004327835934463358,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 50 Hz at most -21.5 dB",
+    "unit": "dB",
+    "value": -24.347827511405956,
+    "min": null,
+    "max": -21.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 200 Hz between -4.2 and -2 dB",
+    "unit": "dB",
+    "value": -3.2101241317336955,
+    "min": -4.2,
+    "max": -2,
+    "ok": true
+   },
+   {
+    "name": "gain at 2 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -0.004327835934356263,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 5.245941418049724e-13,
+    "phase_deg": 5.133732447876817e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 2.7637625191421607e-12,
+    "phase_deg": 9.879788636227082e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s06",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 1.3k",
+  "ngspice": [
+   {
+    "name": "LED current between 4 and 6 mA when \"in\" is 3.3 V",
+    "unit": "mA",
+    "value": 5.3713122960985515,
+    "min": 4,
+    "max": 6,
+    "ok": true
+   },
+   {
+    "name": "LED current at most 0.01 mA when \"in\" is 0 V",
+    "unit": "mA",
+    "value": 1.6049384043981263e-08,
+    "min": null,
+    "max": 0.01,
+    "ok": true
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\"",
+    "unit": "mA",
+    "value": 0.25844553555788474,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "LED current between 4 and 6 mA when \"in\" is 3.3 V",
+    "unit": "mA",
+    "value": 5.371364373999654,
+    "min": 4,
+    "max": 6,
+    "ok": true
+   },
+   {
+    "name": "LED current at most 0.01 mA when \"in\" is 0 V",
+    "unit": "mA",
+    "value": 2.000000165480742e-08,
+    "min": null,
+    "max": 0.01,
+    "ok": true
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\"",
+    "unit": "mA",
+    "value": 0.2584475184158,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 9.695563837547714e-06
+   },
+   {
+    "ok": true,
+    "share_of_range": 5.726373787145586e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s07",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz at most -3 dB",
+    "unit": "dB",
+    "value": -15.96923547659472,
+    "min": null,
+    "max": -3,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 9 and 11 dB",
+    "unit": "dB",
+    "value": 9.826983372605994,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -3 dB",
+    "unit": "dB",
+    "value": -15.914127464460119,
+    "min": null,
+    "max": -3,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 100 Hz at most -3 dB",
+    "unit": "dB",
+    "value": -15.969235476594692,
+    "min": null,
+    "max": -3,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between 9 and 11 dB",
+    "unit": "dB",
+    "value": 9.826983372606605,
+    "min": 9,
+    "max": 11,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz at most -3 dB",
+    "unit": "dB",
+    "value": -15.914127464460536,
+    "min": null,
+    "max": -3,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 6.09454958861656e-13,
+    "phase_deg": 3.049267218750631e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 3.2632841468169365e-12,
+    "phase_deg": 1.1785274604678936e-11
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s08",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB",
+    "unit": "dB",
+    "value": 5.848293942020847,
+    "min": 5.62,
+    "max": 6.42,
+    "ok": true
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB",
+    "unit": "dB",
+    "value": 13.979097550699947,
+    "min": 13.58,
+    "max": 14.38,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.58079571906168,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB",
+    "unit": "dB",
+    "value": 5.848293942022496,
+    "min": 5.62,
+    "max": 6.42,
+    "ok": true
+   },
+   {
+    "name": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB",
+    "unit": "dB",
+    "value": 13.979097550700123,
+    "min": 13.58,
+    "max": 14.38,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.5807957190617,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.6509286227390706e-12,
+    "phase_deg": 6.868562621402934e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 1.7357894397958995e-13,
+    "phase_deg": 4.9060451630490763e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 2.2063812434736407e-12,
+    "phase_deg": 2.0641160445171876e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s09",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 27k\nC1 out 0 10u",
+  "ngspice": [
+   {
+    "name": "output at most 1 V, 50 ms after the input rises",
+    "unit": "V",
+    "value": 0.8431947338899969,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output at least 4 V, 500 ms after the input rises",
+    "unit": "V",
+    "value": 4.141713030518497,
+    "min": 4,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output at most 1 V, 50 ms after the input rises",
+    "unit": "V",
+    "value": 0.8431956937552255,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output at least 4 V, 500 ms after the input rises",
+    "unit": "V",
+    "value": 4.141713203836589,
+    "min": 4,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_swing": 1.0778007251789185e-07
+   },
+   {
+    "ok": true,
+    "share_of_swing": 1.0778007251789185e-07
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s10",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k",
+  "ngspice": [
+   {
+    "name": "gain at 5 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -1.374807456136604,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 50 Hz at most -15 dB",
+    "unit": "dB",
+    "value": -45.62936866372755,
+    "min": null,
+    "max": -15,
+    "ok": true
+   },
+   {
+    "name": "gain at 500 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.6637680040674293,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "gain at 5 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -1.3748074561366896,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain at 50 Hz at most -15 dB",
+    "unit": "dB",
+    "value": -45.62936866372736,
+    "min": null,
+    "max": -15,
+    "ok": true
+   },
+   {
+    "name": "gain at 500 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.6637680040670473,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 3.818736767550933e-13,
+    "phase_deg": 3.5397740829788726e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 2.2613479090677524e-12,
+    "phase_deg": 6.021766767525059e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s11",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -1.9317650961420565e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.00011143639978601394,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.0016521076597669233,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "phase at 1 kHz between -100 and -80 degrees",
+    "unit": "deg",
+    "value": -90.40915286946091,
+    "min": -100,
+    "max": -80,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -1.9317650597868302e-05,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.00011143639962496919,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.0016521076593917284,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "phase at 1 kHz between -100 and -80 degrees",
+    "unit": "deg",
+    "value": -90.4091528694609,
+    "min": -100,
+    "max": -80,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 3.741590570226673e-13,
+    "phase_deg": 1.1064640455993442e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.918070079421625e-13,
+    "phase_deg": 2.996186619217171e-12
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s12",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain for the difference at 1 kHz between 13.5 and 14.5 dB",
+    "unit": "dB",
+    "value": 14.151213080106741,
+    "min": 13.5,
+    "max": 14.5,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -0.32147502761412394,
+    "min": -10,
+    "max": 10,
+    "ok": true
+   },
+   {
+    "name": "gain for what both share at 1 kHz at most -20 dB",
+    "unit": "dB",
+    "value": -100.82803885244752,
+    "min": null,
+    "max": -20,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain for the difference at 1 kHz between 13.5 and 14.5 dB",
+    "unit": "dB",
+    "value": 14.151213080107027,
+    "min": 13.5,
+    "max": 14.5,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -0.3214750276141202,
+    "min": -10,
+    "max": 10,
+    "ok": true
+   },
+   {
+    "name": "gain for what both share at 1 kHz at most -20 dB",
+    "unit": "dB",
+    "value": -100.82803885244854,
+    "min": null,
+    "max": -20,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 2.8544093009976823e-13,
+    "phase_deg": 3.702874552757147e-15
+   },
+   {
+    "ok": true,
+    "gain_db": 1.016401149747224e-12,
+    "phase_deg": 4.872204317483088e-09
+   },
+   {
+    "ok": true,
+    "gain_db": 8.408935508344257e-13,
+    "phase_deg": 6.722858736278277e-13
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s13",
+  "passed": false,
+  "failed_at": "agrees",
+  "why": "the two simulators do not give the same answer",
+  "netlist": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k",
+  "ngspice": [
+   {
+    "name": "output drops when the rising input is between 2.85 and 3.15 V",
+    "unit": "V",
+    "value": 3.00415133149103,
+    "min": 2.85,
+    "max": 3.15,
+    "ok": true
+   },
+   {
+    "name": "output returns when the falling input is between 1.85 and 2.15 V",
+    "unit": "V",
+    "value": 1.9953780512542352,
+    "min": 1.85,
+    "max": 2.15,
+    "ok": true
+   },
+   {
+    "name": "output swings at least 4.5 V",
+    "unit": "V",
+    "value": 5.038280821325462,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output drops when the rising input is between 2.85 and 3.15 V",
+    "unit": "V",
+    "value": 3.0072075633028534,
+    "min": 2.85,
+    "max": 3.15,
+    "ok": true
+   },
+   {
+    "name": "output returns when the falling input is between 1.85 and 2.15 V",
+    "unit": "V",
+    "value": 1.9957300054514653,
+    "min": 1.85,
+    "max": 2.15,
+    "ok": true
+   },
+   {
+    "name": "output swings at least 4.5 V",
+    "unit": "V",
+    "value": 5.03893852298612,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": false,
+    "share_of_swing": 0.022317971343655426
+   },
+   {
+    "ok": false,
+    "share_of_swing": 0.022317971343655426
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s14",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910",
+  "ngspice": [
+   {
+    "name": "current between 1.8 and 2.2 mA with a 100 ohm load",
+    "unit": "mA",
+    "value": 1.9884467767078462,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 2 kilohm load",
+    "unit": "mA",
+    "value": 1.984893285379332,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "current between 1.8 and 2.2 mA with a 100 ohm load",
+    "unit": "mA",
+    "value": 1.9884670773300073,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 2 kilohm load",
+    "unit": "mA",
+    "value": 1.9849136503009996,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 2.0364921667681557e-05
+   },
+   {
+    "ok": true,
+    "share_of_range": 2.039309384604948e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s15",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in out 2k\nD1 out 0 1N4148\nD2 0 out 1N4148",
+  "ngspice": [
+   {
+    "name": "output at most 0.9 V when the input is 5 V",
+    "unit": "V",
+    "value": 0.6204589640658967,
+    "min": 0.1,
+    "max": 0.9,
+    "ok": true
+   },
+   {
+    "name": "output at least -0.9 V when the input is -5 V",
+    "unit": "V",
+    "value": -0.6204588528360254,
+    "min": -0.9,
+    "max": -0.1,
+    "ok": true
+   },
+   {
+    "name": "output between 0.17 and 0.21 V when the input is 0.2 V",
+    "unit": "V",
+    "value": 0.19570855617867583,
+    "min": 0.17,
+    "max": 0.21,
+    "ok": true
+   }
+  ],
+  "xyce": [
+   {
+    "name": "output at most 0.9 V when the input is 5 V",
+    "unit": "V",
+    "value": 0.6204415755131,
+    "min": 0.1,
+    "max": 0.9,
+    "ok": true
+   },
+   {
+    "name": "output at least -0.9 V when the input is -5 V",
+    "unit": "V",
+    "value": -0.6204415553851,
+    "min": -0.9,
+    "max": -0.1,
+    "ok": true
+   },
+   {
+    "name": "output between 0.17 and 0.21 V when the input is 0.2 V",
+    "unit": "V",
+    "value": 0.1957085113496,
+    "min": 0.17,
+    "max": 0.21,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_range": 1.566242830217624e-05
+   },
+   {
+    "ok": true,
+    "share_of_range": 1.672493153223863e-05
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s16",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 10k",
+  "ngspice": [
+   {
+    "name": "highest output between 0.18 and 0.22 V",
+    "unit": "V",
+    "value": 0.20029917287920318,
+    "min": 0.18,
+    "max": 0.22,
+    "ok": true
+   },
+   {
+    "name": "lowest output between -0.02 and 0.02 V",
+    "unit": "V",
+    "value": -0.004323042836444135,
+    "min": -0.02,
+    "max": 0.02,
+    "ok": true
+   },
+   {
+    "name": "average output between 0.054 and 0.074 V",
+    "unit": "V",
+    "value": 0.06293739726184834,
+    "min": 0.054,
+    "max": 0.074,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "highest output between 0.18 and 0.22 V",
+    "unit": "V",
+    "value": 0.2002989117145,
+    "min": 0.18,
+    "max": 0.22,
+    "ok": true
+   },
+   {
+    "name": "lowest output between -0.02 and 0.02 V",
+    "unit": "V",
+    "value": -0.004345409113204,
+    "min": -0.02,
+    "max": 0.02,
+    "ok": true
+   },
+   {
+    "name": "average output between 0.054 and 0.074 V",
+    "unit": "V",
+    "value": 0.06293537215766494,
+    "min": 0.054,
+    "max": 0.074,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "share_of_swing": 0.00022095364573021428
+   },
+   {
+    "ok": true,
+    "share_of_swing": 0.00022095364573021428
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s17",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": 0.0198918176033053,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -4.5 and -1.5 dB",
+    "unit": "dB",
+    "value": -2.308195540493012,
+    "min": -4.5,
+    "max": -1.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 4 kHz at most -40 dB",
+    "unit": "dB",
+    "value": -47.16571572328923,
+    "min": null,
+    "max": -40,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": 0.01989181760332069,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -4.5 and -1.5 dB",
+    "unit": "dB",
+    "value": -2.308195540493319,
+    "min": -4.5,
+    "max": -1.5,
+    "ok": true
+   },
+   {
+    "name": "gain at 4 kHz at most -40 dB",
+    "unit": "dB",
+    "value": -47.165715723288784,
+    "min": null,
+    "max": -40,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 4.4551928954760725e-13,
+    "phase_deg": 5.870082514389261e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 2.717474800746738e-12,
+    "phase_deg": 1.2116716930077645e-11
+   }
+  ],
+  "copies_ok": 100
+ },
+ {
+  "task": "s18",
+  "passed": true,
+  "failed_at": null,
+  "why": "",
+  "netlist": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP",
+  "ngspice": [
+   {
+    "name": "gain at 0.1 Hz at most 46 dB",
+    "unit": "dB",
+    "value": 35.916869887217786,
+    "min": null,
+    "max": 46,
+    "ok": true
+   },
+   {
+    "name": "gain at 100 Hz between 19 and 21 dB",
+    "unit": "dB",
+    "value": 19.837609264546373,
+    "min": 19,
+    "max": 21,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -1 and 1 dB",
+    "unit": "dB",
+    "value": -0.054987618095553595,
+    "min": -1,
+    "max": 1,
+    "ok": true
+   }
+  ],
+  "wakes_up": true,
+  "xyce": [
+   {
+    "name": "gain at 0.1 Hz at most 46 dB",
+    "unit": "dB",
+    "value": 35.916869887217885,
+    "min": null,
+    "max": 46,
+    "ok": true
+   },
+   {
+    "name": "gain at 100 Hz between 19 and 21 dB",
+    "unit": "dB",
+    "value": 19.837609264546245,
+    "min": 19,
+    "max": 21,
+    "ok": true
+   },
+   {
+    "name": "gain at 1 kHz between -1 and 1 dB",
+    "unit": "dB",
+    "value": -0.05498761809556719,
+    "min": -1,
+    "max": 1,
+    "ok": true
+   }
+  ],
+  "agreement": [
+   {
+    "ok": true,
+    "gain_db": 1.2825555305158813e-13,
+    "phase_deg": 1.1291056125704116e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.747376535025265e-12,
+    "phase_deg": 6.2242651336464896e-12
+   }
+  ],
+  "copies_ok": 100
+ }
+]

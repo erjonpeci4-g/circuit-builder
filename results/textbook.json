@@ -1,0 +1,92 @@
+[
+ {
+  "check": "RC low-pass gain at 100 Hz",
+  "unit": "dB",
+  "textbook": -0.017111504344580936,
+  "ngspice": -0.017111504344580936,
+  "xyce": -0.01711150434434421,
+  "allowed": 0.001,
+  "ok": true
+ },
+ {
+  "check": "RC low-pass gain at 1592 Hz",
+  "unit": "dB",
+  "textbook": -3.0102999566398116,
+  "ngspice": -3.0102999568609663,
+  "xyce": -3.010299956861302,
+  "allowed": 0.001,
+  "ok": true
+ },
+ {
+  "check": "RC low-pass gain at 10000 Hz",
+  "unit": "dB",
+  "textbook": -16.072235265805517,
+  "ngspice": -16.072235265805517,
+  "xyce": -16.072235265808096,
+  "allowed": 0.001,
+  "ok": true
+ },
+ {
+  "check": "RC low-pass phase at its corner",
+  "unit": "degrees",
+  "textbook": -45.0,
+  "ngspice": -45.00000000145883,
+  "xyce": -45.000000001461046,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "RC charging after one time constant",
+  "unit": "V",
+  "textbook": 0.6321205588285577,
+  "ngspice": 0.6321186832691118,
+  "xyce": 0.632118683130805,
+  "allowed": 0.001,
+  "ok": true
+ },
+ {
+  "check": "Divider 20k / 10k from 5 V",
+  "unit": "V",
+  "textbook": 1.6666666666666667,
+  "ngspice": 1.6666666666666665,
+  "xyce": 1.666666666667,
+  "allowed": 1e-06,
+  "ok": true
+ },
+ {
+  "check": "Divider supply current",
+  "unit": "mA",
+  "textbook": 0.16666666666666666,
+  "ngspice": 0.16666666666666669,
+  "xyce": 0.1666666666667,
+  "allowed": 1e-06,
+  "ok": true
+ },
+ {
+  "check": "Op-amp, gain of 20, at 100 Hz",
+  "unit": "dB",
+  "textbook": 26.020410828489865,
+  "ngspice": 26.02041032329656,
+  "xyce": 26.02041032329752,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "Op-amp, gain of 20, at 55000 Hz",
+  "unit": "dB",
+  "textbook": 22.988498464863643,
+  "ngspice": 22.988498214217078,
+  "xyce": 22.98849821421711,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "Transistor stage output (hand formula ignores fine effects)",
+  "unit": "V",
+  "textbook": 3.9909614396508086,
+  "ngspice": 4.016845300891857,
+  "xyce": 4.01668545622,
+  "allowed": 0.5,
+  "ok": true
+ }
+]
