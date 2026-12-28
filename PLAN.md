@@ -13,7 +13,7 @@ Drawing circuits with language models is a busy field. This project is not the f
 - [NetlistBench](https://arxiv.org/abs/2608.12197), [HWE-Bench](https://arxiv.org/abs/2603.18102): test sets for circuits and hardware work.
 - [PCBSchemaGen](https://arxiv.org/abs/2602.00510), pcbGPT, SchGen, [PCB-QA](https://arxiv.org/abs/2606.23704): schematics and board questions.
 
-**What is different here:** ordinary parts in values shops sell, two simulators with separate code that must agree, copies with real part tolerances, a power-on check that catches amplifiers wired backwards, a no-AI search as the baseline to beat, and a finished board without rule errors, all on one laptop with an open 7B model.
+**What is different here:** ordinary parts in values shops sell, two simulators with separate code that must agree, copies with real part tolerances, a power-on check that catches amplifiers wired backwards, a no-AI search as the baseline to beat, and a finished board without rule errors, all on one laptop with a small open model.
 
 ## Decisions
 1. **Simulators.** ngspice from Debian and Xyce (GPLv3, Sandia, no account needed). Everyday Xyce is a third-party container build pinned by digest; the official 7.10.0 release was built from source to cross-check it (see Results).
@@ -26,6 +26,20 @@ Drawing circuits with language models is a busy field. This project is not the f
 8. **The graphics card is held only while the model writes.** Answers are stored, simulation happens afterwards.
 9. **Board.** Own placement (simulated annealing) and own two-layer router; KiCad is the judge. Up to 16 parts plus supply capacitors, one connector, no mounting holes.
 10. **Low voltage only.** Nothing was built or measured in hardware.
+
+## Settings, fixed on 29 December 2026 before the sealed test
+Two open models were compared on the 18 practice requests, one run each.
+
+| Model | Full loop | Picked |
+|---|---|---|
+| Qwen3.5 4B, 4-bit | 15 of 18 | yes |
+| Qwen2.5-Coder 7B, 4-bit | 14 of 18 at the very best (11 done, 4 missed, 3 open when this was decided) | no |
+
+One run on 18 requests does not prove that the smaller model is better. It was picked because it was not worse, answers about twice as fast and leaves room on a 6 GB card.
+
+- Full loop: 4 answers, temperature 0.7, 2 examples, up to 2 wiring changes, at most 3 rounds.
+- Sealed test: 3 runs of every request, once. Nothing is changed afterwards.
+- SHA-256 of `tasks/sealed.json`: `b47f30bcc7859e1e13cfb18f1c4927b930118cdd927d163eb2a508c17c53145a`
 
 ## Steps
 - [x] Search for existing work, licences, both simulators, textbook check
