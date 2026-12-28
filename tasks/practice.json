@@ -57,7 +57,8 @@
    }
   ],
   "reference": "R1 vcc out 5.1k\nR2 out 0 11k",
-  "max_parts": 6
+  "max_parts": 6,
+  "how": "A divider gives Vout = Vcc * Rb / (Ra + Rb). For 3.3 of 5 V, Rb / Ra = 3.3 / 1.7 = 1.94, and Rb counts together with the load."
  },
  {
   "id": "p02",
@@ -127,7 +128,8 @@
    }
   ],
   "reference": "R1 in out 16k\nC1 out 0 10n",
-  "max_parts": 6
+  "max_parts": 6,
+  "how": "One resistor in series and one capacitor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k."
  },
  {
   "id": "p03",
@@ -197,7 +199,8 @@
    }
   ],
   "reference": "C1 in out 10n\nR1 out 0 56k",
-  "max_parts": 6
+  "max_parts": 6,
+  "how": "One capacitor in series and one resistor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 300 * 10n) = 53k."
  },
  {
   "id": "p04",
@@ -271,7 +274,8 @@
    }
   ],
   "reference": "U1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 18k\nR3 fb 0 18k",
-  "max_parts": 8
+  "max_parts": 8,
+  "how": "The signal goes to the + input. Gain = 1 + Rf / Rg, so Rf / Rg must be 19. Rf = 18k goes from the output to the - input and Rg = 947 ohm (1k and 18k side by side) from the - input to ground."
  },
  {
   "id": "p05",
@@ -344,7 +348,8 @@
    }
   ],
   "reference": "R1 in m 10k\nR2 m out 100k\nU1 0 m out OPAMP",
-  "max_parts": 8
+  "max_parts": 8,
+  "how": "The signal goes through Rin to the - input and Rf returns from the output; the + input is grounded. Gain = -Rf / Rin and the input looks like Rin, so Rin = 10k and Rf = 100k."
  },
  {
   "id": "p06",
@@ -419,7 +424,8 @@
    }
   ],
   "reference": "R1 in a 16k\nR2 a p 16k\nC1 a out 15n\nC2 p 0 6.8n\nU1 p out out OPAMP",
-  "max_parts": 10
+  "max_parts": 10,
+  "how": "A Sallen-Key filter: two resistors in series to the + input, one capacitor from the middle to the output, one from the + input to ground, output tied to the - input. f = 1 / (2 pi R sqrt(C1 C2)) and C1 = 2 C2 for a flat curve, so R = 16k, C1 = 15n, C2 = 6.8n."
  },
  {
   "id": "p07",
@@ -497,7 +503,8 @@
   "must_use": [
    "in",
    "in2"
-  ]
+  ],
+  "how": "Both signals go through their own resistor to the - input, and Rf returns from the output. Each gain is -Rf / R, so all three are equal."
  },
  {
   "id": "p08",
@@ -559,7 +566,8 @@
    }
   ],
   "reference": "R1 vcc out 300",
-  "max_parts": 4
+  "max_parts": 4,
+  "how": "The resistor carries the LED current: R = (5 - 2) / 10 mA = 300 ohm."
  },
  {
   "id": "p09",
@@ -622,7 +630,8 @@
    }
   ],
   "reference": "U1 in out out OPAMP\nR1 in 0 1meg",
-  "max_parts": 6
+  "max_parts": 6,
+  "how": "An op-amp follower: signal on the + input, output tied straight to the - input. The gain is 1 and the input takes almost no current."
  },
  {
   "id": "p10",
@@ -694,7 +703,8 @@
   ],
   "reference": "R1 vcc b 82k\nR2 b 0 11k\nC1 in b 1u\nQ1 out b e NPN\nR3 vcc out 5.6k\nR4 e 0 510",
   "max_parts": 10,
-  "only": "RCQD"
+  "only": "RCQD",
+  "how": "Common emitter with emitter resistor: gain is about -Rc / Re, so Rc = 5.6k and Re = 510. Two resistors set the base near 1 V so that about 0.9 mA flows and the output rests near half the supply; a capacitor couples the signal."
  },
  {
   "id": "p11",
@@ -765,7 +775,8 @@
   ],
   "reference": "C1 in a 47n\nR1 a 0 11k\nR2 a out 110k\nC2 out 0 470p",
   "max_parts": 8,
-  "only": "RC"
+  "only": "RC",
+  "how": "A high-pass (C in series, R to ground, 300 Hz) followed by a low-pass (R in series, C to ground, 3 kHz). The second pair uses 10 times larger resistance so that it does not load the first."
  },
  {
   "id": "p12",
@@ -832,7 +843,8 @@
   },
   "must_use": [
    "in"
-  ]
+  ],
+  "how": "The op-amp runs without feedback as a comparator: input on +, a fixed 1.5 V on -. The divider gives 5 * Rb / (Ra + Rb) = 1.5, so Ra = 24k and Rb = about 10k."
  },
  {
   "id": "p13",
@@ -905,7 +917,8 @@
    }
   ],
   "reference": "R1 in p 30k\nR2 vcc p 100k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 3k",
-  "max_parts": 10
+  "max_parts": 10,
+  "how": "Two resistors mix the input with the 5 V supply at the + input: v = (in / R1 + 5 / R2) / (1 / R1 + 1 / R2). With R2 / R1 = 5 / 1.5 the shift is right, and the amplifier 1 + R4 / R3 = 1.3 restores the size."
  },
  {
   "id": "p14",
@@ -969,7 +982,8 @@
   ],
   "reference": "D1 in out 1N4148\nC1 out 0 1u",
   "max_parts": 6,
-  "only": "RCD"
+  "only": "RCD",
+  "how": "A diode charges a capacitor to the peak; only the load empties it between peaks, so R C must be much longer than 1 ms: 100k * 1u = 100 ms."
  },
  {
   "id": "p15",
@@ -1022,7 +1036,8 @@
    }
   ],
   "reference": "R1 in out 15k\nC1 out 0 1u\nR2 in out 330k",
-  "max_parts": 6
+  "max_parts": 6,
+  "how": "A capacitor charging through a resistor reaches half the supply after 0.69 R C. For 10 ms, R C = 14.4 ms, so C = 1u and R = 14.4k."
  },
  {
   "id": "p16",
@@ -1086,7 +1101,8 @@
    }
   ],
   "reference": "U1 in m out OPAMP\nR1 out m 9.1k\nR2 m g 1k\nC1 g 0 100n",
-  "max_parts": 10
+  "max_parts": 10,
+  "how": "A non-inverting amplifier whose resistor to ground has a capacitor in series: gain 1 at low frequency, 1 + 9.1k / 1k = 10 at high frequency. The change ends at f = 1 / (2 pi * 1k * C) = 1.6 kHz with C = 100n."
  },
  {
   "id": "p17",
@@ -1165,7 +1181,8 @@
   ],
   "must_use": [
    "in"
-  ]
+  ],
+  "how": "The current flows into the - input and through Rf to the output, so Vout = -I Rf. 1 V for 10 uA needs Rf = 100k; the + input is grounded and a tiny capacitor across Rf keeps it calm."
  },
  {
   "id": "p18",
@@ -1228,6 +1245,7 @@
   ],
   "reference": "U1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 4.7k\nC1 m 0 100n",
   "max_parts": 10,
-  "bistable": true
+  "bistable": true,
+  "how": "Feedback to the + input (two equal resistors) makes a switch with two thresholds, and an RC from the output to the - input flips it again and again: f = 1 / (2 R C ln 3), so R = 4.7k and C = 100n give about 1 kHz."
  }
 ]

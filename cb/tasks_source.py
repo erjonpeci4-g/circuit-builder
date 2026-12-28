@@ -173,6 +173,27 @@ add('s18', 'integrator', 'Strength falls evenly with frequency', 'Make each freq
     'R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP', PM5, load(10e3), N, max_parts=10)
 
 
+# The formula behind each practice reference, shown to the model together with the example circuit.
+HOW = {'p01': 'A divider gives Vout = Vcc * Rb / (Ra + Rb). For 3.3 of 5 V, Rb / Ra = 3.3 / 1.7 = 1.94, and Rb counts together with the load.',
+       'p02': 'One resistor in series and one capacitor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k.',
+       'p03': 'One capacitor in series and one resistor to ground. The corner is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 300 * 10n) = 53k.',
+       'p04': 'The signal goes to the + input. Gain = 1 + Rf / Rg, so Rf / Rg must be 19. Rf = 18k goes from the output to the - input and Rg = 947 ohm (1k and 18k side by side) from the - input to ground.',
+       'p05': 'The signal goes through Rin to the - input and Rf returns from the output; the + input is grounded. Gain = -Rf / Rin and the input looks like Rin, so Rin = 10k and Rf = 100k.',
+       'p06': 'A Sallen-Key filter: two resistors in series to the + input, one capacitor from the middle to the output, one from the + input to ground, output tied to the - input. f = 1 / (2 pi R sqrt(C1 C2)) and C1 = 2 C2 for a flat curve, so R = 16k, C1 = 15n, C2 = 6.8n.',
+       'p07': 'Both signals go through their own resistor to the - input, and Rf returns from the output. Each gain is -Rf / R, so all three are equal.',
+       'p08': 'The resistor carries the LED current: R = (5 - 2) / 10 mA = 300 ohm.',
+       'p09': 'An op-amp follower: signal on the + input, output tied straight to the - input. The gain is 1 and the input takes almost no current.',
+       'p10': 'Common emitter with emitter resistor: gain is about -Rc / Re, so Rc = 5.6k and Re = 510. Two resistors set the base near 1 V so that about 0.9 mA flows and the output rests near half the supply; a capacitor couples the signal.',
+       'p11': 'A high-pass (C in series, R to ground, 300 Hz) followed by a low-pass (R in series, C to ground, 3 kHz). The second pair uses 10 times larger resistance so that it does not load the first.',
+       'p12': 'The op-amp runs without feedback as a comparator: input on +, a fixed 1.5 V on -. The divider gives 5 * Rb / (Ra + Rb) = 1.5, so Ra = 24k and Rb = about 10k.',
+       'p13': 'Two resistors mix the input with the 5 V supply at the + input: v = (in / R1 + 5 / R2) / (1 / R1 + 1 / R2). With R2 / R1 = 5 / 1.5 the shift is right, and the amplifier 1 + R4 / R3 = 1.3 restores the size.',
+       'p14': 'A diode charges a capacitor to the peak; only the load empties it between peaks, so R C must be much longer than 1 ms: 100k * 1u = 100 ms.',
+       'p15': 'A capacitor charging through a resistor reaches half the supply after 0.69 R C. For 10 ms, R C = 14.4 ms, so C = 1u and R = 14.4k.',
+       'p16': 'A non-inverting amplifier whose resistor to ground has a capacitor in series: gain 1 at low frequency, 1 + 9.1k / 1k = 10 at high frequency. The change ends at f = 1 / (2 pi * 1k * C) = 1.6 kHz with C = 100n.',
+       'p17': 'The current flows into the - input and through Rf to the output, so Vout = -I Rf. 1 V for 10 uA needs Rf = 100k; the + input is grounded and a tiny capacitor across Rf keeps it calm.',
+       'p18': 'Feedback to the + input (two equal resistors) makes a switch with two thresholds, and an RC from the output to the - input flips it again and again: f = 1 / (2 R C ln 3), so R = 4.7k and C = 100n give about 1 kHz.'}
+
+
 def main():
     Path('tasks').mkdir(exist_ok=True)
     for name, pick in (('practice', lambda t: t['id'][0] == 'p'), ('sealed', lambda t: t['id'][0] == 's')):
@@ -181,6 +202,8 @@ def main():
             for b in t['benches']:
                 b['watch'] = b.get('watch', []) + t.get('watch', [])
             t.pop('watch', None)
+            if t['id'] in HOW:
+                t['how'] = HOW[t['id']]
         Path(f'tasks/{name}.json').write_text(json.dumps(rows, indent=1), encoding='utf-8')
         print(name, len(rows))
 

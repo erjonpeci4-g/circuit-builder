@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Circuit Builder</title>
+<style>
+@font-face{font-family:Instrument;src:url(InstrumentSans.ttf);font-weight:400 700;font-stretch:75% 100%}
+/* The page is a white circuit board: black print, bare gold where you act or where the design is. */
+:root{--mask:#fbfbf9;--under:#e9e9e4;--silk:#151515;--soft:#5b5b57;--hair:#d8d8d1;--gold:#b57a12;--goldpad:#e3b04b;--second:#0b7285;--bad:#c1301c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--under);color:var(--silk);font:16px/1.5 Instrument,system-ui,sans-serif}
+.board{position:relative;max-width:1240px;margin:26px auto;background:var(--mask);border-radius:14px;padding:30px 64px 56px;box-shadow:0 1px 0 #c9c9c2,0 4px 0 #b9a77c,0 5px 0 #cfcfc8}
+.hole{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--under);border:5px solid var(--goldpad);box-shadow:inset 0 1px 2px #0005}
+.hole:nth-of-type(1){left:18px;top:18px}.hole:nth-of-type(2){right:18px;top:18px}.hole:nth-of-type(3){left:18px;bottom:18px}.hole:nth-of-type(4){right:18px;bottom:18px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+h1{font-size:19px;font-weight:700;margin:0}h1 span{font-weight:400;color:var(--soft);margin-left:10px}
+button,select,input{font:inherit;color:inherit}
+.link{background:none;border:0;padding:4px 0;border-bottom:1.5px solid var(--silk);cursor:pointer}
+.ask{margin:44px 0 0;font-size:clamp(25px,3.5vw,42px);line-height:1.42;font-weight:500;letter-spacing:-.012em;font-stretch:92%}
+.ask select,.ask input{font-weight:600;border:0;border-bottom:3px solid var(--gold);background:none;padding:0 2px;border-radius:0;max-width:100%}
+.ask select{appearance:none;cursor:pointer;field-sizing:content}.ask input{width:4.2ch;text-align:center;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--second);outline-offset:3px}
+.go{margin-top:26px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.main{background:var(--goldpad);border:0;border-radius:26px;padding:13px 30px;font-weight:650;font-size:18px;cursor:pointer;box-shadow:inset 0 0 0 1.5px #a8740f}
+.main:hover{background:#edbe5f}.main:disabled{opacity:.55;cursor:default}
+.note{color:var(--soft);max-width:62ch;margin:0}
+.egh{margin:52px 0 10px}.eg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 26px}.eg button{border:0;border-top:1.5px solid var(--silk);background:none;padding:10px 0 0;text-align:left;cursor:pointer;display:flex;flex-direction:column}.eg span{order:-1;font-weight:550;line-height:1.3;min-height:2.6em}.eg img{width:100%;aspect-ratio:1.45;object-fit:contain;transition:transform .2s}.eg button:hover img{transform:scale(1.04)}
+#out{margin-top:46px}
+.back{margin-bottom:18px}
+.title{font-size:clamp(23px,2.7vw,32px);line-height:1.2;margin:0 0 6px;font-weight:600;letter-spacing:-.01em}
+.verdict{display:flex;gap:14px;align-items:center;margin:20px 0 0;font-size:20px;font-weight:600}
+.verdict svg{flex:none}.no{color:var(--bad)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 0;border-top:1.5px solid var(--silk);border-bottom:1.5px solid var(--silk)}
+.facts div{padding:12px 16px 13px 0}.facts div+div{border-left:1px solid var(--hair);padding-left:16px}
+.facts b{display:block;font-size:23px;font-weight:600;line-height:1.25;font-variant-numeric:tabular-nums}.facts span{color:var(--soft);font-size:14.5px;line-height:1.35;display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:52px;margin-top:40px}
+h2{font-size:18px;font-weight:650;margin:0 0 4px}section>p{margin:0 0 12px;color:var(--soft);font-size:15px;max-width:60ch}
+svg text{font-family:inherit}
+#sch{width:100%;height:auto;max-height:430px;display:block}
+.w{fill:none;stroke:var(--silk);stroke-width:1.6}.s{fill:var(--mask);stroke:var(--gold);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}.dot{fill:var(--silk)}
+.given .s,.given .l{stroke:#a3a39c}.given text{fill:#85857e}.lab{font-size:13px;font-weight:600}.val{font-size:12.5px;fill:var(--soft)}
+.part:hover .s{fill:#f7e3b3}.port{font-size:14px;font-weight:700}
+.grid{stroke:var(--hair);stroke-width:1}.tick{font-size:12.5px;fill:var(--soft)}.gate{fill:url(#hatch)}.gateline{stroke:var(--silk);stroke-width:2.2;stroke-linecap:round}
+.l1{fill:none;stroke:var(--silk);stroke-width:3.4;stroke-linejoin:round}.l2{fill:var(--second)}.l0{fill:none;stroke:var(--bad);stroke-width:2;stroke-dasharray:6 5}
+.key{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:14.5px;margin-top:8px}.key svg{vertical-align:middle;margin-right:7px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:500;color:var(--soft);font-size:14.5px;border-bottom:1.5px solid var(--silk);padding:6px 14px 6px 0}
+td{border-bottom:1px solid var(--hair);padding:9px 14px 9px 0;vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}.c2{color:var(--second);font-weight:600}
+.pcb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;margin-top:48px;align-items:center}
+.pcb img{width:100%;display:block}.pcb .flat{background:#fff;padding:12px;border:1px solid var(--hair);max-height:440px;object-fit:contain}
+.seg{display:inline-flex;border:1.5px solid var(--silk);border-radius:20px;overflow:hidden;margin:12px 0 0}.seg button{border:0;background:none;padding:6px 16px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--silk);color:var(--mask)}
+.pcb ul{list-style:none;padding:0;margin:10px 0 16px;columns:2;font-size:15px}.pcb li{border-bottom:1px solid var(--hair);padding:4px 0;break-inside:avoid;display:flex;justify-content:space-between;gap:8px}
+a.link{color:inherit;text-decoration:none;display:inline-block}
+.wait{display:flex;gap:16px;align-items:center;font-size:19px;margin-top:44px}.wait i{width:16px;height:16px;border-radius:50%;background:var(--goldpad);box-shadow:0 0 0 5px var(--mask),0 0 0 7px var(--gold);animation:p 1.1s ease-in-out infinite alternate}@keyframes p{to{transform:scale(.6)}}
+.score{display:flex;align-items:flex-end;gap:18px 40px;margin:26px 0 8px;flex-wrap:wrap}.score div{line-height:1.2}.score b{font-size:58px;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums;display:block;line-height:1.05}.score span{color:var(--soft)}
+tr.row{cursor:pointer}tr.row:hover td{background:#f4edd9}.yes{font-weight:600}.miss{color:var(--bad);font-weight:600}
+footer{margin-top:54px;padding-top:14px;border-top:1px solid var(--hair);color:var(--soft);font-size:14.5px}
+@media(max-width:860px){.board{margin:0;border-radius:0;padding:52px 20px 60px;box-shadow:none}.two,.pcb{grid-template-columns:minmax(0,1fr);gap:36px}.facts{grid-template-columns:1fr 1fr}.facts div{padding:11px 12px 11px 0}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--hair)}h1 span{display:block;margin:2px 0 0}.ask{margin-top:30px}.eg{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.wait i{animation:none}}
+</style></head><body><main class="board"><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i>
+<header><h1>Circuit Builder<span>Say what a circuit should do. Get one that is checked and ready to make.</span></h1><button class="link" id="nav"></button></header>
+<div id="home"><form id="f"><p class="ask">I need a circuit that <select id="kind" aria-label="What the circuit should do"></select> <input id="val" inputmode="decimal" aria-label="Number"> <span id="unit"></span></p>
+<div class="go"><button class="main" id="go">Design it</button><p class="note" id="note" role="status"></p></div></form><h2 class="egh">Or open an example</h2><div class="eg" id="eg"></div></div>
+<div id="out" aria-live="polite"></div>
+<footer>Everything here is simulated. No circuit was built or measured. Low voltage only: 9 V or less.</footer></main>
+<script src="elk.bundled.js"></script>
+<script>
+const $=q=>document.querySelector(q),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S={},IDX={},view='home';
+const get=async(u,o)=>{const r=await fetch(u,o),j=await r.json();if(!r.ok)throw Error(j.error||'Something went wrong');return j};
+const sig=(v,n=3)=>v==null?'nothing':Math.abs(v)<5e-7?'0':Number(v.toPrecision(n)).toLocaleString('en',{maximumFractionDigits:6});
+const hz=f=>f>=1e6?f/1e6+' MHz':f>=1e3?+(f/1e3).toFixed(2)+' kHz':+f.toPrecision(3)+' Hz';
+
+/* ---------- drawing the circuit: ELK places the parts, the symbols are drawn here ---------- */
+const POWER={'0':1,vcc:1,vee:1};
+function parse(t){return t.trim().split('\n').map(l=>{const w=l.trim().split(/\s+/);return{ref:w[0],kind:w[0][0],nodes:w.slice(1,-1),value:w[w.length-1]}})}
+function ranks(ps){const d={in:0,in2:0};let q=['in','in2'];while(q.length){const n=q.shift();for(const p of ps)if(p.nodes.includes(n)){const to=p.kind=='U'?(p.nodes[2]==n?[]:[p.nodes[2]]):p.nodes;for(const m of to)if(!(m in d)&&!POWER[m]){d[m]=d[n]+1;q.push(m)}}}return n=>n in d?d[n]:n=='out'?99:50}
+const sym=(n,x,y,up)=>n=='0'?`<path class="l w" d="M${x} ${y}v6M${x-9} ${y+6}h18M${x-5.5} ${y+10}h11M${x-2} ${y+14}h4"/>`:`<path class="l w" d="M${x} ${y}v${up?-6:6}M${x-8} ${y+(up?-6:6)}h16"/><text class="val" text-anchor="middle" x="${x}" y="${y+(up?-11:19)}">${n=='vcc'?'+':'−'}${Math.abs(S.rec.supply[n]||0)} V</text>`;
+function body(k,v,L){ /* two-pin symbol along x from 0 to L */
+ const m=L/2;if(k=='R')return`<path class="w" d="M0 0H${m-17}M${m+17} 0H${L}"/><rect class="s" x="${m-17}" y="-7.5" width="34" height="15" rx="2"/>`;
+ if(k=='C')return`<path class="w" d="M0 0H${m-4}M${m+4} 0H${L}"/><path class="s" d="M${m-4} -12V12M${m+4} -12V12"/>`;
+ return`<path class="w" d="M0 0H${m-9}M${m+9} 0H${L}"/><path class="s" d="M${m-9} -9L${m+9} 0L${m-9} 9ZM${m+9} -10V10"/>`+(v=='LED'?`<path class="w" d="M${m} -12l7 -7m0 5v-5h-5M${m+8} -11l7 -7m0 5v-5h-5"/>`:'')}
+async function schematic(rec,box){
+ const ps=[...parse(rec.netlist),...rec.given.map(g=>({ref:g.ref,kind:g.kind,nodes:g.nodes,value:typeof g.value=='number'?(g.value>=1e6?g.value/1e6+'M':g.value>=1e3?g.value/1e3+'k':g.value+''):g.value,given:1}))].filter(p=>p.ref!='RSENSE');
+ for(const p of ps)p.nodes=p.nodes.map(n=>n=='ledk'?'0':n=='leda'?'vcc':n);
+ const rk=ranks(ps),nodes=[],net={},pin=(n,id,side)=>{(net[n]=net[n]||[]).push({id,side})};
+ for(const n of['in','in2','out'])if(ps.some(p=>p.nodes.includes(n))){nodes.push({id:n,width:40,height:20,ports:[{id:n+'.p',x:n=='out'?0:40,y:10,width:0,height:0}],layoutOptions:{'elk.portConstraints':'FIXED_POS',...(n!='out'?{'elk.layered.layering.layerConstraint':'FIRST'}:{'elk.layered.layering.layerConstraint':'LAST'})}});pin(n,n+'.p',n=='out'?'W':'E')}
+ for(const p of ps){const id=p.ref,N={id,p,layoutOptions:{'elk.portConstraints':'FIXED_POS'},ports:[]},add=(n,x,y,s)=>{N.ports.push({id:id+'.'+N.ports.length,x,y,width:0,height:0});pin(n,id+'.'+(N.ports.length-1),s)};
+  if('RCD'.includes(p.kind)){let[a,b]=p.nodes,flip=0;const pa=POWER[a],pb=POWER[b];
+   if(pa||pb){N.t='v';let top=a,bot=b;if(a=='0'||a=='vee'||(b=='vcc')){[top,bot]=[b,a];flip=1}N.top=top;N.bot=bot;N.flip=flip;N.width=62;N.height=100;
+    if(!POWER[top])add(top,14,0,'N');if(!POWER[bot])add(bot,14,100,'S')}
+   else{N.t='h';if(rk(a)>rk(b)){[a,b]=[b,a];flip=1}N.flip=flip;N.width=78;N.height=46;add(a,0,30,'W');add(b,78,30,'E')}}
+  else if(p.kind=='U'){N.t='u';N.width=74;N.height=74;N.pg=POWER[p.nodes[0]]?p.nodes[0]:0;N.mg=POWER[p.nodes[1]]?p.nodes[1]:0;if(!N.mg)add(p.nodes[1],0,19,'W');if(!N.pg)add(p.nodes[0],0,55,'W');add(p.nodes[2],74,37,'E')}
+  else{N.t='q';N.width=74;N.height=92;const[c,b,e]=p.nodes,up=p.value=='PNP',T=up?e:c,B=up?c:e;N.T=T;N.B=B;if(!POWER[b])add(b,0,46,'W');else N.bg=b;if(!POWER[T])add(T,34,0,'N');if(!POWER[B])add(B,34,92,'S')}
+  nodes.push(N)}
+ const edges=[];let k=0;for(const n in net){if(POWER[n])continue;const P=net[n],hub=P.find(x=>x.side=='E')||P.find(x=>x.side=='S')||P[0];for(const x of P)if(x!=hub)edges.push({id:'e'+k++,sources:[hub.id],targets:[x.id]})}
+ const g=await new ELK().layout({id:'g',layoutOptions:{'elk.algorithm':'layered','elk.direction':'RIGHT','elk.edgeRouting':'ORTHOGONAL','elk.spacing.nodeNode':'26','elk.layered.spacing.nodeNodeBetweenLayers':'30','elk.spacing.edgeNode':'16','elk.spacing.edgeEdge':'12','elk.layered.spacing.edgeNodeBetweenLayers':'14','elk.layered.nodePlacement.strategy':'NETWORK_SIMPLEX','elk.layered.thoroughness':'40'},children:nodes,edges});
+ let s='';for(const e of g.edges)for(const c of e.sections){const pts=[c.startPoint,...(c.bendPoints||[]),c.endPoint];s+=`<path class="w" d="M${pts.map(p=>p.x+' '+p.y).join('L')}"/>`}
+ for(const e of g.edges)for(const j of e.junctionPoints||[])s+=`<circle class="dot" cx="${j.x}" cy="${j.y}" r="3.6"/>`;
+ for(const N of g.children){const p=N.p;s+=`<g transform="translate(${N.x} ${N.y})" class="part ${p&&p.given?'given':''}">`;
+  if(!p)s+=N.id=='out'?`<circle class="s" cx="6" cy="10" r="5.5"/><text class="port" x="15" y="15">out</text>`:`<text class="port" x="24" y="15" text-anchor="end">${N.id}</text><circle class="s" cx="34" cy="10" r="5.5"/>`;
+  else{const name=p.given?(p.value=='LED'?'LED':'load'):p.ref,val=p.kind=='R'||p.kind=='C'?p.value.replace('meg','M')+(p.kind=='C'?'F':'Ω'):{'1N4148':'diode',LED:'LED'}[p.value]||p.value;
+   if(N.t=='h')s+=`<g transform="translate(${N.flip?78:0} 30)${N.flip?' rotate(180)':''}">${body(p.kind,p.value,78)}</g><text class="lab" x="39" y="14" text-anchor="middle">${name} <tspan class="val">${val}</tspan></text>`;
+   if(N.t=='v'){const a=POWER[N.top]?24:0,b=POWER[N.bot]?82:100;s+=`<g transform="translate(14 ${N.flip?b:a}) rotate(${N.flip?-90:90})">${body(p.kind,p.value,b-a)}</g>`+(a?sym(N.top,14,24,1):'')+(b<100?sym(N.bot,14,82,0):'')+`<text class="lab" x="31" y="${(a+b)/2-1}">${name}</text><text class="val" x="31" y="${(a+b)/2+14}">${val==name?'':val}</text>`}
+   if(N.t=='u')s+=`<path class="w" d="M0 19H10M0 55H10M66 37H74"/><path class="s" d="M10 3V71L66 37Z"/><path class="w" d="M15 19h8M15 55h8M19 51v8"/>${N.pg?sym(N.pg,0,55,N.pg=='vcc'):''}${N.mg?sym(N.mg,0,19,N.mg=='vcc'):''}<text class="lab" x="30" y="41">${name}</text>`;
+   if(N.t=='q'){const n=p.value=='NPN';s+=`<path class="w" d="M0 46H18M34 ${POWER[N.T]?24:0}V28M34 ${POWER[N.B]?72:92}V64"/><circle class="s" cx="28" cy="46" r="21"/><path class="s" d="M18 33V59M18 41L34 28M18 51L34 64"/><path d="${n?'M34 64l-9 -2l4 -6z':'M20 40l9 -2l-5 -6z'}"/>${N.bg?sym(N.bg,0,46,N.bg=='vcc'):''}${POWER[N.T]?sym(N.T,34,24,1):''}${POWER[N.B]?sym(N.B,34,72,0):''}<text class="lab" x="53" y="44">${name}</text><text class="val" x="53" y="59">${p.value}</text>`}
+  }s+='</g>'}
+ box.innerHTML=`<svg id="sch" viewBox="-16 -14 ${g.width+32} ${g.height+36}" style="max-width:${(g.width+32)*1.35}px" role="img" aria-label="Circuit diagram">${s}</svg>`}
+
+/* ---------- the curve, with a gate wherever the request sets a limit ---------- */
+function chart(rec){
+ const C=rec.curves,F=rec.first.curves,b=C&&C.bench||F&&F.bench;if(!b)return'';
+ const ac=b.kind=='ac',cur=rec.checks.find(c=>c.m=='sense'||c.m=='iload');
+ const Y=(r,i)=>{if(ac)return Math.max(-80,20*Math.log10(Math.hypot(...r.out[i])+1e-9));if(cur&&cur.m=='sense')return(r.ledk?r.ledk[i]:cur.from_-r.leda[i])*1000;if(cur)return(cur.from_-r.out[i])/r.x[i]*1000;return r.out[i]};
+ const line=r=>r.x.map((x,i)=>[x,Y(r,i)]),A=C&&C.ngspice&&line(C.ngspice),B=C&&C.xyce&&line(C.xyce),Z=F&&F.ngspice&&rec.first.grade.netlist!=rec.netlist&&line(F.ngspice);
+ const tms=b.kind=='tran',inp=tms&&C&&C.ngspice.in?C.ngspice.x.map((x,i)=>[x,C.ngspice.in[i]]):null;
+ const gates=[];for(const c of rec.checks){if(c.bench)continue;if(c.m=='gain')gates.push([c.f,c.min,c.max]);else if(c.m=='v')gates.push([c.at,c.min,c.max]);else if(c.m=='sense'||c.m=='iload')gates.push([c.at,c.min,c.max]);else if(c.m=='v_at')gates.push([c.t,c.min,c.max]);else if(c.m=='t_cross')gates.push([c.level,c.min/1e3,c.max/1e3,1]);else if(c.m=='min'||c.m=='max')gates.push([(c.t0+c.t1)/2,c.min,c.max,0,1])}
+ const W=620,H=392,L=62,R=16,T=14,D=46,all=[...(A||[]),...(B||[]),...(!A&&Z||[])];let xs=all.map(p=>p[0]),x0=Math.min(...xs),x1=Math.max(...xs);let ys=all.map(p=>p[1]).concat(gates.filter(g=>!g[3]).flatMap(g=>[g[1],g[2]].filter(v=>v!=null)));let y0=Math.min(...ys),y1=Math.max(...ys);
+ if(ac){y0=Math.max(Math.floor(y0/20)*20,-80);y1=Math.ceil((y1+3)/20)*20;if(y1-y0<40)y0=y1-40}else{const p=(y1-y0||1)*.12;y1+=p;y0=y0>=0&&y0<(y1-y0)*.5?0:y0-p}
+ const lx=ac||(cur&&cur.m=='iload'),X=v=>L+(W-L-R)*(lx?Math.log(v/x0)/Math.log(x1/x0):(v-x0)/(x1-x0)),V=v=>T+(H-T-D)*(1-(Math.min(Math.max(v,y0),y1)-y0)/(y1-y0));
+ let s='';const xt=[],yt=[];if(lx){for(let e=Math.ceil(Math.log10(x0)-1e-9);10**e<=x1*1.001;e++)xt.push(10**e)}else xt.push(...nice(x0,x1,6));if(ac)for(let v=y0;v<=y1;v+=20)yt.push(v);else yt.push(...nice(y0,y1,5));
+ const xl=v=>ac?hz(v):tms?+(v*1e3).toPrecision(3)+' ms':cur&&cur.m=='iload'?v+' Ω':rec.checks.some(c=>c.at&&c.at<1e-3)?+(v*1e6).toPrecision(3)+' µA':+v.toPrecision(3)+' V',yl=v=>ac?(v>=0?'× '+10**(v/20):'1/'+10**(-v/20)):+v.toPrecision(3)+(cur?' mA':' V');
+ xt.forEach((v,i)=>{s+=`<line class="grid" x1="${X(v)}" x2="${X(v)}" y1="${T}" y2="${H-D}"/>`;if(xt.length<7||i%2==0)s+=`<text class="tick" x="${X(v)}" y="${H-D+18}" text-anchor="${X(v)>W-R-20?'end':'middle'}">${xl(v)}</text>`});
+ yt.forEach(v=>{s+=`<line class="grid" x1="${L}" x2="${W-R}" y1="${V(v)}" y2="${V(v)}"/><text class="tick" x="${L-8}" y="${V(v)+4}" text-anchor="end">${yl(v)}</text>`});
+ const word=ac?['slow','fast']:tms?['time','']:null;if(word)s+=`<text class="tick" x="${L}" y="${H-6}">${word[0]}</text><text class="tick" x="${W-R}" y="${H-6}" text-anchor="end">${word[1]}</text>`;
+ for(const[g,lo,hi,side,wide]of gates){if(side){const y=V(g);for(const[a,z]of[[L,X(lo)],[X(hi),W-R]])s+=`<rect class="gate" x="${a}" y="${y-8}" width="${Math.max(z-a,0)}" height="16"/>`;for(const e of[lo,hi])s+=`<line class="gateline" x1="${X(e)}" x2="${X(e)}" y1="${y-13}" y2="${y+13}"/>`;continue}
+  const w=wide?(W-L-R)*.1:10,x=Math.min(Math.max(X(g),L+w),W-R-w);if(hi!=null)s+=`<rect class="gate" x="${x-w}" y="${T}" width="${2*w}" height="${V(hi)-T}"/><line class="gateline" x1="${x-w-3}" x2="${x+w+3}" y1="${V(hi)}" y2="${V(hi)}"/>`;if(lo!=null)s+=`<rect class="gate" x="${x-w}" y="${V(lo)}" width="${2*w}" height="${H-D-V(lo)}"/><line class="gateline" x1="${x-w-3}" x2="${x+w+3}" y1="${V(lo)}" y2="${V(lo)}"/>`}
+ const path=p=>'M'+p.map(q=>X(q[0]).toFixed(1)+' '+V(q[1]).toFixed(1)).join('L');
+ if(inp)s+=`<path d="${path(inp)}" fill="none" stroke="#a3a39c" stroke-width="1.6"/>`;if(Z)s+=`<path class="l0" d="${path(Z)}"/>`;if(A)s+=`<path class="l1" d="${path(A)}"/>`;
+ if(B){let last=-99;for(const q of B){const x=X(q[0]);if(x-last>=17){s+=`<circle class="l2" cx="${x.toFixed(1)}" cy="${V(q[1]).toFixed(1)}" r="4.3"/>`;last=x}}}
+ const k=(c,t)=>`<span><svg width="30" height="12">${c}</svg>${t}</span>`;
+ return`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Curve of the design with its limits"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#efefe9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#b9b9b1" stroke-width="2"/></pattern></defs>${s}</svg><div class="key">${A?k('<line class="l1" x1="1" x2="29" y1="6" y2="6"/>','This design, first simulator'):''}${B?k('<circle class="l2" cx="8" cy="6" r="4.3"/><circle class="l2" cx="22" cy="6" r="4.3"/>','Second simulator'):''}${Z?k('<line class="l0" x1="1" x2="29" y1="6" y2="6"/>','The AI’s first answer'):''}${inp?k('<line x1="1" x2="29" y1="6" y2="6" stroke="#a3a39c" stroke-width="1.6"/>','Input'):''}${gates.length?k('<rect class="gate" x="1" width="28" height="12"/>','Not allowed'):''}</div>`}
+function nice(a,b,n){const r=(b-a)/n,m=10**Math.floor(Math.log10(r)),s=[1,2,5,10].find(k=>k*m>=r)*m,o=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+s*1e-6;v+=s)o.push(Math.abs(v)<s*1e-9?0:v);return o}
+
+/* ---------- pages ---------- */
+function gap(rec){const a=(rec.grade.agreement||[]).filter(x=>!x.why);if(!a.length)return null;const g=Math.max(0,...a.map(x=>x.gain_db!=null?(10**(x.gain_db/20)-1)*100:100*(x.share_of_range??x.share_of_frequency??x.share_of_swing??0)));return g<.001?'under 0.001%':sig(g,2)+'%'}
+const times=d=>{const v=10**(d/20);return v>=.1?'× '+sig(v,3):'1/'+sig(1/v,2)};
+const val=c=>c.value==null?'nothing':c.unit=='dB'?times(c.value):sig(c.value)+' '+({deg:'°',kohm:'kΩ'}[c.unit]||c.unit);
+const plain=c=>{if(c.m!='gain')return c.name;const from=/from "in2"/.test(c.name)?'second signal at ':/from "in"/.test(c.name)?'first signal at ':/both share/.test(c.name)?'what both wires share, at ':/difference/.test(c.name)?'the difference, at ':'signal at ';return from+hz(c.f)+' comes out '+(c.min==null?'at most '+times(c.max):c.max==null?'at least '+times(c.min):'between '+times(c.min)+' and '+times(c.max))};
+async function show(rec,src){
+ S.rec=rec;const g=rec.grade,ok=g.passed,ng=g.ngspice||[],xy=g.xyce||[],met=ng.filter(c=>c.ok).length,fg=rec.first.grade,fm=(fg.ngspice||[]).filter(c=>c.ok).length,n=rec.checks.length,bd=rec.board,d=gap(rec);
+ const firstsay=fg.passed?'The AI got it right the first time.':fg.failed_at=='readable'?'The AI’s first answer was not a usable circuit.':fm<n?`The AI’s first answer met ${fm} of ${n} requirements.`:'The AI’s first answer looked right but failed a later check.';
+ $('#out').innerHTML=`<button class="link back" id="back">Back</button><h2 class="title">${esc(rec.title)}</h2><p class="note">${esc(rec.story)}</p>
+ <p class="verdict ${ok?'':'no'}">${ok?`<svg width="30" height="30"><circle cx="15" cy="15" r="12.5" fill="#e3b04b" stroke="#a8740f" stroke-width="1.5"/><path d="M9 15.5l4.3 4.3L21.500 11" fill="none" stroke="#151515" stroke-width="2.8"/></svg>This design works`:'<svg width="30" height="30"><path d="M7 7l16 16M23 7L7 23" stroke="#c1301c" stroke-width="3.6"/></svg>Not solved'}</p>
+ <p class="note">${ok?firstsay+(rec.first.grade.passed?'':` A computer search then ${rec.rounds>1?'and '+(rec.rounds-1)+' more round'+(rec.rounds>2?'s':'')+' of AI answers ':''}found this one.`):'Best attempt below. What went wrong: '+esc(g.why)+'.'}</p>
+ <div class="facts"><div><b>${met} of ${n}</b><span>requirements met</span></div><div><b>${d||'none'}</b><span>${d?'largest difference between the two simulators':'second opinion'}</span></div><div><b>${g.copies_ok==null?'none':g.copies_ok+' of 100'}</b><span>copies still work when built from ordinary, slightly inexact parts</span></div><div><b>${bd&&bd.ok?bd.errors+' errors':'No board'}</b><span>${bd&&bd.ok?'in the board maker’s rule check':'only working designs get one'}</span></div></div>
+ <div class="two"><section><h2>The circuit</h2><p>Gold is what was designed. Grey was already there.</p><div id="schbox"></div></section>
+ <section><h2>What it does</h2><p>${ac(rec)}</p>${chart(rec)}</section></div>
+ <section style="margin-top:46px"><h2>What was asked, and what each simulator says</h2><div class="scroll"><table><tr><th>Requirement</th><th class="n">First simulator (ngspice)</th><th class="n">Second simulator (Xyce)</th><th></th></tr>${ng.map((c,i)=>`<tr><td>${esc(plain(rec.checks[i]))}</td><td class="n">${val(c)}</td><td class="n c2">${xy[i]?val(xy[i]):''}</td><td class="n ${c.ok?'yes':'miss'}">${c.ok?'met':'missed'}</td></tr>`).join('')||`<tr><td colspan="4">${esc(g.why)}</td></tr>`}</table></div></section>
+ ${bd&&bd.ok?`<div class="pcb"><div><img id="pic" alt="The finished circuit board" src="${src}/${rec.file}-board.${rec.pic||'png'}"><div style="text-align:center"><div class="seg" id="seg"><button aria-pressed="true">Board</button><button aria-pressed="false">Front copper</button><button aria-pressed="false">Back copper</button></div></div></div>
+ <section><h2>The board</h2><p>${bd.width_mm} × ${bd.height_mm} mm, placed and wired automatically, then checked by KiCad.</p><ul>${bd.parts.map(p=>`<li><b>${p[0]}</b><span>${esc(p[1])}</span></li>`).join('')}</ul><a class="link" download href="${src}/${rec.file}-board.zip">Download the files to make it</a></section></div>`:''}`;
+ $('#back').onclick=()=>history.back();
+ if(bd&&bd.ok)$('#seg').onclick=e=>{const i=[...$('#seg').children].indexOf(e.target);if(i<0)return;[...$('#seg').children].forEach((x,j)=>x.setAttribute('aria-pressed',j==i));$('#pic').src=`${src}/${rec.file}-`+[`board.${rec.pic||'png'}`,'front.svg','back.svg'][i];$('#pic').className=i?'flat':''};
+ if(g.netlist)await schematic({...rec,netlist:g.netlist},$('#schbox'));else $('#schbox').textContent=rec.netlist}
+const ac=r=>{const b=(r.curves||r.first.curves||{}).bench||{};return b.kind=='ac'?'How much of each signal comes out, from slow to fast. The line must pass through every gate.':b.kind=='tran'?'The output over time. The line must stay clear of the shaded areas.':b.sweep&&b.sweep.port=='load'?'The current for every load.':b.sweep&&b.sweep.port=='vcc'?'The output while the supply rises to its full voltage.':'The output for every input.'};
+function form(){const k=S.kinds[$('#kind').value];$('#unit').textContent=k.unit+'.'}
+function results(){const r=IDX.score,pc=v=>Math.round(100*v)+'%';$('#out').innerHTML=`<button class="link back" id="back">Back</button><h2 class="title">18 requests it had never seen</h2><p class="note">They were written by us, kept apart until the end, and scored once with fixed settings, ${r.runs} times over.</p><div class="score"><div><b>${pc(r.alone)}</b><span>solved by the AI alone</span></div><div><b style="color:var(--gold)">${pc(r.full)}</b><span>solved by the whole method</span></div></div><p class="note">The table shows the first of the ${r.runs} runs. Click a row to see the design.</p><div class="scroll"><table><tr><th>Request</th><th>AI alone</th><th>Whole method</th></tr>${IDX.tests.map(t=>`<tr class="row" data-id="${t.id}"><td><button class="link" style="border:0;text-align:left;padding:0">${esc(t.title)}</button></td><td class="${t.first?'yes':'miss'}">${t.first?'solved':'missed'}</td><td class="${t.passed?'yes':'miss'}">${t.passed?'solved':'missed'}</td></tr>`).join('')}</table></div>`;$('#back').onclick=()=>history.back();document.querySelectorAll('tr.row').forEach(x=>x.onclick=()=>go('#d='+x.dataset.id))}
+const go=h=>{if(location.hash==h)route();else location.hash=h};
+async function route(){const h=location.hash,o=$('#out');$('#home').hidden=h&&h!='#';$('#nav').textContent=h=='#tests'?'Ask for a circuit':'See the test results';$('#nav').onclick=()=>go(h=='#tests'?'#':'#tests');o.innerHTML='';
+ try{if(h=='#tests')results();else if(h.startsWith('#d=')){const id=h.slice(3);await show(await get('library/'+encodeURIComponent(id)+'.json'),'library')}else if(h.startsWith('#l='))await show(await get('live/'+encodeURIComponent(h.slice(3))+'.json'),'live')}catch(e){o.innerHTML=`<p class="note">This design could not be opened: ${esc(e.message)}</p>`}
+ scrollTo(0,0)}
+async function design(kind,x){const k=S.kinds[kind],near=IDX.ready.filter(r=>r.kind==kind).sort((a,b)=>Math.abs(Math.log(a.value/x))-Math.abs(Math.log(b.value/x)))[0];
+ if(!(x>=k.min&&x<=k.max)){$('#note').textContent=`Choose a number between ${k.min} and ${k.max} ${k.unit}.`;$('#val').focus();return}
+ if(near&&Math.abs(near.value/x-1)<1e-6)return go('#d='+near.id);
+ if(!S.live){$('#note').innerHTML=`${esc(k.ready.join(', '))} ${esc(k.unit)} are ready to open. Any other number needs the full set-up (see README). <button type="button" class="link" id="nearb">Open ${near.value} ${esc(k.unit)}</button>`;$('#nearb').onclick=()=>go('#d='+near.id);return}
+ $('#go').disabled=true;try{const{job}=await get('/api/design',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,value:x})});for(;;){const j=await get('/api/job/'+job);if(j.done){if(j.error)throw Error(j.error);$('#out').innerHTML='';go('#l='+j.id);break}$('#out').innerHTML=`<p class="wait"><i></i><span>${esc(j.step)}${j.round>1?', round '+j.round:''}</span></p>`;await new Promise(r=>setTimeout(r,1200))}}catch(e){$('#out').innerHTML='';$('#note').textContent='That did not work: '+e.message}$('#go').disabled=false}
+(async()=>{[{live:S.live,kinds:S.kinds},IDX]=await Promise.all([get('/api/state'),get('library/index.json')]);
+ $('#kind').innerHTML=Object.entries(S.kinds).map(([k,v])=>`<option value="${k}">${esc(v.say)}</option>`).join('');$('#val').value=1000;form();
+ $('#kind').onchange=()=>{const k=S.kinds[$('#kind').value];$('#val').value=k.ready[2];$('#note').textContent='';form()};
+ $('#f').onsubmit=e=>{e.preventDefault();design($('#kind').value,parseFloat($('#val').value.replace(',','.')))};
+ $('#eg').innerHTML=IDX.examples.map(t=>`<button data-id="${t.id}"><img src="library/${t.id}-board.${t.pic||'png'}" alt=""><span>${esc(t.title)}</span></button>`).join('');$('#eg').onclick=e=>{const b=e.target.closest('button');if(b)go('#d='+b.dataset.id)};
+ addEventListener('hashchange',route);route()})();
+</script></body></html>
