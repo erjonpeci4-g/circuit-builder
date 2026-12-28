@@ -70,5 +70,6 @@ def netlist(answer):
     blocks = re.findall(r'```[a-z]*\n(.*?)(?:```|$)', answer, re.S | re.I)
     body = blocks[-1] if blocks else answer
     if not blocks:
-        body = '\n'.join(l for l in body.splitlines() if re.match(r'\s*[RCDQUX]\w*\s+\w+\s+\w+\s+\S+', l, re.I))
-    return body.strip()
+        body = '\n'.join(l for l in body.splitlines() if re.match(r'\s*[RCDQUX]\w*\s+\S+\s+\S+\s+\S+', l, re.I))
+    # "+" and "-" are common names for the two op-amp inputs, but not names a simulator accepts
+    return re.sub(r'(?<=\s)([+-])(?=\s)', lambda m: 'plus' if m[1] == '+' else 'minus', body.strip())

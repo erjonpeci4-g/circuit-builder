@@ -288,12 +288,6 @@ def build(job, folder, seed):
         fp.SetPosition(pcbnew.VECTOR2I(MM(x), MM(y)))
         fp.SetOrientationDegrees(90 * turn)
         fp.Value().SetVisible(False)
-        t = fp.Reference()
-        t.SetTextSize(pcbnew.VECTOR2I(MM(0.8), MM(0.8)))
-        t.SetTextThickness(MM(0.12))
-        t.SetTextAngleDegrees(0)
-        t.SetPosition(pcbnew.VECTOR2I(MM(x), MM(y - (2.05 if foot in 'QU' else 1.75 if turn % 2 == 0 else 2.15))))
-        t.SetVisible(ref != 'J1')
         for pad in fp.Pads():
             net = wiring.get(pad.GetNumber())
             if net is None:
@@ -304,6 +298,7 @@ def build(job, folder, seed):
             pads.append((net, box, (0, 1) if ref == 'J1' else (0,), (pad.GetPosition().x / 1e6, pad.GetPosition().y / 1e6)))
     for i, n in enumerate(order):
         label(board, 'GND' if n == '0' else n.upper(), 5.0, spot['J1'][0][1] + 2.54 * i, 0.8, left=True)
+    names_on_board(board, size)
     edge = pcbnew.PCB_SHAPE(board, pcbnew.SHAPE_T_RECT)
     edge.SetStart(pcbnew.VECTOR2I(0, 0))
     edge.SetEnd(pcbnew.VECTOR2I(MM(size[0]), MM(size[1])))
@@ -370,6 +365,37 @@ def build(job, folder, seed):
     path.write_text(text.replace('(setup', f'(setup (stackup {first}{copper}{last}(copper_finish "ENIG"))', 1), encoding='utf-8')
     return {'file': path, 'size': size, 'parts': [(r, v, {k: n for k, n in w.items()}) for r, _, v, w in parts], 'head': head[3],
             'length': sum(math.dist(a[1:], b[1:]) * G for _, p, *_ in done.values() for a, b in zip(p, p[1:])), 'vias': sum(len(d[2]) for d in done.values())}
+
+
+def names_on_board(board, size):
+    """Prints each part's name beside it, at the side where it covers the least of its neighbours."""
+    def box(b):
+        return b.GetLeft() / 1e6, b.GetTop() / 1e6, b.GetRight() / 1e6, b.GetBottom() / 1e6
+    solid, taken = {}, []
+    for f in board.GetFootprints():
+        solid[f.GetReference()] = box(f.GetBoundingBox(False))
+    for d in board.GetDrawings():
+        taken.append(box(d.GetBoundingBox()))
+    for f in board.GetFootprints():
+        ref, t = f.GetReference(), f.Reference()
+        t.SetVisible(ref != 'J1')
+        if ref == 'J1':
+            continue
+        t.SetTextSize(pcbnew.VECTOR2I(MM(0.8), MM(0.8)))
+        t.SetTextThickness(MM(0.12))
+        t.SetTextAngleDegrees(0)
+        x0, y0, x1, y1 = solid[ref]
+        w, h = 0.75 * len(ref) + 0.1, 0.95
+        cx, cy, best = (x0 + x1) / 2, (y0 + y1) / 2, None
+        for k, (x, y) in enumerate(((cx, y0 - h / 2), (cx, y1 + h / 2), (x1 + w / 2, cy), (x0 - w / 2, cy), (x0 + w / 2, y0 - h / 2), (x1 - w / 2, y0 - h / 2), (x0 + w / 2, y1 + h / 2), (x1 - w / 2, y1 + h / 2))):
+            me = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+            over = sum(max(0, min(me[2], o[2]) - max(me[0], o[0])) * max(0, min(me[3], o[3]) - max(me[1], o[1])) for o in [*(b for r, b in solid.items() if r != ref), *taken])
+            out = me[0] < 0.4 or me[1] < 0.4 or me[2] > size[0] - 0.4 or me[3] > size[1] - 0.4
+            score = over + 100 * out + 0.01 * k
+            if best is None or score < best[0]:
+                best = score, x, y, me
+        t.SetPosition(pcbnew.VECTOR2I(MM(best[1]), MM(best[2])))
+        taken.append(best[3])
 
 
 def label(board, text, x, y, h, left=False):

@@ -7,7 +7,7 @@ from multiprocessing import Pool
 from .grade import curve_bench, grade
 from . import sim
 from .parts import parse
-from .tune import try_design
+from .tune import glance, screen, try_design
 
 
 def curves(netlist, task):
@@ -29,6 +29,10 @@ def do(line):
         op = job['op']
         if op == 'try':
             r = try_design(job['netlist'], job['task'], job['tuned'], job.get('seed', 0))
+        elif op == 'glance':
+            r = glance(job['netlist'], job['task'])
+        elif op == 'screen':
+            r = screen(job['netlist'], job['task'])
         elif op == 'grade':
             r = grade(job['netlist'], job['task'])
         elif op == 'curves':

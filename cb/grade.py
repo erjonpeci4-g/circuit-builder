@@ -73,6 +73,8 @@ def compare(task, bench, a, b):
         if len(ya) != len(yb):
             return {'ok': False, 'why': 'different number of points'}
         strong = np.abs(ya) > max(np.abs(ya).max() * 1e-3, 1e-9)
+        if not strong.any():  # no output at all: both must say so
+            return {'ok': bool(np.abs(yb).max() < 1e-6), 'gain_db': 0.0, 'phase_deg': 0.0}
         ratio = yb[strong] / ya[strong]
         g, p = float(np.abs(20 * np.log10(np.abs(ratio))).max()), float(np.abs(np.degrees(np.angle(ratio))).max())
         return {'ok': g <= AGREE['gain'] and p <= AGREE['phase'], 'gain_db': g, 'phase_deg': p}

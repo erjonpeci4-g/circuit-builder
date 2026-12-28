@@ -48,15 +48,17 @@ def report(parts, task):
     return {'netlist': text(parts), 'loss': loss, 'good': good and share >= 0.97, 'copies': share, 'lines': lines, 'note': note}
 
 
-def tune(parts, task, seed=0, budget=480):
+def tune(parts, task, seed=0, budget=480, rough=False):
     rng = np.random.default_rng(seed)
     slow = any(b['kind'] == 'tran' for b in task['benches'])
-    if slow:
+    if rough:
+        budget = 64 if slow else 128
+    elif slow:
         budget //= 2
     free = [p for p in parts if p.kind in 'RC']
     n = len(free)
     if not n:
-        return parts
+        return float(losses(parts, task, [{}])[0][0]) if rough else parts
     lo = np.log([VALUES[p.kind][0] for p in free])
     hi = np.log([VALUES[p.kind][-1] for p in free])
     start = np.clip(np.log([p.value for p in free]), lo, hi)
@@ -97,6 +99,9 @@ def tune(parts, task, seed=0, budget=480):
         pc = (1 - cc) * pc + hs * math.sqrt(cc * (2 - cc) * mueff) * step
         cov = (1 - c1 - cmu) * cov + c1 * np.outer(pc, pc) + cmu * (y[order[:mu]].T * w) @ y[order[:mu]]
         sigma = min(sigma * math.exp((cs / damp) * (np.linalg.norm(ps) / chi - 1)), 2.0)
+
+    if rough:
+        return best_loss
 
     # walk over buyable values
     at = [VALUES[p.kind].index(snap(math.exp(v), p.kind)) for p, v in zip(free, best)]
@@ -156,3 +161,23 @@ def try_design(netlist, task, tuned=True, seed=0):
     except BadCircuit as e:
         return {'netlist': netlist, 'loss': 99.0, 'good': False, 'copies': 0.0, 'lines': [], 'note': str(e)}
     return report(tune(parts, task, seed) if tuned else parts, task)
+
+
+def glance(netlist, task):
+    """A very quick look at a circuit: the best loss among a few widely scattered sets of values."""
+    try:
+        parts = read(netlist, task)
+    except BadCircuit:
+        return {'loss': 99.0}
+    rng = np.random.default_rng(SEED)
+    slow = any(b['kind'] == 'tran' for b in task['benches'])
+    sets = [{(p.ref, 'v'): float(np.clip(p.value * math.exp(k and rng.normal(0, 1.5)), VALUES[p.kind][0], VALUES[p.kind][-1])) for p in parts if p.kind in 'RC'} for k in range(6 if slow else 16)]
+    return {'loss': float(losses(parts, task, sets)[0].min())}
+
+
+def screen(netlist, task):
+    """A quick look at a circuit: the loss it reaches with a few steps of tuning."""
+    try:
+        return {'loss': tune(read(netlist, task), task, rough=True)}
+    except BadCircuit:
+        return {'loss': 99.0}

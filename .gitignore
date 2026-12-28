@@ -5,3 +5,6 @@ dist/
 models/
 *.log
 data/tmp/
+answers/*/wanted.json
+data/kept/
+data/live/
