@@ -40,6 +40,15 @@ class Simulators(unittest.TestCase):
         for r, step in zip(self.grade(('p04', swapped.replace('19k', '18k')), ('p02', 'R1 in out 1k\nC1 out 0 1n'), ('p02', 'V1 out 0 1')), (('wakes up', 'target'), ('target',), ('readable',))):
             self.assertIn(r['failed_at'], step)
 
+    def test_a_switch_must_switch_the_right_way_at_any_speed(self):
+        wrong_way = 'R1 vcc r 130k\nR2 r 0 130k\nR3 in r 3.9k\nR4 out r 15k\nU1 in r out OPAMP\nC1 r 0 82n'
+        one_speed = 'R1 vcc r 20k\nR2 r 0 20k\nR3 r 0 8.2meg\nU1 r in out OPAMP\nC99 in r 100n'
+        for r in self.grade(('s13', wrong_way), ('s13', one_speed)):
+            self.assertEqual(r['failed_at'], 'target')
+
+    def test_current_pushed_into_a_pin_counts(self):
+        self.assertEqual(self.grade(('s06', 'R1 in b 150\nQ1 vcc b out PNP\nR99 0 out 270'))[0]['failed_at'], 'target')
+
     def test_tuning_finds_values(self):
         r = self.b.map('try', [{'netlist': 'R1 in out 100k\nC1 out 0 1u', 'task': TASKS['p02'], 'tuned': True}])[0]
         self.assertTrue(r['good'], r)

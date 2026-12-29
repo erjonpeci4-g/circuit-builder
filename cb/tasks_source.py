@@ -6,6 +6,8 @@ Half of the sealed set is a kind of circuit that never appears in practice (grou
 import json
 from pathlib import Path
 
+from .promises import complete
+
 PM5 = {'vcc': 5, 'vee': -5}
 
 
@@ -204,7 +206,7 @@ def main():
             t.pop('watch', None)
             if t['id'] in HOW:
                 t['how'] = HOW[t['id']]
-        Path(f'tasks/{name}.json').write_text(json.dumps(rows, indent=1), encoding='utf-8')
+        Path(f'tasks/{name}.json').write_text(json.dumps([complete(t) for t in rows], indent=1), encoding='utf-8', newline='\n')
         print(name, len(rows))
 
 

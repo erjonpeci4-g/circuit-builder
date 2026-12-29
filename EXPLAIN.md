@@ -24,41 +24,53 @@ Language models write circuits that look right and usually are not. So here the 
 
 ## How it was tested
 - **The simulators first.** Ten small circuits with known formulas. Both matched. The official Xyce 7.10.0, built from source, gave the same 94 measurements as the everyday version.
-- **The judge next.** All 47 good circuits passed and all 21 planted wrong ones failed. Then 500 circuits with one random mistake: 462 failed. The other 38 passed because they really still meet the request.
-- **The method last.** 36 requests, half for practice, half sealed. All choices were made on practice, written down and committed. Then the sealed half was scored once, three runs each.
+- **The judge next.** All 47 good circuits passed and all 41 wrong ones failed. Of those 41, 20 are designs that had fooled the first version of the judge. Then 500 circuits with one random mistake: 462 failed. The other 38 passed because they really still meet the request.
+- **The method last.** 36 requests, half for practice, half sealed. All choices were made on practice, written down and committed. Then the sealed half was run once, three tries each. The scores below were corrected afterwards, see the next part.
 
 | Sealed requests met | All 18 | 9 of a known kind | 9 of a new kind |
 |---|---|---|---|
 | AI alone | 4% | 7% | 0% |
-| Search without AI | 39% | 67% | 11% |
-| Full loop | **52%** | 56% | **48%** |
+| Search without AI | 28% | 56% | 0% |
+| Full loop | **41%** | 44% | **37%** |
 
 In plain words: the AI alone is nearly useless, search alone is good when a similar circuit exists, and together they also manage things they have no example for.
+
+## The judge was too kind, and the score went down
+The first scoring said 52%. A review the same day found passing circuits that do not do what was asked. So we read every sentence of every request again and asked: is this measured? Often it was not.
+
+- **A chip without power.** Two requests have no supply, yet an op-amp was accepted there. In the simulator it "worked" on a wire connected to nothing. Now it is refused.
+- **A switch that went the wrong way.** The request says: go low when the input rises past 3 V. The judge looked at the voltage but not at the direction. It also tested one speed only, and a capacitor can fake a memory at one speed. Now direction counts, and a 20 times slower input is tried too.
+- **A pin pushed backwards.** A control pin may give 0.5 mA. The judge checked "not more than 0.5", and minus 24 passed. Now both directions have a limit.
+- **Filters that leak further out.** They were right at three points and let signals back in beyond them. Now the limits must hold everywhere up to ten times further out, and what must be kept out stays out up to 100 kHz. Our first fix looked at one point further out, and one filter was right there and had a peak behind it. We saw it only by looking at the curve.
+
+Then the same saved designs were graded again: 52% became 41%, and the search without AI went from 39% to 28%. The two problems the review named take the full loop to 43%; the ones we found after that take it to 41%.
+
+Be open about two things. The new checks were written after the designs had been seen. And the search and the feedback had worked with the old checks, so nobody told them about the new ones. A fresh test with new requests would be the clean way to measure it again.
 
 ## What went wrong, and what it taught
 - **A simulator happily "proved" amplifiers wired backwards.** On paper they balance, in reality they would jam against the supply. That is why the "wakes up" step switches the power on and looks. It caught 19 of 23 such cases that the target check let through.
 - **The two simulators first disagreed** on circuits that make their own wave. ngspice's default precision was too loose. Tighter settings fixed it. They also used slightly different frequency points, so we now give both the same ones.
 - **The search got stuck** when starting values were far off, because "very bad" and "extremely bad" scored the same. Giving them different scores fixed it (17 to 18 of 18 on known wirings).
-- **Feedback made things worse.** On practice it looked good (83% against 72%). On the sealed requests fresh answers did better (63% against 52%). The settings were fixed, so 52% is the number we report.
+- **Feedback made things worse.** On practice it looked good (83% against 72% in the first scoring, 72% against 67% corrected). On the sealed requests fresh answers did better (48% against 41%). The settings were fixed, so 41% is the number we report.
 - **Perfect on paper, useless in a shop.** One amplifier hit its target exactly in both simulators, but only 2 of 100 copies worked. The search had found a trick: the amplifier sat almost jammed against its supply, and the strength was right only for one exact value of the chip's small built-in error. Every real chip has a different one.
 
 ## Limits
 - Nothing was built or measured. Simulation is not a real-world test.
-- 18 requests are few. The lead over search without AI (13 points) could be chance: the 95% range goes from 7 worse to 33 better. On new kinds alone it is 37 points (11 to 63).
+- 18 requests are few. The lead over search without AI (13 points) could be chance: the 95% range goes from 4 worse to 31 better. On new kinds alone it is 37 points (19 to 59).
 - The same author wrote the requests, the solutions and the search.
-- The search gives what was asked and nothing more. One filter made for "cut everything above 700 Hz" meets its three checkpoints, but lets very fast signals creep back, because no requirement forbade it. Good requirements matter as much as good search.
+- The search gives what was asked and nothing more. Whatever a request forgets to measure, it may get wrong. We closed the gaps we found, but there can be others.
 - Small circuits, up to 9 V, 10 parts, one kind of op-amp in a simple model. No heat, no noise.
-- Among the 29 ready-made requests in the app, 26 worked and 3 did not: all three are sharp low-pass filters (100 Hz, 3 kHz, 10 kHz), so that sentence is the weakest one.
+- Among the 29 ready-made requests in the app, 24 worked and 5 did not: all five are sharp low-pass filters (100 Hz, 300 Hz, 1 kHz, 3 kHz, 10 kHz), so that sentence is the weakest one, and the app says so.
 - Others did related work earlier (AnalogCoder, Masala-CHAI and more, listed in PLAN.md). This is not the first.
 
 ## Ten questions you may get
 1. **What does it do?** You say what a small circuit should do, it designs it, checks it in two simulators and lays out a board.
-2. **Why not just ask a chatbot?** The model alone met 4% of the sealed requests. With search and checking, 52%.
+2. **Why not just ask a chatbot?** The model alone met 4% of the sealed requests. With search and checking, 41%.
 3. **Why two simulators?** One can be wrong or badly set up. They never disagreed in the final test, but the comparison exposed wrong settings while building.
-4. **How do you know the grader is right?** It was tested itself: good circuits must pass, planted wrong ones must fail, and 500 random mistakes were tried.
-5. **What is your baseline?** Not only the AI alone. Also a search with no AI that starts from the closest known circuit. It reached 39%.
-6. **So does the AI matter?** For new kinds of circuit, yes: 48% against 11%. For familiar kinds, no: the search without it did better.
-7. **How did you avoid fooling yourself?** Sealed requests, settings committed before scoring, scored once, ranges reported, and a disappointing result kept.
+4. **How do you know the grader is right?** It was tested itself: good circuits must pass, planted wrong ones must fail, and 500 random mistakes were tried. It still had holes: a review found circuits that passed and should not have. We fixed them, added those circuits to its test, and the score fell from 52% to 41%.
+5. **What is your baseline?** Not only the AI alone. Also a search with no AI that starts from the closest known circuit. It reached 28%.
+6. **So does the AI matter?** For new kinds of circuit, yes: 37% against 0%. For familiar kinds, no: the search without it did better.
+7. **How did you avoid fooling yourself?** Sealed requests, settings committed before the test, ranges reported, and a disappointing result kept. When the judge turned out too kind, we lowered the score and said so.
 8. **What are the 100 copies?** Each copy gets parts slightly off, as in real life: resistors 1%, capacitors 5%, transistors much more. 95 must work.
 9. **Is it safe to run what an AI writes?** Its text never reaches a simulator. Only five kinds of line are read, our code writes the real files, and it runs in a container without network and with limits.
-10. **What would you do next?** Drop the feedback step, test that on new requests, then build a few boards and measure them.
+10. **What would you do next?** Write new sealed requests with the stricter checks from the start, test without the feedback step, then build a few boards and measure them.

@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from cb import custom, propose, repair
+from cb.promises import complete
 from cb.parts import VALUES, BadCircuit, check, parse, rounded, text
 
 HERE = Path(__file__).resolve().parent.parent
@@ -35,6 +36,29 @@ class Parts(unittest.TestCase):
         for bad in ('R1 in x 1k\nC1 out 0 1n', 'C1 in out 1n\nC2 out x 1n\nC3 x 0 1n\nR1 y in 1k'):
             with self.assertRaises(BadCircuit):
                 check(parse(bad), t)
+
+
+    def test_an_op_amp_needs_a_supply(self):
+        with self.assertRaises(BadCircuit):
+            check(parse('U1 in out out OPAMP\nR1 in out 10\nC1 out 0 3.3u'), TASKS['s02'])
+
+
+class Saved(unittest.TestCase):
+    """The published score is the corrected one, and it follows from the saved designs."""
+
+    def test_every_request_is_complete(self):
+        for t in [*TASKS.values(), *custom.ready()]:
+            self.assertTrue(t['complete'])
+            self.assertEqual(complete(t), t)
+
+    def test_every_saved_design_was_graded_again_unchanged(self):
+        for f in (HERE / 'results').glob('sealed-*/*.json'):
+            old, new = [json.loads(p.read_text(encoding='utf-8'))['final'] for p in (f, HERE / 'results' / 'regraded' / f.parent.name / f.name)]
+            self.assertEqual({k: (v['netlist'], v['grade']['passed']) for k, v in old.items()}, {k: (v['netlist'], v['passed_first_scoring']) for k, v in new.items()})
+
+    def test_scores(self):
+        new, first = [json.loads((HERE / f'results/{p}score-sealed-qwen3.5-4b.json').read_text(encoding='utf-8'))['full loop']['share'] for p in ('', 'first-')]
+        self.assertEqual((round(new * 54), round(first * 54)), (22, 28))
 
 
 class Repair(unittest.TestCase):

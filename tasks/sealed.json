@@ -57,7 +57,8 @@
    }
   ],
   "reference": "R1 vcc out 1k\nR2 out 0 1.5k\nR3 out 0 15k",
-  "max_parts": 6
+  "max_parts": 6,
+  "complete": true
  },
  {
   "id": "s02",
@@ -88,6 +89,26 @@
      5000,
      50000
     ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 10.0,
+    "f1": 100,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 50000,
+    "f1": 500000.0,
     "ac": {
      "in": 1
     },
@@ -124,10 +145,33 @@
     "max": -18,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -1 and 0.1 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": -1,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10.0,
+    "f1": 100
+   },
+   {
+    "name": "gain everywhere from 50 kHz to 500 kHz at most -18 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": null,
+    "max": -18,
+    "unit": "dB",
+    "scale": 3,
+    "f": 50000,
+    "f1": 500000.0
    }
   ],
   "reference": "R1 in out 1k\nC1 out 0 33n",
-  "max_parts": 6
+  "max_parts": 6,
+  "complete": true
  },
  {
   "id": "s03",
@@ -167,6 +211,16 @@
      "in": 1
     },
     "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 20,
+    "f1": 20000,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -199,10 +253,32 @@
     "max": 41,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 20 Hz to 20 kHz between 39 and 41 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": 39,
+    "max": 41,
+    "unit": "dB",
+    "scale": 3,
+    "f": 20,
+    "f1": 20000
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "bench": 0,
+    "m": "phase",
+    "min": -10,
+    "max": 10,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
    }
   ],
   "reference": "U1 in a b OPAMP\nR1 a 0 1k\nR2 b a 9.1k\nU2 b c out OPAMP\nR3 c 0 1k\nR4 out c 9.1k",
-  "max_parts": 14
+  "max_parts": 14,
+  "complete": true
  },
  {
   "id": "s04",
@@ -275,7 +351,8 @@
    }
   ],
   "reference": "R1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP",
-  "max_parts": 8
+  "max_parts": 8,
+  "complete": true
  },
  {
   "id": "s05",
@@ -315,6 +392,26 @@
      "in": 1
     },
     "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 5.0,
+    "f1": 50,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 2000,
+    "f1": 20000.0,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -347,10 +444,33 @@
     "max": 0.3,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": null,
+    "max": -21.5,
+    "unit": "dB",
+    "scale": 3,
+    "f": 5.0,
+    "f1": 50
+   },
+   {
+    "name": "gain everywhere from 2 kHz to 20 kHz between -0.3 and 0.3 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": -0.3,
+    "max": 0.3,
+    "unit": "dB",
+    "scale": 3,
+    "f": 2000,
+    "f1": 20000.0
    }
   ],
   "reference": "C1 in a 100n\nC2 a p 100n\nR1 a out 5.6k\nR2 p 0 11k\nU1 p out out OPAMP",
-  "max_parts": 10
+  "max_parts": 10,
+  "complete": true
  },
  {
   "id": "s06",
@@ -433,6 +553,36 @@
     "unit": "mA",
     "scale": 0.1,
     "at": 3.3
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 0 V",
+    "bench": 0,
+    "m": "iin",
+    "min": -0.5,
+    "max": null,
+    "unit": "mA",
+    "scale": 0.1,
+    "at": 0
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 3.3 V",
+    "bench": 0,
+    "m": "iin",
+    "min": -0.5,
+    "max": null,
+    "unit": "mA",
+    "scale": 0.1,
+    "at": 3.3
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\" when it is 0 V",
+    "bench": 0,
+    "m": "iin",
+    "min": null,
+    "max": 0.5,
+    "unit": "mA",
+    "scale": 0.1,
+    "at": 0
    }
   ],
   "reference": "R1 in b 10k\nQ1 c b 0 NPN\nR2 out c 1.3k",
@@ -440,7 +590,8 @@
   "only": "RCQD",
   "must_use": [
    "in"
-  ]
+  ],
+  "complete": true
  },
  {
   "id": "s07",
@@ -480,6 +631,26 @@
      "in": 1
     },
     "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 10.0,
+    "f1": 100,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 10000,
+    "f1": 100000.0,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -512,10 +683,33 @@
     "max": -3,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz at most -3 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": null,
+    "max": -3,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10.0,
+    "f1": 100
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -3 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": null,
+    "max": -3,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10000,
+    "f1": 100000.0
    }
   ],
   "reference": "R1 in a 10k\nR2 a 0 6.8k\nC1 a out 10n\nC2 a m 10n\nR3 m out 62k\nU1 0 m out OPAMP",
-  "max_parts": 10
+  "max_parts": 10,
+  "complete": true
  },
  {
   "id": "s08",
@@ -596,6 +790,16 @@
     "unit": "deg",
     "scale": 20,
     "f": 1000
+   },
+   {
+    "name": "inverted: phase from \"in2\" at 1 kHz between 170 and 190 degrees",
+    "bench": 1,
+    "m": "phase360",
+    "min": 170,
+    "max": 190,
+    "unit": "deg",
+    "scale": 20,
+    "f": 1000
    }
   ],
   "reference": "R1 in m 51k\nR2 in2 m 20k\nR3 m out 100k\nU1 0 m out OPAMP",
@@ -603,7 +807,8 @@
   "must_use": [
    "in",
    "in2"
-  ]
+  ],
+  "complete": true
  },
  {
   "id": "s09",
@@ -663,10 +868,33 @@
     "unit": "V",
     "scale": 0.5,
     "t": 0.5
+   },
+   {
+    "name": "output stays at most 1 V during the first 50 ms",
+    "bench": 0,
+    "m": "max",
+    "min": null,
+    "max": 1,
+    "unit": "V",
+    "scale": 0.1,
+    "t0": 0,
+    "t1": 0.05
+   },
+   {
+    "name": "output stays at least 4 V from 500 ms on",
+    "bench": 0,
+    "m": "min",
+    "min": 4,
+    "max": null,
+    "unit": "V",
+    "scale": 0.4,
+    "t0": 0.5,
+    "t1": 0.6
    }
   ],
   "reference": "R1 in out 27k\nC1 out 0 10u",
-  "max_parts": 6
+  "max_parts": 6,
+  "complete": true
  },
  {
   "id": "s10",
@@ -697,6 +925,26 @@
      50,
      500
     ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 0.5,
+    "f1": 5,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 500,
+    "f1": 5000.0,
     "ac": {
      "in": 1
     },
@@ -733,11 +981,34 @@
     "max": 0.1,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 0.5 Hz to 5 Hz between -3 and 0.1 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": -3,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3,
+    "f": 0.5,
+    "f1": 5
+   },
+   {
+    "name": "gain everywhere from 500 Hz to 5 kHz between -3 and 0.1 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": -3,
+    "max": 0.1,
+    "unit": "dB",
+    "scale": 3,
+    "f": 500,
+    "f1": 5000.0
    }
   ],
   "reference": "R1 in a 47k\nR2 a out 47k\nC1 a 0 68n\nC4 a 0 68n\nC2 in b 68n\nC3 b out 68n\nR3 b 0 24k",
   "max_parts": 12,
-  "only": "RC"
+  "only": "RC",
+  "complete": true
  },
  {
   "id": "s11",
@@ -773,6 +1044,16 @@
      1000,
      10000
     ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 10,
+    "f1": 100000.0,
     "ac": {
      "in": 1
     },
@@ -819,10 +1100,22 @@
     "unit": "deg",
     "scale": 20,
     "f": 1000
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 kHz between -0.4 and 0.4 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10,
+    "f1": 100000.0
    }
   ],
   "reference": "R1 in m 10k\nR2 m out 10k\nR3 in p 16k\nC1 p 0 10n\nU1 p m out OPAMP",
-  "max_parts": 10
+  "max_parts": 10,
+  "complete": true
  },
  {
   "id": "s12",
@@ -873,6 +1166,17 @@
      "in2": 1
     },
     "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 50,
+    "f1": 10000,
+    "ac": {
+     "in": 1,
+     "in2": 1
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -905,6 +1209,17 @@
     "max": -20,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain for what both share everywhere from 50 Hz to 10 kHz at most -20 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": null,
+    "max": -20,
+    "unit": "dB",
+    "scale": 3,
+    "f": 50,
+    "f1": 10000
    }
   ],
   "reference": "R1 in p 10k\nR2 p 0 51k\nR3 in2 m 10k\nR4 m out 51k\nU1 p m out OPAMP",
@@ -912,7 +1227,8 @@
   "must_use": [
    "in",
    "in2"
-  ]
+  ],
+  "complete": true
  },
  {
   "id": "s13",
@@ -954,6 +1270,22 @@
     "watch": [
      "in"
     ]
+   },
+   {
+    "kind": "tran",
+    "stop": 0.8,
+    "step": 0.0002,
+    "wave": {
+     "in": {
+      "kind": "triangle",
+      "v0": 0,
+      "v1": 5,
+      "f": 2.5
+     }
+    },
+    "watch": [
+     "in"
+    ]
    }
   ],
   "checks": [
@@ -987,6 +1319,26 @@
     "scale": 1,
     "t0": 0.005,
     "t1": 0.04
+   },
+   {
+    "name": "output drops when a 20 times slower rising input is between 2.85 and 3.15 V",
+    "bench": 1,
+    "m": "x_fall",
+    "min": 2.85,
+    "max": 3.15,
+    "unit": "V",
+    "scale": 0.1499999999999999,
+    "t0": 0.1
+   },
+   {
+    "name": "output returns when a 20 times slower falling input is between 1.85 and 2.15 V",
+    "bench": 1,
+    "m": "x_rise",
+    "min": 1.85,
+    "max": 2.15,
+    "unit": "V",
+    "scale": 0.1499999999999999,
+    "t0": 0.1
    }
   ],
   "reference": "U1 p in out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k",
@@ -994,7 +1346,8 @@
   "bistable": true,
   "must_use": [
    "in"
-  ]
+  ],
+  "complete": true
  },
  {
   "id": "s14",
@@ -1030,6 +1383,17 @@
      "ref": "RLOAD"
     },
     "watch": []
+   },
+   {
+    "kind": "dc",
+    "sweep": {
+     "port": "load",
+     "from": 100,
+     "to": 1000,
+     "step": 900,
+     "ref": "RLOAD"
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -1054,11 +1418,23 @@
     "scale": 0.20000000000000007,
     "at": 2000,
     "from_": 9
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 1 kilohm load",
+    "bench": 1,
+    "m": "iload",
+    "min": 1.8,
+    "max": 2.2,
+    "unit": "mA",
+    "scale": 0.20000000000000007,
+    "at": 1000,
+    "from_": 9
    }
   ],
   "reference": "R1 vcc b 12k\nR2 b 0 4.7k\nQ1 out b e NPN\nR3 e 0 910",
   "max_parts": 10,
-  "only": "RCQD"
+  "only": "RCQD",
+  "complete": true
  },
  {
   "id": "s15",
@@ -1123,11 +1499,44 @@
     "unit": "V",
     "scale": 0.05,
     "at": 0.2
+   },
+   {
+    "name": "output never above 0.9 V for any input from -5 to 5 V",
+    "bench": 0,
+    "m": "max",
+    "min": null,
+    "max": 0.9,
+    "unit": "V",
+    "scale": 0.09000000000000001,
+    "t0": -5.01,
+    "t1": 5.01
+   },
+   {
+    "name": "output never below -0.9 V for any input from -5 to 5 V",
+    "bench": 0,
+    "m": "min",
+    "min": -0.9,
+    "max": null,
+    "unit": "V",
+    "scale": 0.09000000000000001,
+    "t0": -5.01,
+    "t1": 5.01
+   },
+   {
+    "name": "output between -0.21 and -0.17 V when the input is -0.2 V",
+    "bench": 0,
+    "m": "v",
+    "min": -0.21,
+    "max": -0.17,
+    "unit": "V",
+    "scale": 0.01999999999999999,
+    "at": -0.2
    }
   ],
   "reference": "R1 in out 2k\nD1 out 0 1N4148\nD2 0 out 1N4148",
   "max_parts": 6,
-  "only": "RCD"
+  "only": "RCD",
+  "complete": true
  },
  {
   "id": "s16",
@@ -1203,10 +1612,31 @@
     "scale": 0.009999999999999998,
     "t0": 0.002,
     "t1": 0.004
+   },
+   {
+    "name": "output between 0.18 and 0.22 V at the top of the wave",
+    "bench": 0,
+    "m": "v_at",
+    "min": 0.18,
+    "max": 0.22,
+    "unit": "V",
+    "scale": 0.020000000000000004,
+    "t": 0.00225
+   },
+   {
+    "name": "output between -0.02 and 0.02 V at the bottom of the wave",
+    "bench": 0,
+    "m": "v_at",
+    "min": -0.02,
+    "max": 0.02,
+    "unit": "V",
+    "scale": 0.02,
+    "t": 0.00275
    }
   ],
   "reference": "U1 in out a OPAMP\nD1 a out 1N4148\nR1 out 0 10k",
-  "max_parts": 12
+  "max_parts": 12,
+  "complete": true
  },
  {
   "id": "s17",
@@ -1246,6 +1676,26 @@
      "in": 1
     },
     "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 10.0,
+    "f1": 100,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 4000,
+    "f1": 100000.0,
+    "ac": {
+     "in": 1
+    },
+    "watch": []
    }
   ],
   "checks": [
@@ -1278,10 +1728,33 @@
     "max": -40,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.4 and 0.4 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": -0.4,
+    "max": 0.4,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10.0,
+    "f1": 100
+   },
+   {
+    "name": "gain everywhere from 4 kHz to 100 kHz at most -40 dB",
+    "bench": 2,
+    "m": "worst",
+    "min": null,
+    "max": -40,
+    "unit": "dB",
+    "scale": 3,
+    "f": 4000,
+    "f1": 100000.0
    }
   ],
   "reference": "R1 in a 16k\nR2 a b 16k\nC1 a c 10n\nC2 b 0 8.2n\nU1 b c c OPAMP\nR3 c d 16k\nR4 d e 16k\nC3 d out 27n\nC4 e 0 3.9n\nU2 e out out OPAMP",
-  "max_parts": 16
+  "max_parts": 16,
+  "complete": true
  },
  {
   "id": "s18",
@@ -1315,8 +1788,20 @@
     "f": [
      0.1,
      100,
-     1000
+     300,
+     1000,
+     10000
     ],
+    "ac": {
+     "in": 1
+    },
+    "watch": []
+   },
+   {
+    "kind": "ac",
+    "dec": 40,
+    "f0": 0.01,
+    "f1": 1000,
     "ac": {
      "in": 1
     },
@@ -1353,9 +1838,41 @@
     "max": 1,
     "unit": "dB",
     "scale": 3
+   },
+   {
+    "name": "gain at 300 Hz between 9.46 and 11.46 dB",
+    "bench": 0,
+    "m": "gain",
+    "min": 9.46,
+    "max": 11.46,
+    "unit": "dB",
+    "scale": 3,
+    "f": 300
+   },
+   {
+    "name": "gain at 10 kHz between -21 and -19 dB",
+    "bench": 0,
+    "m": "gain",
+    "min": -21,
+    "max": -19,
+    "unit": "dB",
+    "scale": 3,
+    "f": 10000
+   },
+   {
+    "name": "gain everywhere from 0.01 Hz to 1 kHz at most 46 dB",
+    "bench": 1,
+    "m": "worst",
+    "min": null,
+    "max": 46,
+    "unit": "dB",
+    "scale": 3,
+    "f": 0.01,
+    "f1": 1000
    }
   ],
   "reference": "R1 in m 16k\nC1 m out 10n\nR2 m out 1meg\nU1 0 m out OPAMP",
-  "max_parts": 10
+  "max_parts": 10,
+  "complete": true
  }
 ]

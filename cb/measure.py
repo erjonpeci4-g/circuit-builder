@@ -32,6 +32,11 @@ def value(c, r):
             return 20 * math.log10(max(abs(z), 1e-12))
         deg = math.degrees(np.angle(z))
         return deg % 360 if m == 'phase360' else deg
+    if m == 'worst':  # over the whole sweep, the point furthest from what is allowed
+        g = 20 * np.log10(np.maximum(np.abs(r['out']), 1e-12))
+        if c['min'] is None:
+            return float(g.max())
+        return float(g.min() if c['max'] is None else g[np.argmax(np.abs(g - (c['min'] + c['max']) / 2))])
     if m in ('v', 'isupply', 'iin', 'iload', 'sense'):
         i = int(np.argmin(np.abs(r['x'] - c['at'])))
         if m == 'v':
@@ -64,8 +69,17 @@ def value(c, r):
         x = _crossings(t, v, (v.max() + v.min()) / 2, True)
         return float((len(x) - 1) / (x[-1] - x[0])) if len(x) > 2 and v.max() - v.min() > 0.05 else math.nan
     if m in ('x_rise', 'x_fall'):
+        # the input at the moment the output switches. The output must fall while the input rises, and rise while it
+        # falls, every time; of several switching points the one furthest from the wanted value counts
         x = _crossings(t, v, (v.max() + v.min()) / 2, m == 'x_rise')
-        return float(np.interp(x[0], r['x'], r['in'])) if len(x) and v.max() - v.min() > 0.5 else math.nan
+        if not len(x) or v.max() - v.min() <= 0.5:
+            return math.nan
+        near = (r['x'][-1] - r['x'][0]) * 1e-4
+        climbs = np.interp(x + near, r['x'], r['in']) > np.interp(x - near, r['x'], r['in'])
+        if (climbs == (m == 'x_rise')).any():
+            return math.nan
+        at = np.interp(x, r['x'], r['in'])
+        return float(at[np.argmax(np.abs(at - (c['min'] + c['max']) / 2))])
     raise ValueError(m)
 
 

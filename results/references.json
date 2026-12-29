@@ -83,6 +83,22 @@
     "min": null,
     "max": -18.5,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.18018768366185955,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.090130025973384,
+    "min": null,
+    "max": -18.5,
+    "ok": true
    }
   ],
   "xyce": [
@@ -109,6 +125,22 @@
     "min": null,
     "max": -18.5,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.18018768366211846,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.090130025972954,
+    "min": null,
+    "max": -18.5,
+    "ok": true
    }
   ],
   "agreement": [
@@ -116,6 +148,16 @@
     "ok": true,
     "gain_db": 4.3009005008275544e-13,
     "phase_deg": 3.3573144264663073e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.2430408528343597e-13,
+    "phase_deg": 4.394763236658893e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 3.387682390002358e-12,
+    "phase_deg": 8.511003014951965e-13
    },
    {
     "ok": true,
@@ -155,6 +197,22 @@
     "min": -0.4,
     "max": 0.1,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 3 Hz to 30 Hz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.04667450634065,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 kHz to 50 kHz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.0001564690784840937,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
    }
   ],
   "xyce": [
@@ -181,6 +239,22 @@
     "min": -0.4,
     "max": 0.1,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 3 Hz to 30 Hz at most -18.5 dB",
+    "unit": "dB",
+    "value": -20.04667450634028,
+    "min": null,
+    "max": -18.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 kHz to 50 kHz between -0.4 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.00015646907891515583,
+    "min": -0.4,
+    "max": 0.1,
+    "ok": true
    }
   ],
   "agreement": [
@@ -188,6 +262,16 @@
     "ok": true,
     "gain_db": 3.664444372902414e-13,
     "phase_deg": 5.148208792032804e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.564154316380218e-12,
+    "phase_deg": 8.408094466667024e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.3201870501588335e-13,
+    "phase_deg": 3.2560928551482015e-13
    },
    {
     "ok": true,
@@ -373,6 +457,22 @@
     "min": null,
     "max": -22,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": 0.008012913518278209,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 4 kHz to 100 kHz at most -22 dB",
+    "unit": "dB",
+    "value": -24.32533208716453,
+    "min": null,
+    "max": -22,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -400,6 +500,22 @@
     "min": null,
     "max": -22,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": 0.008012913518619266,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 4 kHz to 100 kHz at most -22 dB",
+    "unit": "dB",
+    "value": -24.32533208716402,
+    "min": null,
+    "max": -22,
+    "ok": true
    }
   ],
   "agreement": [
@@ -407,6 +523,16 @@
     "ok": true,
     "gain_db": 5.053075924739077e-13,
     "phase_deg": 1.2943650960634007e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.9923157115305167e-13,
+    "phase_deg": 1.7009883494501374e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.7473765350268816e-12,
+    "phase_deg": 7.679834724892381e-12
    },
    {
     "ok": true,
@@ -438,6 +564,14 @@
     "min": -0.4,
     "max": 0.4,
     "ok": true
+   },
+   {
+    "name": "gain for both together at 1 kHz between 5.52 and 6.52 dB",
+    "unit": "dB",
+    "value": 6.020539869646116,
+    "min": 5.52,
+    "max": 6.52,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -457,6 +591,14 @@
     "min": -0.4,
     "max": 0.4,
     "ok": true
+   },
+   {
+    "name": "gain for both together at 1 kHz between 5.52 and 6.52 dB",
+    "unit": "dB",
+    "value": 6.020539869645898,
+    "min": 5.52,
+    "max": 6.52,
+    "ok": true
    }
   ],
   "agreement": [
@@ -469,6 +611,11 @@
     "ok": true,
     "gain_db": 2.179380074410456e-13,
     "phase_deg": 2.3183332417633466e-14
+   },
+   {
+    "ok": true,
+    "gain_db": 2.179380074410456e-13,
+    "phase_deg": 5.4665949966552655e-15
    },
    {
     "ok": true,
@@ -538,6 +685,14 @@
     "min": 500,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -0.057295697197758746,
+    "min": -10,
+    "max": 10,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -556,6 +711,14 @@
     "value": 1000.0,
     "min": 500,
     "max": null,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -0.0572956971977628,
+    "min": -10,
+    "max": 10,
     "ok": true
    }
   ],
@@ -663,6 +826,22 @@
     "min": null,
     "max": -8.5,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.319230724462734,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.64732650149028,
+    "min": null,
+    "max": -8.5,
+    "ok": true
    }
   ],
   "xyce": [
@@ -689,6 +868,22 @@
     "min": null,
     "max": -8.5,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.319230724462995,
+    "min": null,
+    "max": -8.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -8.5 dB",
+    "unit": "dB",
+    "value": -10.647326501489811,
+    "min": null,
+    "max": -8.5,
+    "ok": true
    }
   ],
   "agreement": [
@@ -696,6 +891,16 @@
     "ok": true,
     "gain_db": 4.686631487448848e-13,
     "phase_deg": 1.6572608237361115e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.2748560764155805e-12,
+    "phase_deg": 4.8824795700493274e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 2.8814104700607436e-12,
+    "phase_deg": 3.4124433824816736e-12
    },
    {
     "ok": true,
@@ -727,6 +932,38 @@
     "min": 4.5,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "output at most 0.5 V when the input is 0 V",
+    "unit": "V",
+    "value": -0.03137994532379254,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at most 0.5 V when the input is 1 V",
+    "unit": "V",
+    "value": -0.03076602612668657,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 2 V",
+    "unit": "V",
+    "value": 4.98142090802975,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 5 V",
+    "unit": "V",
+    "value": 4.981904130428688,
+    "min": 4.5,
+    "max": null,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -746,12 +983,48 @@
     "min": 4.5,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "output at most 0.5 V when the input is 0 V",
+    "unit": "V",
+    "value": -0.03137905891469,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at most 0.5 V when the input is 1 V",
+    "unit": "V",
+    "value": -0.03076515705937,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 2 V",
+    "unit": "V",
+    "value": 4.981415289399,
+    "min": 4.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "output at least 4.5 V when the input is 5 V",
+    "unit": "V",
+    "value": 4.981903241012,
+    "min": 4.5,
+    "max": null,
+    "ok": true
    }
   ],
   "agreement": [
    {
     "ok": true,
     "share_of_range": 1.3326914203755534e-06
+   },
+   {
+    "ok": true,
+    "share_of_range": 1.1207478464986572e-06
    },
    {
     "ok": true,
@@ -853,6 +1126,14 @@
     "min": null,
     "max": 0.1,
     "ok": true
+   },
+   {
+    "name": "output never above 3.1 V",
+    "unit": "V",
+    "value": 2.457826334939587,
+    "min": null,
+    "max": 3.1,
+    "ok": true
    }
   ],
   "xyce": [
@@ -870,6 +1151,14 @@
     "value": 0.02174341460400031,
     "min": null,
     "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "output never above 3.1 V",
+    "unit": "V",
+    "value": 2.457827743344,
+    "min": null,
+    "max": 3.1,
     "ok": true
    }
   ],
@@ -899,6 +1188,22 @@
     "min": 9,
     "max": 11,
     "ok": true
+   },
+   {
+    "name": "output at most 1 V, 1 ms after the input rises",
+    "unit": "V",
+    "value": 0.3362882617401899,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output still at least 2.5 V, 50 ms after the input rises",
+    "unit": "V",
+    "value": 4.785517285509262,
+    "min": 2.5,
+    "max": null,
+    "ok": true
    }
   ],
   "xyce": [
@@ -908,6 +1213,22 @@
     "value": 10.009401118000564,
     "min": 9,
     "max": 11,
+    "ok": true
+   },
+   {
+    "name": "output at most 1 V, 1 ms after the input rises",
+    "unit": "V",
+    "value": 0.3362883990669086,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output still at least 2.5 V, 50 ms after the input rises",
+    "unit": "V",
+    "value": 4.785517285631,
+    "min": 2.5,
+    "max": null,
     "ok": true
    }
   ],
@@ -945,6 +1266,22 @@
     "min": 19,
     "max": 20.6,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 Hz to 50 Hz between -0.5 and 1 dB",
+    "unit": "dB",
+    "value": 0.004319760466808824,
+    "min": -0.5,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB",
+    "unit": "dB",
+    "value": 20.07411519943731,
+    "min": 19,
+    "max": 20.6,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -964,6 +1301,22 @@
     "min": 19,
     "max": 20.6,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 Hz to 50 Hz between -0.5 and 1 dB",
+    "unit": "dB",
+    "value": 0.004319760469912414,
+    "min": -0.5,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB",
+    "unit": "dB",
+    "value": 20.074115199438637,
+    "min": 19,
+    "max": 20.6,
+    "ok": true
    }
   ],
   "agreement": [
@@ -971,6 +1324,16 @@
     "ok": true,
     "gain_db": 1.6740724819366677e-12,
     "phase_deg": 6.170303458534645e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.244969507768607e-12,
+    "phase_deg": 5.1456104031043924e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.202539099240241e-12,
+    "phase_deg": 1.3495010069522701e-12
    },
    {
     "ok": true,
@@ -1189,6 +1552,22 @@
     "min": null,
     "max": -18,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -1 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.8293965024007879,
+    "min": -1,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 50 kHz to 500 kHz at most -18 dB",
+    "unit": "dB",
+    "value": -20.36189556500223,
+    "min": null,
+    "max": -18,
+    "ok": true
    }
   ],
   "xyce": [
@@ -1215,12 +1594,38 @@
     "min": null,
     "max": -18,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -1 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.8293965024009969,
+    "min": -1,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 50 kHz to 500 kHz at most -18 dB",
+    "unit": "dB",
+    "value": -20.361895565002275,
+    "min": null,
+    "max": -18,
+    "ok": true
    }
   ],
   "agreement": [
    {
     "ok": true,
     "gain_db": 7.406034943129561e-13,
+    "phase_deg": 1.3879834781516176e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.715561311445702e-13,
+    "phase_deg": 3.29744006600738e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 2.459035039710534e-12,
     "phase_deg": 1.3879834781516176e-12
    },
    {
@@ -1261,6 +1666,22 @@
     "min": 39,
     "max": 41,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 20 Hz to 20 kHz between 39 and 41 dB",
+    "unit": "dB",
+    "value": 40.172676065812354,
+    "min": 39,
+    "max": 41,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -1.0677951821082612,
+    "min": -10,
+    "max": 10,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1288,6 +1709,22 @@
     "min": 39,
     "max": 41,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 20 Hz to 20 kHz between 39 and 41 dB",
+    "unit": "dB",
+    "value": 40.172676065810236,
+    "min": 39,
+    "max": 41,
+    "ok": true
+   },
+   {
+    "name": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+    "unit": "deg",
+    "value": -1.0677951821084901,
+    "min": -10,
+    "max": 10,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1295,6 +1732,11 @@
     "ok": true,
     "gain_db": 1.6499642952728308e-12,
     "phase_deg": 2.289623129358608e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 4.217968338703053e-12,
+    "phase_deg": 6.116072655842794e-12
    },
    {
     "ok": true,
@@ -1407,6 +1849,22 @@
     "min": -0.3,
     "max": 0.3,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB",
+    "unit": "dB",
+    "value": -24.347827511406482,
+    "min": null,
+    "max": -21.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 2 kHz to 20 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -0.004327835934463358,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1434,6 +1892,22 @@
     "min": -0.3,
     "max": 0.3,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB",
+    "unit": "dB",
+    "value": -24.347827511405956,
+    "min": null,
+    "max": -21.5,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 2 kHz to 20 kHz between -0.3 and 0.3 dB",
+    "unit": "dB",
+    "value": -0.004327835934357229,
+    "min": -0.3,
+    "max": 0.3,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1441,6 +1915,16 @@
     "ok": true,
     "gain_db": 5.245941418049724e-13,
     "phase_deg": 5.133732447876817e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 2.892982399659379e-12,
+    "phase_deg": 4.161579568551029e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.271970676831167e-13,
+    "phase_deg": 2.74003073634749e-12
    },
    {
     "ok": true,
@@ -1480,6 +1964,30 @@
     "min": null,
     "max": 0.5,
     "ok": true
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 0 V",
+    "unit": "mA",
+    "value": -8.025679882349646e-09,
+    "min": -0.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 3.3 V",
+    "unit": "mA",
+    "value": 0.25844553555788474,
+    "min": -0.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\" when it is 0 V",
+    "unit": "mA",
+    "value": -8.025679882349646e-09,
+    "min": null,
+    "max": 0.5,
+    "ok": true
    }
   ],
   "xyce": [
@@ -1503,6 +2011,30 @@
     "name": "takes at most 0.5 mA from \"in\"",
     "unit": "mA",
     "value": 0.2584475184158,
+    "min": null,
+    "max": 0.5,
+    "ok": true
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 0 V",
+    "unit": "mA",
+    "value": -1.1444620293689999e-08,
+    "min": -0.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "pushes at most 0.5 mA into \"in\" when it is 3.3 V",
+    "unit": "mA",
+    "value": 0.2584475184158,
+    "min": -0.5,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "takes at most 0.5 mA from \"in\" when it is 0 V",
+    "unit": "mA",
+    "value": -1.1444620293689999e-08,
     "min": null,
     "max": 0.5,
     "ok": true
@@ -1550,6 +2082,22 @@
     "min": null,
     "max": -3,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz at most -3 dB",
+    "unit": "dB",
+    "value": -15.969235476594719,
+    "min": null,
+    "max": -3,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -3 dB",
+    "unit": "dB",
+    "value": -15.914127464460119,
+    "min": null,
+    "max": -3,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1577,6 +2125,22 @@
     "min": null,
     "max": -3,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz at most -3 dB",
+    "unit": "dB",
+    "value": -15.969235476594692,
+    "min": null,
+    "max": -3,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 kHz to 100 kHz at most -3 dB",
+    "unit": "dB",
+    "value": -15.914127464460536,
+    "min": null,
+    "max": -3,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1584,6 +2148,16 @@
     "ok": true,
     "gain_db": 6.09454958861656e-13,
     "phase_deg": 3.049267218750631e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 2.354887673322808e-12,
+    "phase_deg": 7.15723819062506e-13
+   },
+   {
+    "ok": true,
+    "gain_db": 3.4773648443904573e-12,
+    "phase_deg": 2.627437360856553e-12
    },
    {
     "ok": true,
@@ -1623,6 +2197,14 @@
     "min": 170,
     "max": 190,
     "ok": true
+   },
+   {
+    "name": "inverted: phase from \"in2\" at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.58079571906168,
+    "min": 170,
+    "max": 190,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1645,6 +2227,14 @@
    },
    {
     "name": "inverted: phase at 1 kHz between 170 and 190 degrees",
+    "unit": "deg",
+    "value": 179.5807957190617,
+    "min": 170,
+    "max": 190,
+    "ok": true
+   },
+   {
+    "name": "inverted: phase from \"in2\" at 1 kHz between 170 and 190 degrees",
     "unit": "deg",
     "value": 179.5807957190617,
     "min": 170,
@@ -1693,6 +2283,22 @@
     "min": 4,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "output stays at most 1 V during the first 50 ms",
+    "unit": "V",
+    "value": 0.8413964278696702,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output stays at least 4 V from 500 ms on",
+    "unit": "V",
+    "value": 4.142769958654891,
+    "min": 4,
+    "max": null,
+    "ok": true
    }
   ],
   "xyce": [
@@ -1708,6 +2314,22 @@
     "name": "output at least 4 V, 500 ms after the input rises",
     "unit": "V",
     "value": 4.141713203836589,
+    "min": 4,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "output stays at most 1 V during the first 50 ms",
+    "unit": "V",
+    "value": 0.8359200582741,
+    "min": null,
+    "max": 1,
+    "ok": true
+   },
+   {
+    "name": "output stays at least 4 V from 500 ms on",
+    "unit": "V",
+    "value": 4.141782999513,
     "min": 4,
     "max": null,
     "ok": true
@@ -1755,6 +2377,22 @@
     "min": -3,
     "max": 0.1,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 0.5 Hz to 5 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.7865855052399516,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 500 Hz to 5 kHz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.0070265641491648045,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
    }
   ],
   "xyce": [
@@ -1781,6 +2419,22 @@
     "min": -3,
     "max": 0.1,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 0.5 Hz to 5 Hz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.7865855052398905,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 500 Hz to 5 kHz between -3 and 0.1 dB",
+    "unit": "dB",
+    "value": -0.007026564148995911,
+    "min": -3,
+    "max": 0.1,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1788,6 +2442,16 @@
     "ok": true,
     "gain_db": 3.818736767550933e-13,
     "phase_deg": 3.5397740829788726e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 5.139865396729173e-13,
+    "phase_deg": 3.5397740829788726e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.995216276745883e-13,
+    "phase_deg": 2.7269413839145385e-12
    },
    {
     "ok": true,
@@ -1835,6 +2499,14 @@
     "min": -100,
     "max": -80,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.14561557022585525,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1870,6 +2542,14 @@
     "min": -100,
     "max": -80,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 kHz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": -0.14561557022536295,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1877,6 +2557,11 @@
     "ok": true,
     "gain_db": 3.741590570226673e-13,
     "phase_deg": 1.1064640455993442e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 5.419520362029305e-13,
+    "phase_deg": 3.835254509413468e-12
    },
    {
     "ok": true,
@@ -1916,6 +2601,14 @@
     "min": null,
     "max": -20,
     "ok": true
+   },
+   {
+    "name": "gain for what both share everywhere from 50 Hz to 10 kHz at most -20 dB",
+    "unit": "dB",
+    "value": -80.84155393470846,
+    "min": null,
+    "max": -20,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -1943,6 +2636,14 @@
     "min": null,
     "max": -20,
     "ok": true
+   },
+   {
+    "name": "gain for what both share everywhere from 50 Hz to 10 kHz at most -20 dB",
+    "unit": "dB",
+    "value": -80.84155393470809,
+    "min": null,
+    "max": -20,
+    "ok": true
    }
   ],
   "agreement": [
@@ -1955,6 +2656,11 @@
     "ok": true,
     "gain_db": 1.016401149747224e-12,
     "phase_deg": 4.872204317483088e-09
+   },
+   {
+    "ok": true,
+    "gain_db": 3.25962934577925e-10,
+    "phase_deg": 9.736619678191328e-08
    },
    {
     "ok": true,
@@ -1994,13 +2700,29 @@
     "min": 4.5,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "output drops when a 20 times slower rising input is between 2.85 and 3.15 V",
+    "unit": "V",
+    "value": 3.001590826068967,
+    "min": 2.85,
+    "max": 3.15,
+    "ok": true
+   },
+   {
+    "name": "output returns when a 20 times slower falling input is between 1.85 and 2.15 V",
+    "unit": "V",
+    "value": 1.99800379422872,
+    "min": 1.85,
+    "max": 2.15,
+    "ok": true
    }
   ],
   "xyce": [
    {
     "name": "output drops when the rising input is between 2.85 and 3.15 V",
     "unit": "V",
-    "value": 3.0072075633028534,
+    "value": 3.0082192623024726,
     "min": 2.85,
     "max": 3.15,
     "ok": true
@@ -2020,12 +2742,32 @@
     "min": 4.5,
     "max": null,
     "ok": true
+   },
+   {
+    "name": "output drops when a 20 times slower rising input is between 2.85 and 3.15 V",
+    "unit": "V",
+    "value": 3.011529300381434,
+    "min": 2.85,
+    "max": 3.15,
+    "ok": true
+   },
+   {
+    "name": "output returns when a 20 times slower falling input is between 1.85 and 2.15 V",
+    "unit": "V",
+    "value": 1.9980174734401162,
+    "min": 1.85,
+    "max": 2.15,
+    "ok": true
    }
   ],
   "agreement": [
    {
     "ok": true,
     "share_of_swing": 8.138675596743757e-08
+   },
+   {
+    "ok": true,
+    "share_of_swing": 6.81297543926178e-07
    },
    {
     "ok": true,
@@ -2056,6 +2798,14 @@
     "min": 1.8,
     "max": 2.2,
     "ok": true
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 1 kilohm load",
+    "unit": "mA",
+    "value": 1.9867961085369874,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
    }
   ],
   "xyce": [
@@ -2074,12 +2824,24 @@
     "min": 1.8,
     "max": 2.2,
     "ok": true
+   },
+   {
+    "name": "current between 1.8 and 2.2 mA with a 1 kilohm load",
+    "unit": "mA",
+    "value": 1.9868164897870007,
+    "min": 1.8,
+    "max": 2.2,
+    "ok": true
    }
   ],
   "agreement": [
    {
     "ok": true,
     "share_of_range": 2.0364921667681557e-05
+   },
+   {
+    "ok": true,
+    "share_of_range": 2.038125001324609e-05
    },
    {
     "ok": true,
@@ -2118,6 +2880,30 @@
     "min": 0.17,
     "max": 0.21,
     "ok": true
+   },
+   {
+    "name": "output never above 0.9 V for any input from -5 to 5 V",
+    "unit": "V",
+    "value": 0.6204589640658967,
+    "min": null,
+    "max": 0.9,
+    "ok": true
+   },
+   {
+    "name": "output never below -0.9 V for any input from -5 to 5 V",
+    "unit": "V",
+    "value": -0.6204588528360254,
+    "min": -0.9,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "output between -0.21 and -0.17 V when the input is -0.2 V",
+    "unit": "V",
+    "value": -0.19570855617878322,
+    "min": -0.21,
+    "max": -0.17,
+    "ok": true
    }
   ],
   "xyce": [
@@ -2143,6 +2929,30 @@
     "value": 0.1957085113496,
     "min": 0.17,
     "max": 0.21,
+    "ok": true
+   },
+   {
+    "name": "output never above 0.9 V for any input from -5 to 5 V",
+    "unit": "V",
+    "value": 0.6204415755131,
+    "min": null,
+    "max": 0.9,
+    "ok": true
+   },
+   {
+    "name": "output never below -0.9 V for any input from -5 to 5 V",
+    "unit": "V",
+    "value": -0.6204415553851,
+    "min": -0.9,
+    "max": null,
+    "ok": true
+   },
+   {
+    "name": "output between -0.21 and -0.17 V when the input is -0.2 V",
+    "unit": "V",
+    "value": -0.1957085113496,
+    "min": -0.21,
+    "max": -0.17,
     "ok": true
    }
   ],
@@ -2188,6 +2998,22 @@
     "min": 0.054,
     "max": 0.074,
     "ok": true
+   },
+   {
+    "name": "output between 0.18 and 0.22 V at the top of the wave",
+    "unit": "V",
+    "value": 0.200298191274469,
+    "min": 0.18,
+    "max": 0.22,
+    "ok": true
+   },
+   {
+    "name": "output between -0.02 and 0.02 V at the bottom of the wave",
+    "unit": "V",
+    "value": -2.2771859933046625e-05,
+    "min": -0.02,
+    "max": 0.02,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -2214,6 +3040,22 @@
     "value": 0.06293537215766494,
     "min": 0.054,
     "max": 0.074,
+    "ok": true
+   },
+   {
+    "name": "output between 0.18 and 0.22 V at the top of the wave",
+    "unit": "V",
+    "value": 0.20029872361209355,
+    "min": 0.18,
+    "max": 0.22,
+    "ok": true
+   },
+   {
+    "name": "output between -0.02 and 0.02 V at the bottom of the wave",
+    "unit": "V",
+    "value": -3.5896196001889384e-05,
+    "min": -0.02,
+    "max": 0.02,
     "ok": true
    }
   ],
@@ -2259,6 +3101,22 @@
     "min": null,
     "max": -40,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": 0.0198918176033053,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 4 kHz to 100 kHz at most -40 dB",
+    "unit": "dB",
+    "value": -47.16571572328923,
+    "min": null,
+    "max": -40,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -2286,6 +3144,22 @@
     "min": null,
     "max": -40,
     "ok": true
+   },
+   {
+    "name": "gain everywhere from 10 Hz to 100 Hz between -0.4 and 0.4 dB",
+    "unit": "dB",
+    "value": 0.01989181760331877,
+    "min": -0.4,
+    "max": 0.4,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 4 kHz to 100 kHz at most -40 dB",
+    "unit": "dB",
+    "value": -47.165715723288784,
+    "min": null,
+    "max": -40,
+    "ok": true
    }
   ],
   "agreement": [
@@ -2293,6 +3167,16 @@
     "ok": true,
     "gain_db": 4.4551928954760725e-13,
     "phase_deg": 5.870082514389261e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 4.358760148820748e-13,
+    "phase_deg": 2.528079706147704e-12
+   },
+   {
+    "ok": true,
+    "gain_db": 3.1726373649597352e-12,
+    "phase_deg": 9.822540714402004e-12
    },
    {
     "ok": true,
@@ -2332,6 +3216,30 @@
     "min": -1,
     "max": 1,
     "ok": true
+   },
+   {
+    "name": "gain at 300 Hz between 9.46 and 11.46 dB",
+    "unit": "dB",
+    "value": 10.39145832360635,
+    "min": 9.46,
+    "max": 11.46,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between -21 and -19 dB",
+    "unit": "dB",
+    "value": -20.04935647541947,
+    "min": -21,
+    "max": -19,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 0.01 Hz to 1 kHz at most 46 dB",
+    "unit": "dB",
+    "value": 35.917039910556596,
+    "min": null,
+    "max": 46,
+    "ok": true
    }
   ],
   "wakes_up": true,
@@ -2359,18 +3267,47 @@
     "min": -1,
     "max": 1,
     "ok": true
+   },
+   {
+    "name": "gain at 300 Hz between 9.46 and 11.46 dB",
+    "unit": "dB",
+    "value": 10.391458323605416,
+    "min": 9.46,
+    "max": 11.46,
+    "ok": true
+   },
+   {
+    "name": "gain at 10 kHz between -21 and -19 dB",
+    "unit": "dB",
+    "value": -20.049356475419245,
+    "min": -21,
+    "max": -19,
+    "ok": true
+   },
+   {
+    "name": "gain everywhere from 0.01 Hz to 1 kHz at most 46 dB",
+    "unit": "dB",
+    "value": 35.91703991055594,
+    "min": null,
+    "max": 46,
+    "ok": true
    }
   ],
   "agreement": [
    {
     "ok": true,
-    "gain_db": 1.2825555305158813e-13,
+    "gain_db": 9.344333150901854e-13,
     "phase_deg": 1.1291056125704116e-12
    },
    {
     "ok": true,
-    "gain_db": 3.747376535025265e-12,
-    "phase_deg": 6.2242651336464896e-12
+    "gain_db": 3.4021473020006628e-12,
+    "phase_deg": 1.2096780097172892e-11
+   },
+   {
+    "ok": true,
+    "gain_db": 3.467721569724928e-12,
+    "phase_deg": 1.260694609527415e-11
    }
   ],
   "copies_ok": 100

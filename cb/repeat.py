@@ -2,6 +2,9 @@
 
 Takes the stored answers of the model for run 0 and does everything after them again from nothing: values, wiring changes, both
 simulators. Compares every verdict with the stored one. Needs no graphics card.
+
+The stored answers were written for the requests as they were before the grader was corrected, so run it on that state:
+git checkout first-scoring
 """
 import json
 import sys
@@ -15,6 +18,8 @@ from .run import Designer, Kept, Notebook, one
 
 if __name__ == '__main__':
     which, model = sys.argv[1:3]
+    if any(t.get('complete') for t in tasks((which,)).values()):
+        sys.exit('The stored answers belong to the first version of the requests. Run: git checkout first-scoring')
     with tempfile.TemporaryDirectory() as empty, Bench() as b:
         d = Designer(b, Notebook(HERE / 'answers' / f'{which}-{model}'))
         d.kept = Kept(Path(empty))

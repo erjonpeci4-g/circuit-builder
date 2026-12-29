@@ -125,6 +125,8 @@ def check(parts, task, buyable=True):
     for p in parts:
         if len(set(p.nodes)) == 1:
             raise BadCircuit(f'{p.ref} has all its ends on the same point, so it does nothing')
+        if p.kind == 'U' and 'vcc' not in have:
+            raise BadCircuit(f'{p.ref} is an op-amp, but this request has no supply to power it')
         for n in p.nodes:
             if n in PORTS and n not in have:
                 raise BadCircuit(f'{p.ref} uses "{n}", which this request does not have')

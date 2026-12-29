@@ -612,6 +612,186 @@
   "netlist": "R1 in m 47k\nR2 m out 220k\nU1 0 m out OPAMP\nR3 m 0 10k\nR4 in 0 1meg"
  },
  {
+  "group": "bad",
+  "task": "p09",
+  "what": "copies the signal upside down",
+  "passed": false,
+  "failed_at": "target",
+  "why": "not inverted: phase at 1 kHz between -10 and 10 degrees: got 180 deg",
+  "netlist": "R1 in m 1.5meg\nR2 m out 1.5meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "p16",
+  "what": "boosts 28 times instead of 10 a little further up",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 28.5 dB",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 200k\nR2 out fb 3k\nR3 fb 0 200k\nC99 0 fb 47n"
+ },
+ {
+  "group": "bad",
+  "task": "p09",
+  "what": "copies the signal upside down",
+  "passed": false,
+  "failed_at": "target",
+  "why": "not inverted: phase at 1 kHz between -10 and 10 degrees: got 180 deg",
+  "netlist": "R1 in m 1.3meg\nR2 m out 1.3meg\nU1 0 m out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "p16",
+  "what": "boosts 28 times instead of 10 a little further up",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 29.3 dB",
+  "netlist": "R1 in m 680\nC1 m 0 120n\nR2 out m 470\nC2 m 0 180n\nU1 in m out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "p06",
+  "what": "lets fast signals back in above 40 kHz",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -22 dB: got -15.1 dB",
+  "netlist": "R1 in 2 16\nR2 2 3 750\nR3 2 out 130\nC1 0 2 6.8u\nR4 3 2 12\nC3 0 out 470n\nC2 out in 100n"
+ },
+ {
+  "group": "bad",
+  "task": "p16",
+  "what": "boosts 28 times instead of 10 a little further up",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 28.6 dB",
+  "netlist": "R1 in fb 4.3k\nC1 in 0 470p\nR2 fb out 4.3k\nU1 0 fb out OPAMP\nC99 in fb 33n"
+ },
+ {
+  "group": "bad",
+  "task": "low-300",
+  "what": "lets fast signals back in",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 1.2 kHz to 100 kHz at most -22 dB: got -14.7 dB",
+  "netlist": "R1 in a 180\nC1 a 0 2.2u\nR2 in b 560k\nC2 b 0 120n\nU1 b out out OPAMP\nR99 a b 1.5k\nC99 in b 27n"
+ },
+ {
+  "group": "bad",
+  "task": "s05",
+  "what": "lets very slow signals back in",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB: got -5.35 dB",
+  "netlist": "R1 in a 3.3k\nR2 a p 2k\nC1 a out 15u\nR3 p 0 6.8k\nU1 p out out OPAMP\nC99 in p 120n"
+ },
+ {
+  "group": "bad",
+  "task": "s13",
+  "what": "has no memory: a capacitor fakes it at one speed",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when a 20 times slower rising input is between 2.85 and 3.15 V: got 2.53 V",
+  "netlist": "R1 vcc r 20k\nR2 r 0 20k\nR3 r 0 8.2meg\nU1 r in out OPAMP\nC99 in r 100n"
+ },
+ {
+  "group": "bad",
+  "task": "s02",
+  "what": "uses an op-amp that has no power supply",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "netlist": "U1 in out out OPAMP\nR1 in out 10\nC1 out 0 3.3u"
+ },
+ {
+  "group": "bad",
+  "task": "s05",
+  "what": "lets very slow signals back in",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB: got -19.4 dB",
+  "netlist": "R1 in a 160\nR2 a out 82k\nC1 out b 150n\nR3 b 0 560\nC99 in b 2.2u"
+ },
+ {
+  "group": "bad",
+  "task": "s06",
+  "what": "pushes 24 mA or more into a pin made for 0.5 mA",
+  "passed": false,
+  "failed_at": "target",
+  "why": "pushes at most 0.5 mA into \"in\" when it is 0 V: got -24.2 mA",
+  "netlist": "R1 in b 330\nQ1 vcc b out PNP\nR99 0 out 470"
+ },
+ {
+  "group": "bad",
+  "task": "s06",
+  "what": "pushes 24 mA or more into a pin made for 0.5 mA",
+  "passed": false,
+  "failed_at": "target",
+  "why": "pushes at most 0.5 mA into \"in\" when it is 0 V: got -51 mA",
+  "netlist": "R1 in b 150\nQ1 vcc b out PNP\nR99 0 out 270"
+ },
+ {
+  "group": "bad",
+  "task": "s09",
+  "what": "uses an op-amp that has no power supply",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "netlist": "R1 in r1 18k\nR2 r1 out 4.3k\nD1 r1 in 1N4148\nC1 r1 0 82u\nU1 in r1 out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "s09",
+  "what": "uses an op-amp that has no power supply",
+  "passed": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "netlist": "C1 in r 100u\nR1 r 0 22k\nR2 r 0 7.5meg\nU1 in r out OPAMP"
+ },
+ {
+  "group": "bad",
+  "task": "s13",
+  "what": "switches the wrong way round, and only at one speed",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "netlist": "R1 vcc r 130k\nR2 r 0 130k\nR3 in r 3.9k\nR4 out r 15k\nU1 in r out OPAMP\nC1 r 0 82n"
+ },
+ {
+  "group": "bad",
+  "task": "s13",
+  "what": "switches the wrong way round, and only at one speed",
+  "passed": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "netlist": "R1 in p 20\nR2 vcc p 33k\nR3 out p 160\nU1 in m out OPAMP\nR4 m p 5.1k\nC99 vcc m 22n"
+ },
+ {
+  "group": "bad",
+  "task": "s17",
+  "what": "lets fast signals back in above 40 kHz",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -40 dB: got -28.6 dB",
+  "netlist": "R1 in a 56k\nR2 a p 47k\nR3 p b 150k\nR4 b a 430\nC1 a out 560n\nC2 p 0 47p\nU1 p out out OPAMP\nR99 out in 300\nR5 out a 3.9k"
+ },
+ {
+  "group": "bad",
+  "task": "s17",
+  "what": "lets fast signals back in above 40 kHz",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -40 dB: got -30.2 dB",
+  "netlist": "R1 in a 430\nR2 a b 4.7k\nC1 a out 68u\nC2 b 0 390p\nU1 b out out OPAMP\nRF out b 11k\nR99 out in 18k\nR3 in a 12k"
+ },
+ {
+  "group": "bad",
+  "task": "low-1000",
+  "what": "has a peak near 80 kHz that lets fast signals back in",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -22 dB: got -16.2 dB",
+  "netlist": "R1 in a 270\nR2 a b 2.2meg\nC1 b 0 33p\nC2 a 0 560n\nU1 b out out OPAMP\nC99 out a 1u"
+ },
+ {
   "group": "broken",
   "task": "p01",
   "what": "R1: 10 times too big",
@@ -4262,7 +4442,7 @@
   "what": "U1: inputs swapped",
   "passed": false,
   "failed_at": "target",
-  "why": "output drops when the rising input is between 2.85 and 3.15 V: got 2.5 V",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
   "netlist": "U1 in p out OPAMP\nR1 vcc p 10k\nR2 p 0 10k\nR3 out p 20k"
  },
  {

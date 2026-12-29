@@ -1,15 +1,16 @@
 """The sentences the app offers. Each turns one typed number into a full request with measurable requirements."""
 import math
 
+from .promises import complete
 from .tasks_source import PM5, STEP5, ac, chk, gain, load, sweep, tran
 
 KINDS = {
-    'low': {'say': 'cuts everything above', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [100, 300, 1000, 3000, 10000]},
     'high': {'say': 'weakens everything below', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [50, 100, 300, 1000, 3000]},
     'amp': {'say': 'makes a signal bigger,', 'unit': 'times', 'min': 2, 'max': 50, 'ready': [2, 5, 10, 20, 50]},
     'volt': {'say': 'turns 5 V into a steady', 'unit': 'V', 'min': 0.5, 'max': 4.5, 'ready': [1, 1.8, 2.5, 3.3, 4]},
     'tone': {'say': 'makes its own wave at', 'unit': 'Hz', 'min': 20, 'max': 5000, 'ready': [100, 440, 1000, 2000]},
     'delay': {'say': 'waits before switching,', 'unit': 'ms', 'min': 1, 'max': 1000, 'ready': [5, 10, 50, 100, 500]},
+    'low': {'say': 'cuts everything above', 'unit': 'Hz', 'min': 20, 'max': 20000, 'ready': [100, 300, 1000, 3000, 10000]},
 }
 
 
@@ -47,7 +48,7 @@ def task(kind, x):
         t |= {'title': f'Wait {x:g} ms before switching', 'story': f'When 5 V arrives at the input, the output should climb slowly and pass 2.5 V after {x:g} ms.', 'given': load(1e6), 'max_parts': 6,
               'ports': ['in'], 'benches': [tran(x / 200, x / 1e6 * 2, STEP5)], 'checks': [chk(f'output passes 2.5 V between {0.9 * x:.4g} and {1.1 * x:.4g} ms after the input rises', 0, 't_cross', 0.9 * x, 1.1 * x, 'ms', level=2.5)]}
     t['kind'] = kind
-    return t
+    return complete(t)
 
 
 def ready():

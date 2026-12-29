@@ -28,6 +28,8 @@ Drawing circuits with language models is a busy field. This project is not the f
 10. **Low voltage only.** Nothing was built or measured in hardware.
 
 ## Settings, fixed on 29 December 2026 before the sealed test
+(Counts from the first scoring, on which the choice was made. Corrected: 13 of 18 and 10 of 18.)
+
 Two open models were compared on the 18 practice requests, one run each.
 
 | Model | Full loop | Picked |
@@ -39,34 +41,66 @@ One run on 18 requests does not prove that the smaller model is better. It was p
 
 - Full loop: 4 answers, temperature 0.7, 2 examples, up to 2 wiring changes, at most 3 rounds.
 - Sealed test: 3 runs of every request, once. Nothing is changed afterwards.
-- SHA-256 of `tasks/sealed.json`: `b47f30bcc7859e1e13cfb18f1c4927b930118cdd927d163eb2a508c17c53145a`
+- SHA-256 of `tasks/sealed.json` at that time: `b47f30bcc7859e1e13cfb18f1c4927b930118cdd927d163eb2a508c17c53145a` (with Windows line ends; as stored in Git, tag `first-scoring`: `aa2d8ab5089f85ef451020fbce996521de3c948f619d53e93d0a4b07f89770b8`). After the correction below: `9dbe7af71218a9404cbe3584b18bdb20bef9e8bccb0348ade6bac1d593805454`
 
-## Results, sealed test scored once on 29 December 2026
-Share of 18 requests x 3 runs whose final circuit passed all five steps of the grader. Files: `results/score-sealed-qwen3.5-4b.json`, `results/versus-sealed.json`.
+## Correction after the sealed test, 29 December 2026
+**The first scoring said 52% for the full loop. The corrected score is 41%.** A review of the saved designs found that the grader accepted circuits that do not do what was asked.
+
+Found by the review:
+- Requests without a supply (s02, s09) accepted an op-amp. Its power pins hung on a point connected to nothing.
+- s13 did not check that the output falls while the input *rises*, nor that it works at another speed. Two designs switched the wrong way round, and one faked the memory with a capacitor.
+
+Found when every sentence of all 36 requests and of the ready-made ones was then compared with its checks:
+- s06: "the pin can only give 0.5 mA" was checked in one direction. Two designs pushed 24 and 51 mA into the pin.
+- Filters were checked at three frequencies only. Some let unwanted signals back in further out (s05, s17, p06, two filters of the app).
+- p16 "make high notes 10 times stronger" gave 28 times a little further up; p09 "copy exactly" came out upside down.
+- Also added, without any design failing on it: both signals of the mixers, more frequencies for what two wires share, inputs further from the switching point, a third load, "never" as never, both halves of a limiter, the moments of the rectifier.
+
+What was done:
+- `cb/promises.py` adds the missing checks. Rules: measure what the words promise literally; a filter's outer limits must hold everywhere up to ten times further out, and with an op-amp unwanted signals must stay out up to 100 kHz; the 36 reference solutions must pass unchanged. They do. Two rules came after the first new grading, from looking at designs that still passed: the pin limit of s06, and "everywhere" instead of one point further out, because a 1 kHz filter of the app was right at that point and had a peak behind it. Everything was then graded once more. The second rule changed no sealed score.
+- An op-amp is refused where there is no supply (`cb/parts.py`), and the switching direction counts (`cb/measure.py`).
+- `cb/regrade.py` graded all saved designs again (603 different ones). Nothing was generated, tuned or designed again. Files: `results/regraded/`; `changed.json` lists every design that lost its pass. None gained one.
+- Those 20 designs are now in `cb/grader_test.py` with the reason.
+- Two extra looks at the designs that still pass found nothing: no point without a path for direct current, and a real 0.5 V wave comes out like the small-signal value in all 47 circuits with a chip or transistor that were tried, reference solutions included (`cb/real_wave.py`).
+
+What this means for the numbers:
+- The new checks were written with the sealed designs in view. That can only be cured by new requests.
+- The search and the feedback used the old grader while designing. They were never told about the added checks, so the corrected scores say how often a design made for the old checks also does the rest.
+- With only the two problems of the review fixed, the full loop would be at 43% (23 of 54).
+
+| Method | First scoring | Corrected |
+|---|---|---|
+| Copy + tuning + repair, no AI | 39% | 28% |
+| 4 answers + tuning + repair | 43% | 35% |
+| Full loop | 52% | 41% |
+| Same number of answers, no feedback | 63% | 48% |
+
+## Results, sealed test of 29 December 2026, corrected scores
+Share of 18 requests x 3 runs whose final circuit passed all five steps of the grader. Files: `results/score-sealed-qwen3.5-4b.json`, `results/versus-sealed.json`; first scoring: `results/first-score-sealed-qwen3.5-4b.json`.
 
 | Method | All | Runs | 95% range | Known kind | New kind |
 |---|---|---|---|---|---|
 | Copy the closest practice circuit | 0% | - | 0-0% | 0% | 0% |
 | Copy + tuning, no AI | 28% | - | 11-50% | 56% | 0% |
-| Copy + tuning + repair, no AI | 39% | - | 17-61% | 67% | 11% |
+| Copy + tuning + repair, no AI | 28% | - | 11-50% | 56% | 0% |
 | Model alone, no examples | 0% | 0-0% | 0-0% | 0% | 0% |
 | Model alone | 4% | 0-6% | 0-11% | 7% | 0% |
 | Best of 4 answers, no tuning | 6% | 6-6% | 0-17% | 11% | 0% |
 | 4 answers + tuning, no examples | 4% | 0-11% | 0-9% | 7% | 0% |
-| One answer + tuning | 20% | 17-22% | 6-37% | 41% | 0% |
-| 4 answers + tuning | 24% | 17-28% | 7-43% | 48% | 0% |
-| 4 answers + tuning + repair | 43% | 39-50% | 24-63% | 52% | 33% |
-| **Full loop (with feedback)** | **52%** | 44-56% | 31-74% | 56% | 48% |
-| Same number of answers, no feedback | 63% | 56-67% | 43-83% | 74% | 52% |
+| One answer + tuning | 19% | 17-22% | 6-35% | 37% | 0% |
+| 4 answers + tuning | 20% | 17-28% | 6-39% | 41% | 0% |
+| 4 answers + tuning + repair | 35% | 33-39% | 19-54% | 44% | 26% |
+| **Full loop (with feedback)** | **41%** | 39-44% | 22-59% | 44% | 37% |
+| Same number of answers, no feedback | 48% | 39-61% | 30-67% | 56% | 41% |
 
-- Full loop against model alone: +48 points (95% range 28 to 69).
-- Full loop against the search without AI: +13 (-7 to 33); on new kinds +37 (11 to 63), on known kinds -11 (-33 to 0). The no-AI search also does less computing: it starts from one circuit, the loop from up to 12.
-- Feedback cost 11 points (-22 to 0). Practice had suggested the opposite. The setting was fixed beforehand and stays; dropping it needs a new test on new requests.
-- Never met: s03, s05, s06, s07, s11, s14, s16. Of the 26 missed tries, 18 fail on the target, 6 only with inexact parts, 1 at power-on, 1 cannot be read.
+- Full loop against model alone: +37 points (95% range 20 to 56).
+- Full loop against the search without AI: +13 (-4 to 31); on new kinds +37 (19 to 59), on known kinds -11 (-30 to 0). The no-AI search also does less computing: it starts from one circuit, the loop from up to 12.
+- Feedback cost 7 points (-15 to 0). Practice had suggested the opposite. The setting was fixed beforehand and stays; dropping it needs a new test on new requests.
+- Never met: s03, s05, s06, s07, s11, s14, s16. Of the 32 missed tries, 22 fail on the target, 5 only with inexact parts, 1 at power-on, 4 cannot be read or use a part that cannot work there.
 - The two simulators agreed in all 486 graded results.
-- Repeat: everything after the stored AI answers of run 0 done again from nothing gave 162 of 162 identical circuits and verdicts (`results/repeat-sealed.json`, 15 minutes).
-- Requests the app offers ready-made: 26 of 29 solved in one run. The misses are sharp low-pass filters at 100 Hz, 3 kHz and 10 kHz; the app does not offer them ready.
-- Boards: 34 of 34 passing designs laid out, 0 KiCad errors, 0 warnings, 0 unconnected.
+- Repeat, done with the first grader: everything after the stored AI answers of run 0 done again from nothing gave 162 of 162 identical circuits and verdicts (`results/repeat-sealed.json`, 15 minutes). It needs the state `first-scoring`.
+- Requests the app offers ready-made: 24 of 29 solved in one run. The misses are the sharp low-pass filters at 100 Hz, 300 Hz, 1 kHz, 3 kHz and 10 kHz; the app does not offer them ready.
+- Boards: 32 of 32 passing designs laid out, 0 KiCad errors, 0 warnings, 0 unconnected.
 
 ## Steps
 - [x] Search for existing work, licences, both simulators, textbook check
@@ -75,6 +109,7 @@ Share of 18 requests x 3 runs whose final circuit passed all five steps of the g
 - [x] Compare the two models on practice, fix settings, sealed test once
 - [x] Ready designs, app library, cross-check with Xyce 7.10
 - [x] Documents, handoff, zip test
+- [x] Grader corrected after a review, saved designs graded again
 
 ## Live design, tried from the zip in an empty folder (29 December 2026)
-`make a signal 7 times bigger` took 47 s, `cut everything above 700 Hz` 105 s; both passed and got a board. The first try showed a missing board picture for live designs; fixed, and `tests/test_live.py` now covers that path.
+`make a signal 7 times bigger` took 47 s, `cut everything above 700 Hz` 105 s; both passed (with the first grader) and got a board. The first try showed a missing board picture for live designs; fixed, and `tests/test_live.py` now covers that path.

@@ -25,7 +25,7 @@ PART_NAMES = {'R': 'resistors', 'C': 'capacitors', 'Q': 'transistors', 'D': 'dio
 
 def request(t):
     points = ', '.join(WHAT[p].format(t['supply'].get(p)) for p in t['ports'])
-    allowed = ', '.join(PART_NAMES[k] for k in t.get('only', 'RCQDU'))
+    allowed = ', '.join(PART_NAMES[k] for k in t.get('only', 'RCQDU') if k != 'U' or 'vcc' in t['ports'])
     lines = '\n'.join(f'- {c["name"]}' for c in t['checks'])
     given = {'RLOAD': 'a load of {} ohm', 'DLED': 'the LED'}
     there = [f'{given[g["ref"]].format(int(g["value"])) if g["kind"] == "R" else given[g["ref"]]} between {g["nodes"][0]} and {g["nodes"][1]}' for g in t['given'] if g['ref'] in given]

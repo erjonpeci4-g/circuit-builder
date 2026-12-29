@@ -37,6 +37,14 @@ def checks(task, results):
     return out
 
 
+def same_points(b):
+    """A sweep written out as a list of frequencies: asked for a sweep, ngspice and Xyce place their points differently."""
+    if 'dec' not in b:
+        return b
+    n = round(b['dec'] * math.log10(b['f1'] / b['f0'])) + 1
+    return {**b, 'f': [float(f'{f:.8g}') for f in np.geomspace(b['f0'], b['f1'], n)]}
+
+
 def curve_bench(task):
     """What to draw and to compare between simulators: a whole curve, not only the points that are checked."""
     b = task['benches'][0]
@@ -162,7 +170,8 @@ def grade(netlist, task, seed=2026, full=True, exe='Xyce'):
         fail('readable', str(e))
         return rep
     rep['netlist'] = text(parts)
-    ng = [sim.ngspice(parts, task, b)[0] for b in task['benches']]
+    benches = [same_points(b) for b in task['benches']]
+    ng = [sim.ngspice(parts, task, b)[0] for b in benches]
     rep['ngspice'] = checks(task, ng)
     for c in rep['ngspice']:
         if not c['ok']:
@@ -175,7 +184,7 @@ def grade(netlist, task, seed=2026, full=True, exe='Xyce'):
         rep['wakes_up'] = ok
         if not ok:
             fail('wakes up', why)
-    xy = [sim.xyce(parts, task, b, exe=exe) for b in task['benches']]
+    xy = [sim.xyce(parts, task, b, exe=exe) for b in benches]
     rep['xyce'] = checks(task, xy)
     cb = curve_bench(task)
     ca, cx = (ng[0], xy[0]) if cb is task['benches'][0] else (sim.ngspice(parts, task, cb)[0], sim.xyce(parts, task, cb, exe=exe))

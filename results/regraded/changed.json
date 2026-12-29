@@ -1,0 +1,243 @@
+[
+ {
+  "set": "practice-copy",
+  "task": "p09",
+  "netlist": "R1 in m 1.5meg\nR2 m out 1.5meg\nU1 0 m out OPAMP",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "not inverted: phase at 1 kHz between -10 and 10 degrees: got 180 deg",
+  "where": [
+   "copy + tuning #0",
+   "copy + tuning + repair #0"
+  ]
+ },
+ {
+  "set": "practice-copy",
+  "task": "p16",
+  "netlist": "U1 in fb out OPAMP\nR1 fb 0 200k\nR2 out fb 3k\nR3 fb 0 200k\nC99 0 fb 47n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 28.5 dB",
+  "where": [
+   "copy + tuning + repair #0"
+  ]
+ },
+ {
+  "set": "practice-qwen2.5-coder-7b",
+  "task": "p09",
+  "netlist": "R1 in m 1.3meg\nR2 m out 1.3meg\nU1 0 m out OPAMP",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "not inverted: phase at 1 kHz between -10 and 10 degrees: got 180 deg",
+  "where": [
+   "4 answers + tuning #0",
+   "4 answers + tuning + repair #0",
+   "full loop #0",
+   "same, no feedback #0"
+  ]
+ },
+ {
+  "set": "practice-qwen2.5-coder-7b",
+  "task": "p16",
+  "netlist": "R1 in m 680\nC1 m 0 120n\nR2 out m 470\nC2 m 0 180n\nU1 in m out OPAMP",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 29.3 dB",
+  "where": [
+   "one answer + tuning #0",
+   "4 answers + tuning #0",
+   "4 answers + tuning + repair #0",
+   "full loop #0",
+   "same, no feedback #0"
+  ]
+ },
+ {
+  "set": "practice-qwen3.5-4b",
+  "task": "p06",
+  "netlist": "R1 in 2 16\nR2 2 3 750\nR3 2 out 130\nC1 0 2 6.8u\nR4 3 2 12\nC3 0 out 470n\nC2 out in 100n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -22 dB: got -15.1 dB",
+  "where": [
+   "full loop #0"
+  ]
+ },
+ {
+  "set": "practice-qwen3.5-4b",
+  "task": "p16",
+  "netlist": "R1 in fb 4.3k\nC1 in 0 470p\nR2 fb out 4.3k\nU1 0 fb out OPAMP\nC99 in fb 33n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 10 kHz to 20 kHz between 19 and 20.6 dB: got 28.6 dB",
+  "where": [
+   "4 answers + tuning + repair #0",
+   "full loop #0",
+   "same, no feedback #0"
+  ]
+ },
+ {
+  "set": "ready-qwen3.5-4b",
+  "task": "low-1000",
+  "netlist": "R1 in a 270\nR2 a b 2.2meg\nC1 b 0 33p\nC2 a 0 560n\nU1 b out out OPAMP\nC99 out a 1u",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -22 dB: got -16.2 dB",
+  "where": [
+   "full loop #0"
+  ]
+ },
+ {
+  "set": "ready-qwen3.5-4b",
+  "task": "low-300",
+  "netlist": "R1 in a 180\nC1 a 0 2.2u\nR2 in b 560k\nC2 b 0 120n\nU1 b out out OPAMP\nR99 a b 1.5k\nC99 in b 27n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 1.2 kHz to 100 kHz at most -22 dB: got -14.7 dB",
+  "where": [
+   "full loop #0"
+  ]
+ },
+ {
+  "set": "sealed-copy",
+  "task": "s05",
+  "netlist": "R1 in a 3.3k\nR2 a p 2k\nC1 a out 15u\nR3 p 0 6.8k\nU1 p out out OPAMP\nC99 in p 120n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB: got -5.35 dB",
+  "where": [
+   "copy + tuning + repair #0"
+  ]
+ },
+ {
+  "set": "sealed-copy",
+  "task": "s13",
+  "netlist": "R1 vcc r 20k\nR2 r 0 20k\nR3 r 0 8.2meg\nU1 r in out OPAMP\nC99 in r 100n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "output drops when a 20 times slower rising input is between 2.85 and 3.15 V: got 2.53 V",
+  "where": [
+   "copy + tuning + repair #0"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s02",
+  "netlist": "U1 in out out OPAMP\nR1 in out 10\nC1 out 0 3.3u",
+  "passes_now": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "where": [
+   "one answer + tuning #1",
+   "4 answers + tuning #1",
+   "4 answers + tuning + repair #1",
+   "full loop #1",
+   "same, no feedback #1"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s05",
+  "netlist": "R1 in a 160\nR2 a out 82k\nC1 out b 150n\nR3 b 0 560\nC99 in b 2.2u",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 5 Hz to 50 Hz at most -21.5 dB: got -19.4 dB",
+  "where": [
+   "same, no feedback #2"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s06",
+  "netlist": "R1 in b 330\nQ1 vcc b out PNP\nR99 0 out 470",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "pushes at most 0.5 mA into \"in\" when it is 0 V: got -24.2 mA",
+  "where": [
+   "same, no feedback #0"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s06",
+  "netlist": "R1 in b 150\nQ1 vcc b out PNP\nR99 0 out 270",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "pushes at most 0.5 mA into \"in\" when it is 0 V: got -51 mA",
+  "where": [
+   "same, no feedback #2"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s09",
+  "netlist": "R1 in r1 18k\nR2 r1 out 4.3k\nD1 r1 in 1N4148\nC1 r1 0 82u\nU1 in r1 out OPAMP",
+  "passes_now": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "where": [
+   "4 answers + tuning #1",
+   "4 answers + tuning + repair #1",
+   "full loop #1",
+   "same, no feedback #1"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s09",
+  "netlist": "C1 in r 100u\nR1 r 0 22k\nR2 r 0 7.5meg\nU1 in r out OPAMP",
+  "passes_now": false,
+  "failed_at": "readable",
+  "why": "U1 is an op-amp, but this request has no supply to power it",
+  "where": [
+   "full loop #2"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s13",
+  "netlist": "R1 vcc r 130k\nR2 r 0 130k\nR3 in r 3.9k\nR4 out r 15k\nU1 in r out OPAMP\nC1 r 0 82n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "where": [
+   "4 answers + tuning + repair #1",
+   "full loop #1",
+   "same, no feedback #1"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s13",
+  "netlist": "R1 in p 20\nR2 vcc p 33k\nR3 out p 160\nU1 in m out OPAMP\nR4 m p 5.1k\nC99 vcc m 22n",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "output drops when the rising input is between 2.85 and 3.15 V: got nothing measurable",
+  "where": [
+   "4 answers + tuning + repair #2",
+   "full loop #2",
+   "same, no feedback #2"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s17",
+  "netlist": "R1 in a 56k\nR2 a p 47k\nR3 p b 150k\nR4 b a 430\nC1 a out 560n\nC2 p 0 47p\nU1 p out out OPAMP\nR99 out in 300\nR5 out a 3.9k",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -40 dB: got -28.6 dB",
+  "where": [
+   "full loop #2"
+  ]
+ },
+ {
+  "set": "sealed-qwen3.5-4b",
+  "task": "s17",
+  "netlist": "R1 in a 430\nR2 a b 4.7k\nC1 a out 68u\nC2 b 0 390p\nU1 b out out OPAMP\nRF out b 11k\nR99 out in 18k\nR3 in a 12k",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 4 kHz to 100 kHz at most -40 dB: got -30.2 dB",
+  "where": [
+   "same, no feedback #2"
+  ]
+ }
+]
