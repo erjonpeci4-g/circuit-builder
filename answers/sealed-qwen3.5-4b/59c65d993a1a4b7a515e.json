@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The circuit is an inverting summer where gain equals the negative ratio of feedback resistor to input resistor. For the first signal (gain ~4x) and second (gain ~10x), I set R1 and R2 to 10k and 2k respectively, with a 100k feedback resistor.\n```\nR1 in m 10k\nR2 in2 m 2k\nR3 m out 100k\nU1 0 m out OPAMP\n```"}

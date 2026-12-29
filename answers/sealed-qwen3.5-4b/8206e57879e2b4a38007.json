@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an active high-pass filter with a gain of 10 (20 dB) at 100 Hz, setting the cutoff frequency to 100 Hz so gain drops to 0 dB at 1 kHz. The formula for the cutoff is $f_c = \\frac{1}{2\\pi RC}$ and the non-inverting gain is $A_v = 1 + \\frac{R_f}{R_{in}}$.\n```\nR1 in m 1k\nC1 m out 16n\nR2 m out 8k\nU1 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A simple resistor divider sets the voltage, but the total current must stay below 1 mA while accounting for the 100k load.\nThe formula is Vout = 5 * R2 / (R1 + R2), and total resistance (R1+R2)//100k must be at least 5k.\n```\nR1 vcc out 4.7k\nR2 out 0 4.7k\n```"}

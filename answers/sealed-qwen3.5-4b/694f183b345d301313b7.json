@@ -1,0 +1,1 @@
+{"seed": 2103, "answer": "The previous attempts failed because the capacitors to ground from the input node dominated the impedance at 50 Hz, preventing the necessary attenuation; a true notch filter requires two capacitors to ground at the specific frequency to create a double-zero response.\n```\nR1 in a 10k\nC1 a 0 1uF\nC2 a b 2nF\nR2 b out 10k\n```"}

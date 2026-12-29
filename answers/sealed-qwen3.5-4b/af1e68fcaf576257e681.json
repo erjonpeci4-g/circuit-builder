@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "The circuit uses two op-amps in a cascaded non-inverting configuration to achieve the required gain of 100.\nGain = (1 + Rf/Rg)^2, so each stage needs a ratio of about 10 using Rf = 9k and Rg = 900.\n```\nU1 in fb1 out1 OPAMP\nR1 fb1 0 900\nR2 out1 fb1 9k\nU2 in1 fb2 out OPAMP\nR3 fb2 0 900\nR4 out fb2 9k\n```"}

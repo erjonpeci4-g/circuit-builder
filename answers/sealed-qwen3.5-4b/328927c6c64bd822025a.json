@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A notch filter using a series R-C and a parallel R-C branch to create a double-zero at 50 Hz. The notch depth is determined by the difference in the two time constants, where the attenuation is roughly $20 \\log(1 - (\\omega/\\omega_0)^2)$.\n```\nR1 in a 10k\nC1 a out 4u\nR2 in b 100k\nC2 b out 1u\n```"}

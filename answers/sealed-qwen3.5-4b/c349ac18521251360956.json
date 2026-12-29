@@ -1,0 +1,1 @@
+{"seed": 2005, "answer": "Use an op-amp integrator with a large input resistor to get gain that falls as 1/frequency, then set the DC gain to the required 200 (46 dB) limit. The gain formula is Av = -1 / (2\u03c0fRC), so choosing R=10k and C=1.59\u03bcF gives -1 at 100 Hz and -1/10 at 1 kHz.\n```\nR1 in m 10k\nC1 m out 1.59uF\nU1 0 m out OPAMP\n```"}

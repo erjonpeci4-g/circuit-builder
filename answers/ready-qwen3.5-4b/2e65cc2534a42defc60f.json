@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A standard astable op-amp oscillator uses feedback resistors and a capacitor to set the frequency with the formula $f = \\frac{1}{2RC \\ln 3}$, so choosing $R = 10k$ and $C = 10\\mu F$ yields approximately 100 Hz.\n```\nU1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 10k\nC1 m 0 10u\n```"}

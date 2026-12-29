@@ -1,0 +1,1 @@
+{"seed": 2005, "answer": "Use a series resistor to set the current with the 100 ohm load: R = (9 - 1.8) / 2 mA = 3.6 k\u03a9.\n```\nR1 vcc out 3600\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A capacitor charging through a resistor reaches half the supply after 0.69 R C; for 50 ms this requires R C \u2248 72 ms, so with a 100 nF capacitor, R must be 720 k\u03a9.\n```\nR1 in out 720k\nC1 in out 100n\n```"}

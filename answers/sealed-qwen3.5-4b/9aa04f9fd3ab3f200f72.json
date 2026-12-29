@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "Use a high-value resistor and a 100nF capacitor to create a slow RC time constant of approximately 10ms, ensuring the voltage rises gradually. With an output load of 1M\u03a9, the voltage at 50ms will be low due to insufficient charging, while it will reach high levels by 500ms.\n```\nR1 in out 100k\nC1 in 0 100n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Set the first input resistor to 10k for a 2x gain and the second to 3.3k for a 5x gain, then choose a feedback resistor of 20k to maintain proper scaling.\nGain magnitude for the first signal is -Rf/Rin1 = -20k/10k = -2, and for the second is -20k/3.3k \u2248 -6.06.\n```\nR1 in m 10k\nR2 in2 m 3300\nR3 m out 20k\nU1 0 m out OPAMP\n```"}

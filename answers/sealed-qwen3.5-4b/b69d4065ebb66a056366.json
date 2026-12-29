@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An op-amp with a feedback capacitor creates a ramp output where the voltage changes at a rate determined by $V_{out}(t) = (1/RC) \\int I_{in} dt$. To satisfy the voltage constraints, the RC time constant is set such that the ramp reaches the target values at the specified times.\n```\nR1 in out 10k\nC1 out 0 100n\nU1 in 0 out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Gain = 1 + Rf/Rin sets the non-inverted amplification to 10, requiring Rf = 90k and Rin = 10k. The input resistance is set by Rin to 10k, meeting the requirement.\n```\nU1 in fb out OPAMP\nR1 fb 0 10k\nR2 out fb 90k\n```"}

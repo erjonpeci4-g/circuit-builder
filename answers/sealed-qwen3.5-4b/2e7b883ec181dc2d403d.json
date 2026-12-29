@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a 555 timer configured as a monostable multivibrator with a timing formula of $T = 1.1 \\times R \\times C$ to generate the required delay.\n```\nR1 in 0 100k\nC1 in 0 10u\nU1 in out 0 555\n```"}

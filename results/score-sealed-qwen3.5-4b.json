@@ -1,0 +1,1005 @@
+{
+ "model alone, no examples": {
+  "share": 0.0,
+  "lowest_run": 0.0,
+  "highest_run": 0.0,
+  "interval_95": [
+   0.0,
+   0.0
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.0,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "0/3",
+   "s02": "0/3",
+   "s03": "0/3",
+   "s04": "0/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "0/3",
+   "s09": "0/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s01": [
+    "readable",
+    "readable",
+    "target"
+   ],
+   "s02": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s03": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s04": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s05": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s06": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s07": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s08": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s09": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s10": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s11": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s12": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s13": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s14": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s15": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s16": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s17": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s18": [
+    "readable",
+    "readable",
+    "readable"
+   ]
+  }
+ },
+ "model alone": {
+  "share": 0.037,
+  "lowest_run": 0.0,
+  "highest_run": 0.05555555555555555,
+  "interval_95": [
+   0.0,
+   0.1111111111111111
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.0741,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "0/3",
+   "s02": "0/3",
+   "s03": "0/3",
+   "s04": "2/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "0/3",
+   "s09": "0/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s01": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s02": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s03": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s04": [
+    null,
+    "target",
+    null
+   ],
+   "s05": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s07": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s08": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s09": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s10": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s13": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s14": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s15": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s16": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s17": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s18": [
+    "readable",
+    "readable",
+    "readable"
+   ]
+  }
+ },
+ "best of 4, no tuning": {
+  "share": 0.0556,
+  "lowest_run": 0.05555555555555555,
+  "highest_run": 0.05555555555555555,
+  "interval_95": [
+   0.0,
+   0.16666666666666666
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.1111,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "0/3",
+   "s02": "0/3",
+   "s03": "0/3",
+   "s04": "3/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "0/3",
+   "s09": "0/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s01": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s02": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s03": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s05": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s07": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s08": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s09": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s10": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s13": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s14": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s15": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s16": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s17": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s18": [
+    "readable",
+    "target",
+    "target"
+   ]
+  }
+ },
+ "4 answers + tuning, no examples": {
+  "share": 0.037,
+  "lowest_run": 0.0,
+  "highest_run": 0.1111111111111111,
+  "interval_95": [
+   0.0,
+   0.09259259259259259
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.0741,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "1/3",
+   "s02": "1/3",
+   "s03": "0/3",
+   "s04": "0/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "0/3",
+   "s09": "0/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s01": [
+    "readable",
+    "target",
+    null
+   ],
+   "s02": [
+    "target",
+    "target",
+    null
+   ],
+   "s03": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s04": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s05": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s06": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s07": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s08": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s09": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s10": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s11": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s12": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s13": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s14": [
+    "readable",
+    "readable",
+    "target"
+   ],
+   "s15": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s16": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s17": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s18": [
+    "readable",
+    "readable",
+    "readable"
+   ]
+  }
+ },
+ "one answer + tuning": {
+  "share": 0.2037,
+  "lowest_run": 0.16666666666666666,
+  "highest_run": 0.2222222222222222,
+  "interval_95": [
+   0.05555555555555555,
+   0.3703703703703704
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.4074,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "3/3",
+   "s02": "2/3",
+   "s03": "0/3",
+   "s04": "3/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "2/3",
+   "s09": "1/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s02": [
+    null,
+    null,
+    "readable"
+   ],
+   "s03": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s05": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s07": [
+    "readable",
+    "wakes up",
+    "target"
+   ],
+   "s08": [
+    null,
+    "real parts",
+    null
+   ],
+   "s09": [
+    "target",
+    null,
+    "readable"
+   ],
+   "s10": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s13": [
+    "readable",
+    "target",
+    "readable"
+   ],
+   "s14": [
+    "readable",
+    "readable",
+    "readable"
+   ],
+   "s15": [
+    "target",
+    "target",
+    "readable"
+   ],
+   "s16": [
+    "target",
+    "readable",
+    "readable"
+   ],
+   "s17": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s18": [
+    "readable",
+    "readable",
+    "readable"
+   ]
+  }
+ },
+ "4 answers + tuning": {
+  "share": 0.2407,
+  "lowest_run": 0.16666666666666666,
+  "highest_run": 0.2777777777777778,
+  "interval_95": [
+   0.07407407407407407,
+   0.42592592592592593
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.4815,
+   "new kind": 0.0
+  },
+  "by_request": {
+   "s01": "3/3",
+   "s02": "2/3",
+   "s03": "0/3",
+   "s04": "3/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "3/3",
+   "s09": "2/3",
+   "s10": "0/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "0/3",
+   "s14": "0/3",
+   "s15": "0/3",
+   "s16": "0/3",
+   "s17": "0/3",
+   "s18": "0/3"
+  },
+  "failed_at": {
+   "s02": [
+    null,
+    null,
+    "target"
+   ],
+   "s03": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s05": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s07": [
+    "target",
+    "wakes up",
+    "target"
+   ],
+   "s09": [
+    null,
+    null,
+    "target"
+   ],
+   "s10": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s13": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s14": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s15": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s16": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s17": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s18": [
+    "readable",
+    "target",
+    "target"
+   ]
+  }
+ },
+ "4 answers + tuning + repair": {
+  "share": 0.4259,
+  "lowest_run": 0.3888888888888889,
+  "highest_run": 0.5,
+  "interval_95": [
+   0.24074074074074073,
+   0.6296296296296297
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.5185,
+   "new kind": 0.3333
+  },
+  "by_request": {
+   "s01": "3/3",
+   "s02": "3/3",
+   "s03": "0/3",
+   "s04": "3/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "3/3",
+   "s09": "2/3",
+   "s10": "1/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "3/3",
+   "s14": "0/3",
+   "s15": "2/3",
+   "s16": "0/3",
+   "s17": "2/3",
+   "s18": "1/3"
+  },
+  "failed_at": {
+   "s03": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s05": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s07": [
+    "target",
+    "wakes up",
+    "target"
+   ],
+   "s09": [
+    null,
+    null,
+    "target"
+   ],
+   "s10": [
+    "target",
+    null,
+    "target"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s14": [
+    "target",
+    "readable",
+    "target"
+   ],
+   "s15": [
+    "target",
+    null,
+    null
+   ],
+   "s16": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s17": [
+    null,
+    null,
+    "target"
+   ],
+   "s18": [
+    "readable",
+    "target",
+    null
+   ]
+  }
+ },
+ "same, no feedback": {
+  "share": 0.6296,
+  "lowest_run": 0.5555555555555556,
+  "highest_run": 0.6666666666666666,
+  "interval_95": [
+   0.4259259259259259,
+   0.8333333333333334
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.7407,
+   "new kind": 0.5185
+  },
+  "by_request": {
+   "s01": "3/3",
+   "s02": "3/3",
+   "s03": "1/3",
+   "s04": "3/3",
+   "s05": "2/3",
+   "s06": "2/3",
+   "s07": "0/3",
+   "s08": "3/3",
+   "s09": "3/3",
+   "s10": "3/3",
+   "s11": "0/3",
+   "s12": "0/3",
+   "s13": "3/3",
+   "s14": "0/3",
+   "s15": "3/3",
+   "s16": "0/3",
+   "s17": "3/3",
+   "s18": "2/3"
+  },
+  "failed_at": {
+   "s03": [
+    null,
+    "target",
+    "target"
+   ],
+   "s05": [
+    null,
+    "target",
+    null
+   ],
+   "s06": [
+    null,
+    "target",
+    null
+   ],
+   "s07": [
+    "wakes up",
+    "wakes up",
+    "wakes up"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "wakes up",
+    "target",
+    "target"
+   ],
+   "s14": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s16": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s18": [
+    "wakes up",
+    null,
+    null
+   ]
+  }
+ },
+ "full loop": {
+  "share": 0.5185,
+  "lowest_run": 0.4444444444444444,
+  "highest_run": 0.5555555555555556,
+  "interval_95": [
+   0.31481481481481477,
+   0.7407407407407408
+  ],
+  "requests": 18,
+  "runs": 3,
+  "groups": {
+   "known kind": 0.5556,
+   "new kind": 0.4815
+  },
+  "by_request": {
+   "s01": "3/3",
+   "s02": "3/3",
+   "s03": "0/3",
+   "s04": "3/3",
+   "s05": "0/3",
+   "s06": "0/3",
+   "s07": "0/3",
+   "s08": "3/3",
+   "s09": "3/3",
+   "s10": "3/3",
+   "s11": "0/3",
+   "s12": "1/3",
+   "s13": "3/3",
+   "s14": "0/3",
+   "s15": "2/3",
+   "s16": "0/3",
+   "s17": "3/3",
+   "s18": "1/3"
+  },
+  "failed_at": {
+   "s03": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s05": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s06": [
+    "readable",
+    "target",
+    "target"
+   ],
+   "s07": [
+    "real parts",
+    "real parts",
+    "wakes up"
+   ],
+   "s11": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s12": [
+    "real parts",
+    null,
+    "real parts"
+   ],
+   "s14": [
+    "target",
+    "target",
+    "target"
+   ],
+   "s15": [
+    "target",
+    null,
+    null
+   ],
+   "s16": [
+    "target",
+    "real parts",
+    "real parts"
+   ],
+   "s18": [
+    "target",
+    "target",
+    null
+   ]
+  }
+ }
+}

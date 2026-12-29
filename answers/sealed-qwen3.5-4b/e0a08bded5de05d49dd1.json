@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in 0 10k sets the input gain to 100 using the non-inverting amplifier formula Gain = 1 + R2/R1.\nC1 in 0 1uF filters high-frequency noise without significantly affecting the 100 Hz to 20 kHz audio band.\n```text\nR1 in 0 10k\nR2 out 0 100k\nC1 in 0 1uF\nU1 in 0 out OPAMP\n```"}

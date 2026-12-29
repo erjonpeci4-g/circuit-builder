@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use a summing amplifier where Gain = -Rf/R_in, setting Rf=100k for 20dB gain and R_in1=10k for 20dB/6dB input, then adjust for exact ratios.\nGain1 = -Rf/R1 = 10 (6dB) -> Gain2 = -Rf/R2 = 20 (14dB) requires R1=10k, R2=5k, Rf=100k.\n```\nR1 in m 10k\nR2 in2 m 5k\nR3 m out 100k\nU1 0 m out OPAMP\n```"}

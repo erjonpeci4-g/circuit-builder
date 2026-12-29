@@ -1,0 +1,1 @@
+{"seed": 2007, "answer": "A high-pass filter with a cutoff at 200 Hz using one resistor and one capacitor to the output. The corner frequency is f = 1 / (2 pi R C), setting R = 1k and C = 80n yields the required high-frequency pass and low-frequency attenuation.\n```\nR1 in out 1k\nC1 in 0 80n\n```"}

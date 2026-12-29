@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Set gain G1 = -Rf/R1 = 4 and G2 = -Rf/R2 = 10 to satisfy the dB requirements while keeping the output inverted.\n```\nR1 in m 2k\nR2 in2 m 200\nR3 m out 20k\nU1 0 m out OPAMP\n```"}

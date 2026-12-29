@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a current mirror to set the load current to 2 mA regardless of load resistance: I = Vref / Rref.\n```\nR1 vcc out 4.5k\nQ1 out vcc 0 NPN\nR2 out 0 2.2k\n```"}

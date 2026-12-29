@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Use an op-amp as a Schmitt trigger with feedback to set upper and lower thresholds at 3.15 V and 1.85 V, respectively. The output swings rail-to-rail (0 V to 5 V) to satisfy the 4.5 V requirement.\n```\nR1 in p 10k\nR2 vcc p 21.5k\nU1 p m out OPAMP\nR3 m 0 10k\nR4 out m 2.15k\n```"}

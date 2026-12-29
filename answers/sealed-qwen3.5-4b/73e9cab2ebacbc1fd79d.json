@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "A non-inverting op-amp stage provides the required gain of 100 using resistors Rf=490k and Rg=5k, keeping the phase near zero.\n```\nU1 in fb out OPAMP\nR1 fb 0 5k\nR2 out fb 490k\nR3 out 0 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "To create a precise phase shift of approximately -90 degrees at 1 kHz with unity gain, a single RC high-pass filter is used where the phase angle $\\phi = -\\arctan(f/f_c)$ and cutoff frequency $f_c = R \\cdot C = 1/(2\\pi f)$.\n```\nR1 in temp 1k\nC1 temp out 0.1u\n```"}

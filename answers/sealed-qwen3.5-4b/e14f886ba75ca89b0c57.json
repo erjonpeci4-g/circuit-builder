@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Use a difference amplifier configuration where both inputs connect to the negative input via matching resistors and the feedback resistor sets the gain.\nThe gain is $A_v = R_f / R_{in}$, so for 5x ($20$ dB) with $R_{in}=10k$, $R_f$ must be $50k$.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 50k\nU1 0 m out OPAMP\n```"}

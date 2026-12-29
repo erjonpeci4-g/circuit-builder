@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a non-inverting integrator with an input resistor and feedback capacitor to achieve a gain proportional to frequency. The gain is $20\\log_{10}(1/sRC)$, where $R$ and $C$ are set to meet the 100 Hz requirement.\n```\nR1 in out 1k\nC1 out 0 318n\n```"}

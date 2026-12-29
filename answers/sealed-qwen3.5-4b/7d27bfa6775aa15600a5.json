@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use an inverting summing amplifier where the output voltage is $V_{out} = -(R_f/R_1 \\cdot V_{in} + R_f/R_2 \\cdot V_{in2})$.\nSelect resistors such that $R_f/R_1 \\approx 3$ for the 2x gain and $R_f/R_2 \\approx 7$ for the 5x gain, keeping input resistors around 10k.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 30k\nU1 0 m out OPAMP\n```"}

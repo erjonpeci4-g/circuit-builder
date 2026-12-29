@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The signal enters the non-inverting input, with a feedback resistor Rf and a grounding resistor Rg setting the gain to 1 + Rf/Rg \u2248 50. To meet the input resistance requirement of ~10k, Rg must be 10k, making Rf approximately 490k.\n```\nU1 in fb out OPAMP\nR1 fb 0 10k\nR2 out fb 490k\n```"}

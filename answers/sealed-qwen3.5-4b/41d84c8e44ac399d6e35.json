@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "The output voltage is set by the divider ratio Vout = 3.3 * Rb / (Ra + Rb), where the total resistance Ra+Rb must be at least 10 k\u03a9 to keep current under 2 mA, so Rb is calculated as 10 k\u03a9 * (1.8 / (3.3 - 1.8)) = 5.76 k\u03a9.\n```\nR1 vcc out 5.76k\nR2 out 0 10k\n```"}

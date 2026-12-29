@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To achieve a 5 ms delay with a 5 V supply and a 2.5 V threshold, the RC time constant must satisfy $\\tau = R \\cdot C \\approx 5 \\text{ ms}$, where $2.5 = 5(1 - e^{-t/\\tau})$ yields $t \\approx 1.61\\tau$.\n```\nR1 in out 10k\nC1 out 0 500n\nR2 in out 100k\n```"}

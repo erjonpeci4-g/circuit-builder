@@ -1,0 +1,1 @@
+{"seed": 102, "answer": "Use a PNP transistor with its emitter at 9 V and base connected via a resistor to the 3.3 V input to sink current from the LED.\nThe base resistor sets the current: R = 5.7 V / 0.5 mA = 11.4 k\u03a9.\n```\nR1 in b 11k\nQ1 vcc b e PNP\n```"}

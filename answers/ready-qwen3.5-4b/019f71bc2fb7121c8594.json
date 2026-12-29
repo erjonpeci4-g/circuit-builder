@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Feedback to the + input (two equal resistors) creates a Schmitt trigger with thresholds, and an RC from the output to the - input generates oscillations at f = 1 / (2 R C ln 3). Using R = 100k and C = 100n yields approximately 440 Hz.\n```\nU1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 100k\nC1 m 0 100n\n```"}

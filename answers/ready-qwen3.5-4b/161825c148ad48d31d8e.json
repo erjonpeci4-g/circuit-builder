@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The circuit is a non-inverting amplifier with gain of 5, so the feedback divider ratio is 1:4. Gain = 1 + Rf/Rg, setting Rf=40k and Rg=10k ensures the required voltage gain and proper phase.\n```\nU1 in m out OPAMP\nR1 m 0 10k\nR2 out m 40k\n```"}

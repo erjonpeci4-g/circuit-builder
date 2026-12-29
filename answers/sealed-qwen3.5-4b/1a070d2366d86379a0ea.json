@@ -1,0 +1,1 @@
+{"seed": 3004, "answer": "A PNP transistor acts as a constant current source by maintaining a fixed Vbe drop between its emitter (vcc) and a feedback resistor connected to its base.\nThe resistor value is set to R = (Vcc - Vbe) / I_set \u2248 (9 - 0.7) / 0.002 A = 4150 ohms.\n```\nQ1 vcc b e PNP\nR1 e out 4150\n```"}

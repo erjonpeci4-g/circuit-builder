@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "A notch filter using two identical sections: a series capacitor and shunt resistor at 50 Hz, then a series resistor and shunt capacitor at 50 Hz. The transfer magnitude is approx |1/(1+jQx)| where x is normalized frequency.\n```\nC1 in a 2.2n\nR1 a 0 1.5k\nR2 a out 1.5k\nC2 out 0 2.2n\n```"}

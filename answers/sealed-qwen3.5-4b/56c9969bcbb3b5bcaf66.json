@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use a first-order high-pass filter with a cutoff frequency of 10 kHz to pass low frequencies and attenuate the 4 kHz signal to roughly -40 dB.\nThe transfer function is H(s) = sR1C1 / (1 + sR1C1), which gives a gain of 0 dB at low frequencies and -20 dB/decade roll-off.\n```text\nR1 in 0 10k resistor\nC1 in out 1n capacitor\n```"}

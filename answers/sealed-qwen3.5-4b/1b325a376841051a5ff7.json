@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A single-pole high-pass filter shifts phase by 90 degrees at its corner frequency, so setting R*C = 1/(2\u03c0*1kHz) makes the phase at 1 kHz exactly -90 degrees while keeping gain near 0 dB.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nC1 fb out 1.59n\n```"}

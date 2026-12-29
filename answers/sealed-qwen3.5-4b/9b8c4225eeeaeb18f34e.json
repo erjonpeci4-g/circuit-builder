@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "A 555 timer configured as a monostable multivibrator generates a precise 50 ms pulse using the formula T = 1.1 * R * C, so with C = 1uF, R must be 45k.\n```\nR1 in 0 45k\nC1 in 0 1u\nR2 in out 10k\nD1 out out 1N4148\n```"}

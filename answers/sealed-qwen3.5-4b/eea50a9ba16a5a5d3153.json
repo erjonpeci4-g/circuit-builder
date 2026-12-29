@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a Schmitt trigger op-amp configuration with feedback to set the upper threshold at 3.0 V and lower threshold at 2.0 V using the formula $V_{th} = V_{cc} \\cdot \\frac{R_f}{R_f + R_g}$.\n```\nR1 in p 20k\nR2 out p 20k\nR3 vcc m 10k\nR4 m 0 10k\nU1 in m out OPAMP\n```"}

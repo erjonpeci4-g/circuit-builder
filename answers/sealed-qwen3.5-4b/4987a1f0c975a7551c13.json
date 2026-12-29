@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use an inverting op-amp integrator where gain is 1/(sRC), satisfying the -1 dB at 1 kHz and 19 dB at 100 Hz. Set R=10k and C=1nF to get a -20dB/decade slope.\n```\nR1 in m 10k\nC1 m out 1n\nU1 0 m out OPAMP\n```"}

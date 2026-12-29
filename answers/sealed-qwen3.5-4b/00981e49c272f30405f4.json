@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A third-order active filter using an op-amp with cascaded RC stages provides the required steep slope. The cutoff frequency is set by f = 1 / (2 pi R C), and to achieve -40dB attenuation at 4kHz, we select R=10k and C=398nF.\n```\nR1 in a 10k\nR2 a b 10k\nR3 b c 10k\nR4 c out 10k\nC1 a 0 4n\nC2 b 0 4n\nC3 c 0 4n\nU1 b out out OPAMP\n```"}

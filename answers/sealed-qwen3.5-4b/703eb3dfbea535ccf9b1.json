@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Use a voltage divider where the total resistance seen by the 3.3V source (R_top + R_bottom || 10k) is kept low to satisfy the 2mA current limit while setting the output ratio.\nThe formula for the divider voltage is V_out = V_in * (R_bottom || R_load) / (R_top + (R_bottom || R_load)).\n```\nR1 vcc out 24k\nR2 out 0 10k\n```"}

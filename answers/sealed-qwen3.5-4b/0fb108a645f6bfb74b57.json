@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an op-amp integrator with a feedback capacitor to create a -20 dB/decade roll-off, then add a resistor in parallel with the capacitor to set the pole frequency.\nThe transfer function is $A(s) = -R_{in}/(sRC) \\cdot (1/(1+sR_f C))$, ensuring high gain at DC and specific attenuation at 1 kHz.\n```\nR1 in m out 10k\nC1 out m 0 1uF\nU1 0 m out OPAMP\n```"}

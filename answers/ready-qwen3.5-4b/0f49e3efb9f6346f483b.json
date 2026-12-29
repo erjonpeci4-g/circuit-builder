@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "To keep output at 2.5 V while sinking 100k load current, we need a high-value divider where the equivalent resistance seen by the source is roughly 300k to limit source current to ~1.6 mA.\nR1 vcc out 68k\nR2 out 0 33k"}

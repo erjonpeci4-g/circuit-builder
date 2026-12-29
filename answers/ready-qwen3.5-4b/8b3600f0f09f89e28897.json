@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A two-stage Sallen-Key filter provides the required 40 dB/decade slope and passes the low frequencies.\nUsing R = 10k ohms and C1 = 10nF, C2 = 100nF sets the cutoff at 3 kHz.\n```\nR1 in a 10k\nR2 a b 10k\nC1 a out 10n\nC2 b 0 100n\nU1 p out out OPAMP\n```"}

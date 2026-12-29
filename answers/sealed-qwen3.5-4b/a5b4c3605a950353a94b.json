@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Two diodes clamp the output to $\\pm 0.7$ V relative to ground, but a series resistor drops the voltage so that at 5 V the output sits at exactly 0.9 V.\nThe current through the series resistor at 5 V is $(5 - 0.9)/R = 4.1/R$, and the diode drop is $0.9 - 0.7 = 0.2$ V, so $R = 20$ k$\\Omega$.\n```\nR1 in r 20k\nD1 r 0 1N4148\nD2 0 r 1N4148\n```"}

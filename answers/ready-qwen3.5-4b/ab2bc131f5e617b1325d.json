@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To generate a square wave at 100 Hz, I will use a 555 timer approximation with an op-amp comparator and a large RC time constant, where the frequency is roughly $f \\approx 1/(4RC)$ for this configuration.\n```\nU1 p m out OPAMP\nR1 out m 10k\nR2 m 0 10k\nC1 m 0 1000u\n```"}

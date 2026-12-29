@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "R1 in 0 10k defines the input resistance to match the source and load.\nC1 in 0 1uF creates a high-pass filter to remove DC while passing the audio band.\nU1 0 vcc out 0741 op-amp configured as a unity-gain buffer with feedback resistor R2 from out to the inverting input.\n```\nR1 in 0 10k\nC1 in 0 1uF\nR2 out in 10k\nU1 0 vcc out 0741\n```"}

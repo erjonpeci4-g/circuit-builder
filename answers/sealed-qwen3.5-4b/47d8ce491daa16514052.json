@@ -1,0 +1,1 @@
+{"seed": 2005, "answer": "A double-passive high-pass filter: two RC stages in series to create a second-order rolloff, with R=5.6k and C=4.7n to set the corner at 200 Hz.\n```\nR1 in a 5.6k\nR2 a b 5.6k\nC1 in a 4.7n\nC2 b 0 4.7n\n```"}

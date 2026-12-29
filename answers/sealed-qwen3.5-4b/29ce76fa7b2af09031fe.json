@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use a 555 timer in monostable mode with R C = 50 ms to set the delay time before the output switches high.\n```\nR1 in 0 100k\nC1 in 0 500n\nU1 in in2 out 555\n```"}

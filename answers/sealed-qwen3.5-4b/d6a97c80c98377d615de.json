@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a non-inverting op-amp stage with a feedback resistor of 2M to ground for a gain of 201 and a high-pass capacitor at the input to ensure unity gain at 100 Hz.\n```\nU1 in fb out OPAMP\nR1 fb 0 2M\nC1 in fb 10n\nR2 in in 10k\n```"}

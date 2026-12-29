@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "To limit the 3.3 V input current to 0.5 mA while dropping most of the voltage difference, I will place a 2.2 k\u03a9 resistor between the input and a transistor base. The transistor acts as a switch controlled by this resistor to sink the LED current from the 9 V supply when the input is active.\n\nR1 in base 2.2k\nQ1 base c e NPN\nD1 out leda 1N4148"}

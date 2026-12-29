@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The signal enters the non-inverting input, and a feedback resistor sets the gain while an input resistor to ground establishes the input resistance. Gain = 1 + Rf/Rg and Rin = Rg, so we need Rg \u2248 10k ohms and Rf \u2248 490k ohms to achieve a gain of 50.\n```\nU1 in m out OPAMP\nR1 m 0 10k\nR2 out m 490k\n```"}

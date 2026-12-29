@@ -1,0 +1,1 @@
+{"seed": 202, "answer": "The previous attempts used a single RC stage which only provides up to -90\u00b0 phase shift; a lead-lag network (two RC stages) is needed to achieve the required -100\u00b0 to -80\u00b0 lag at 1 kHz while maintaining unity gain.\n```\nR1 in x1 10\nC1 x1 0 100n\nR2 x1 x2 10\nC2 x2 0 100n\n```"}

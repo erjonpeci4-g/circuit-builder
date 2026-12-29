@@ -1,0 +1,1 @@
+{"seed": 3003, "answer": "Use a diode to clamp the negative half to ground and a non-inverting amplifier with gain ~1.2 to boost the remaining positive peak from ~0.16 V to the required 0.2 V.\n```\nD1 in 0 1N4148\nR1 0 m 2.2k\nR2 vcc m 22k\nU1 m p out OPAMP\nR3 in p 10k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "I will use two cascaded RC high-pass sections to create a notch filter around 50 Hz.\nThe first section sets a corner frequency of 30 Hz (R=10k, C=53n) and the second sets it at 60 Hz (R=10k, C=43n), which creates a deep null at 50 Hz while passing 5 Hz and 500 Hz.\n```\nC1 in a 53n\nR1 a 0 10k\nC2 a b 43n\nR2 b out 10k\n```"}

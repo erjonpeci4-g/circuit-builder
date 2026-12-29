@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A divider sets Vout = Vcc * Rb / (Ra + Rb). For 1 V from 5 V, the ratio Rb/(Ra+Rb) must be 0.2, so Rb = 0.25 k\u03a9 and Ra = 0.75 k\u03a9.\n```\nR1 vcc out 0.75k\nR2 out 0 0.25k\n```"}

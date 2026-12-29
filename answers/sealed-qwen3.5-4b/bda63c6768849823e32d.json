@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A lead filter with two cascaded stages: the first cuts below 200 Hz with $f = 1/(2\\pi RC)$, and the second adds slope using a series capacitor and shunt resistor. Using $R=2k$ and $C=4nF$ sets the cutoff to 200 Hz, achieving the required attenuation while passing 2 kHz.\n```\nR1 in a 2k\nC1 in 0 4nF\nR2 a b 2k\nC2 a out 4nF\nU1 b out 0 OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an NPN transistor with the 3.3 V input at the base and an emitter resistor to set the 4-6 mA current while keeping base current under 0.5 mA.\n$$I_c \\approx I_b \\times \\beta, \\quad I_b = \\frac{3.3V - 0.7V}{R_b}$$\n```\nR1 vcc out 150\nR2 in b 10k\nQ1 b out e NPN\n```"}

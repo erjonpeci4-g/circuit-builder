@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "The output voltage of a capacitor charging from zero through a resistor follows $V(t) = V_{in} (1 - e^{-t/RC})$. To reach 2.5 V (half of 5 V) at $t=10$ ms, the time constant must be $RC \\approx 14.4$ ms, so with a 1 $\\mu$F capacitor, the resistor needs to be 14.4 k$\\Omega$.\n```\nR1 in out 15k\nC1 out 0 1u\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To achieve a gain of 10 without inversion, use a non-inverting op-amp configuration where Gain = 1 + Rf/Rg. Set Rf to 90k and Rg to 10k to meet the 20 dB gain requirement while maintaining the correct phase.\n```\nR1 in m 10k\nR2 m out 90k\nU1 m m out OPAMP\n```"}

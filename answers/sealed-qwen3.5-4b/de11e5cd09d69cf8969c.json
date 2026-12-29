@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "A current mirror or active load is needed to regulate current regardless of the load resistance change.\nThe op-amp sets the current by forcing a reference resistor to drop 1.8V, so I = 1.8V / R_ref = 2mA, and the feedback loop stabilizes this against load variations.\n```\nR1 vcc 0 1000\nU1 vcc 0 out opamp\nR2 out 0 100\n```"}

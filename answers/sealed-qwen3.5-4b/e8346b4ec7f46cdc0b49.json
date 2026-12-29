@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "Use a PNP transistor with its collector at 9 V, base connected to the input via a large resistor, and emitter connected to the load point \"out\" to control current flow.\nThe base resistor value is set by Ohm's law: R = (3.3 - 0.5) V / 0.5 mA = 5.6 k\u03a9.\n```\nR1 in b 5.6k\nQ1 vcc out e PNP\n```"}

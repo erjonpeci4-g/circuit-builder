@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Use an inverting summer where the feedback resistor sets the scale and individual input resistors set the specific gains. Gain for \"in\" is -Rf/R1 and for \"in2\" is -Rf/R2, with Rf=100k, R1\u224816k (gain\u2248-6.25) and R2\u22484k (gain\u2248-25).\n```\nR1 in m 16k\nR2 in2 m 4k\nR3 m out 100k\nU1 0 m out OPAMP\n```"}

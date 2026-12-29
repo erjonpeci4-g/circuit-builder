@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "The circuit uses an op-amp with a high-pass RC network at the input to block low frequencies and a feedback resistor to set gain. Gain = -Rf/Rin and the corner frequency is f = 1/(2\u03c0RC), so with R=10k and C=15.9n we get 1kHz and a gain magnitude of 10 (20dB).\n```\nR1 in m 10k\nC1 m 0 16n\nR2 m out 100k\nR3 m 0 10k\nU1 m m out OPAMP\n```"}

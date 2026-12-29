@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A divider sets the voltage while the load pulls it down, so we solve for Rtop and Rbot using the load in parallel with Rbot.\nThe formula is Vout = Vcc * (Rbot || Rload) / (Rtop + Rbot || Rload), where Rbot || Rload is the parallel combination.\n```\nR1 vcc out 27k\nR2 out 0 10k\n```"}

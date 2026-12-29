@@ -1,0 +1,1 @@
+{"seed": 1007, "answer": "Two resistors form a voltage divider with the supply rails to set the DC bias and gain at low frequencies. The op-amp follows this with feedback to stabilize the gain for the 100 Hz requirement.\n```\nR1 in m 10k\nR2 m out 10k\nU1 0 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use a difference amplifier topology where in connects to one input resistor and in2 connects to the other input resistor of the inverting path to cancel common modes. Gain = Rf/Rg must be 5, so Rf = 50k and Rg = 10k.\n```\nR1 in m 10k\nR2 in2 fb 10k\nR3 out fb 50k\nU1 fb m out OPAMP\n```"}

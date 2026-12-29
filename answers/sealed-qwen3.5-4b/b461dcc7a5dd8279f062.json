@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "A simple phase shifter using a resistor and capacitor creates the required phase lag and unity gain: tan(\u03c6) = -\u03c9RC, so for 1 kHz and -90\u00b0 lag, RC = 1/(2\u03c0f) \u2248 160n.\n```\nC1 in out 160n\nR1 in out 1k\n```"}

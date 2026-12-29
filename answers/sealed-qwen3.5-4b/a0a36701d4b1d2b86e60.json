@@ -1,0 +1,1 @@
+{"seed": 1201, "answer": "A constant current source using a transistor and resistor ensures stable current regardless of the load resistance. The resistor value is calculated as R = (Vcc - Vce) / I, where Vce is approximately 0.2V for saturation.\n```\nR1 vcc 0 4.5k\nQ1 vcc 0 c NPN\nR2 vcc b 10k\n```"}

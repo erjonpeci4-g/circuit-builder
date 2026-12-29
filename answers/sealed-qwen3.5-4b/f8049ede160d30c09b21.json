@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "A phase shift of -90 degrees at 1 kHz is achieved by a simple lag network where the time constant equals the signal period (1 ms), requiring a 100 k\u03a9 resistor and 10 nF capacitor.\n```\nU1 in fb out OPAMP\nR1 in fb 100k\nC1 fb 0 10n\nR2 fb 0 100k\nR3 out fb 10k\n```"}

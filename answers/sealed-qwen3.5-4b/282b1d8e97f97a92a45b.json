@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "R1 in v1 10k resistor sets the input voltage divider point v1.\nC1 v1 in 1uF capacitor blocks DC while passing low frequencies to the amplifier stage.\nU1 v1 out opamp provides the signal amplification with feedback for stability."}

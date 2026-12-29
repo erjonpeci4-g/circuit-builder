@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "A passive RC lag network creates the required phase shift while keeping the gain near unity.\nThe phase shift of $-\\arctan(\\omega RC)$ at 1 kHz needs to be roughly $-90$ degrees, so $RC$ is set to $1/(2\\pi \\cdot 1000 \\cdot 1)$.\n```\nR1 in x 1k\nC1 x 0 1u\nR2 x out 1k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use an op-amp comparator configured with a 0.5 V reference and a gain stage to clip the negative half and scale the positive half.\n```\nR1 in a 1k\nD1 a 0 1N4148\nR2 a out 10k\nU1 0 m out OPAMP\nR3 in m 2k\nR4 out m 1k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The circuit is an inverting amplifier where the input resistance sets the source impedance and the gain is set by the feedback resistor ratio. Gain = -Rf/Rin requires Rf=47k and Rin=10k to achieve a gain of 4.7 while meeting the high input resistance requirement.\n```\nR1 in m 10k\nR2 m out 47k\nU1 0 m out OPAMP\n```"}

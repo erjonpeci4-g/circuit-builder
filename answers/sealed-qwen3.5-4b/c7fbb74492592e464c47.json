@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "Use a band-pass topology with a high-pass input stage and a low-pass feedback stage. The gain magnitude is |A| = Rf/Rin, so for 10 dB gain, Rf = 10k and Rin = 1k.\n```\nR1 in m 1k\nR2 m out 10k\nC1 in 0 16n\nC2 out 0 16n\nU1 0 m out OPAMP\n```"}

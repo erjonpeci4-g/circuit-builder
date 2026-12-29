@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A first-order high-pass filter uses a capacitor in series with the input and a resistor to ground at the output. The cutoff frequency is calculated as f = 1 / (2\u03c0RC), setting R = 1.6k\u03a9 and C = 100nF yields exactly 100 Hz.\n```\nC1 in a 100n\nR1 a out 1.6k\n```"}

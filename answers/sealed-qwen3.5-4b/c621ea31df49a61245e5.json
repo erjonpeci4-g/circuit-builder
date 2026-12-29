@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Use a PNP transistor as a current source with an emitter resistor to set the voltage drop and a base resistor to bias it.\nThe base voltage is $V_{ref} = V_{CC} - I_{set} \\cdot R_E$, so $R_E = (9 - 7.2) / 2\\text{mA} = 900\\Omega$ and $R_B = (9 - 6.2) / 2\\text{mA} = 1.4\\text{k}\\Omega$.\n```\nQ1 vcc b e NPN\nR1 vcc b 1.4k\nR2 b 0 900\n```"}

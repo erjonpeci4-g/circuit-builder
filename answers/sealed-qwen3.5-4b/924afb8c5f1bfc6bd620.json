@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "Use a Multiple Feedback (MFB) active low-pass filter topology with two capacitors and two resistors to achieve a steep roll-off. The corner frequency is set to 1 kHz, and the gain at that frequency is adjusted to -3 dB.\n```\nR1 in a 1k\nR2 a b 1k\nC1 b out 1n\nC2 a out 1n\nR3 out b 1k\nR4 b 0 1k\nU1 a b out OPAMP\n```"}

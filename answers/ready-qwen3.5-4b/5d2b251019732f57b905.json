@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To maintain a steady 1 V while drawing at most 1 mA from the 5 V supply, a voltage divider is used where the lower resistor is at least 100 k\u03a9 to ensure the total load doesn't exceed the current limit.\nFormula: $V_{out} = V_{cc} \\times \\frac{R_2}{R_1 + R_2}$ and $I_{total} \\le 1 \\text{ mA}$.\n```\nR1 vcc out 333k\nR2 out 0 100k\n```"}

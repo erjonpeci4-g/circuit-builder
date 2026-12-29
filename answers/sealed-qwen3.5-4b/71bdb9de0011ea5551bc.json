@@ -1,0 +1,1 @@
+{"seed": 2006, "answer": "Connect both inputs to the non-inverting input via equal resistors to reject common mode, and use a feedback network to set the differential gain to 5.\nGain = 1 + (2*Rf / Rg) where Rf=13.6k and Rg=5.45k ensures a gain of 5 with positive phase.\n```\nR1 in m 5k\nR2 in2 m 5k\nR3 m fb 5.45k\nR4 out fb 13.6k\nU1 m fb out OPAMP\n```"}

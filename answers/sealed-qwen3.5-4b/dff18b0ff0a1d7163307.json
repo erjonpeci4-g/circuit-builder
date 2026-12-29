@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "The signal goes through a high-value input resistor to the - input while the + input is grounded, and a feedback resistor sets the gain; Gain = -Rf/Rin requires Rin=100k and Rf=470k.\n```\nR1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP\n```"}

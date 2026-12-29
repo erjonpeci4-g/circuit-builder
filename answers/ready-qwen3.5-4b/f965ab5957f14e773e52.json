@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A resistor-capacitor series charges the output node such that $V_{out} = V_{in} (1 - e^{-t/RC})$; setting $t=10$ ms, $V_{in}=5$ V, and $V_{out}=2.5$ V yields an $RC$ time constant of approximately 14.4 ms.\n```\nR1 in out 14k\nC1 out 0 1u\n```"}

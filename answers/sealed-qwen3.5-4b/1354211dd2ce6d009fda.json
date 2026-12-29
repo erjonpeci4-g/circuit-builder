@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A fourth-order Sallen-Key filter provides the required 80 dB/decade rolloff, with gain set by resistor ratios and cutoff frequency determined by $f_c = \\frac{1}{2\\pi RC}$.\n```\nR1 in a 15k\nR2 a b 15k\nR3 b c 15k\nR4 c p 15k\nC1 a b 10n\nC2 b c 10n\nC3 c p 10n\nC4 p out 10n\nU1 p out out OPAMP\n```"}

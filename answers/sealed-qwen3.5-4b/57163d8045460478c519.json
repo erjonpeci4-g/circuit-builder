@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use a lead-lag network (phase shifter) with $H(s) = \\frac{1+sRC}{1+sRC'}$ to set the phase shift to approximately -90 degrees at 1 kHz while keeping gain near unity.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nR2 fb in 10k\nC1 fb out 10n\nC2 fb 0 100n\n```"}

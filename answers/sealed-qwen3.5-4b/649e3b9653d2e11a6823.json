@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "R1 connects in to the inverting summing node, R2 connects in2 to the same node, and R3 feeds the output back. The gain for the difference is R3/(R1+R2), set to 5 (19.9 dB), while the common-mode gain is R3/(R1+R2) * (R1*R2)/(R1+R2)^2 which simplifies to near zero if R1=R2.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 20k\nU1 0 m out OPAMP\n```"}

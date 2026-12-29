@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in out 1k resistor connects input to output as a voltage divider.\nD1 in out 1N4148 diode clamps positive voltage to prevent output exceeding 0.9V.\nD2 in 0 1N4148 diode clamps negative voltage to prevent output dropping below -0.9V.\n\n```text\nR1 in out 1k\nD1 in out 1N4148\nD2 in 0 1N4148\n```"}

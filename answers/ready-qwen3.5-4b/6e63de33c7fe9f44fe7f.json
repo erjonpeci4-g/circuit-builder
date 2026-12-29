@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A passive active filter using an op-amp and a series RC network creates a slope of -60 dB/decade. The cutoff frequency is set by f = 1/(2*pi*R*C), with R=2.1k and C=7.5nF targeting 10kHz.\n```\nR1 in a 2.1k\nC1 a out 7.5n\nU1 a out 0 OPAMP\n```"}

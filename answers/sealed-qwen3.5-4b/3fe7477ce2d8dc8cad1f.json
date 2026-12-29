@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a PNP transistor with the 3.3 V input as the base to cut off the LED when \"in\" is 0 V, and turn it on when \"in\" is 3.3 V.\nThe resistor R1 sets the base current: I_base = (3.3 V - 0.7 V) / R1 must be at least 0.5 mA, so R1 \u2264 5 k\u03a9.\n```\nR1 in b 4k\nQ1 vcc b out PNP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A square wave oscillator uses an op-amp comparator with positive feedback and an RC timing circuit, where frequency f = 1 / (2 * R * C * ln(3)).\nFor 100 Hz, using R = 100k and C = 100n yields the required frequency while the op-amp swings between +5V and -5V.\n```\nU1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 100k\nC1 m 0 100n\n```"}

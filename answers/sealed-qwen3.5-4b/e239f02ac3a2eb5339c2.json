@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use a precision rectifier (op-amp with diode) to eliminate the 0.6 V drop, then set a gain of roughly 1.0 to preserve the tiny 0.2 V amplitude while clipping negatives.\n```\nD1 in m 1N4148\nU1 m m out OPAMP\nR1 m 0 1k\nR2 in m 10k\n```"}

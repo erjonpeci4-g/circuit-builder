@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a voltage divider where the bottom resistor is in series with the 10k load to ensure the output stays at 1.8V under load.\nThe required bottom resistance is $R_{bottom} = 10k \\times (1.8/3.3) / (1 - 1.8/3.3) \\approx 16.7k$, so the top resistor is $R_{top} = R_{bottom} \\times (3.3/1.8 - 1) \\approx 5k$.\n```\nR1 vcc out 5k\nR2 out 0 17k\n```"}

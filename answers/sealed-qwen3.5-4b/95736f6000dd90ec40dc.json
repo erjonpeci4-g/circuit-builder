@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "Use an inverting summing amplifier with feedback resistor Rf to set gains for the two inputs via input resistors R1 and R2.\nThe gain formula for an inverting amplifier is Av = -Rf/Rin, where the total output is -Rf(in/R1 + in2/R2).\n```text\nR1 in out 10k    resistor\nR2 in2 out 2k    resistor\nRf out 0 10k     resistor\nU1 0 out in+ in- op-amp\n```"}

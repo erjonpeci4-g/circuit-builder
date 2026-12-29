@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "The signal goes through Rin to the - input and Rf returns from the output; the + input is grounded. Gain = -Rf / Rin, so Rin = 45k and Rf = 208k to achieve the required 4.7x inversion while maintaining high input impedance.\n```\nR1 in m 45k\nR2 m out 208k\nU1 0 m out OPAMP\n```"}

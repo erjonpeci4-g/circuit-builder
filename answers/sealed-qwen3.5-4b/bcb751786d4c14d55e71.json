@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use a non-inverting op-amp with a low-pass filter at the input to shape the gain curve. The gain at low frequencies is set by the resistor divider ratio $1 + R_f/R_{in}$, while the capacitor $C$ with the input resistor $R_{in}$ determines the -3dB point to roll off higher frequencies.\n```\nR1 in m 10k\nC1 m 0 1n\nR2 m out 100k\nU1 0 m out OPAMP\n```"}

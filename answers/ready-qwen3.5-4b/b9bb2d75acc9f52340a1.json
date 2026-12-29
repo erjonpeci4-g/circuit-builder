@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Use a multiple feedback active low-pass filter topology with two resistors and two capacitors to achieve a -40 dB/decade roll-off. The cutoff frequency is set by f_c = 1 / (2\u03c0R1(C1 + C2)), and the gain is controlled by the resistor network around the op-amp.\n```\nR1 in a 10k\nR2 a b 10k\nC1 a 0 1n\nC2 b 0 1n\nU1 b out in OPAMP\n```"}

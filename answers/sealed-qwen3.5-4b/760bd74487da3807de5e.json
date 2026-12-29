@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "Use a Schmitt trigger with hysteresis to ensure clean switching and stability; the feedback resistor sets the upper threshold while the input resistor controls the lower threshold.\nThe op-amp switches high when $V_{in} + \\beta V_{out} > V_{ref}$, where $\\beta = R_f / (R_g + R_f)$.\n```\nR1 in out 10k\nR2 out out 100k\nU1 in out out OPAMP\n```"}

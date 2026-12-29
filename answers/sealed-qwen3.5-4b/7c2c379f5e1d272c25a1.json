@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a difference amplifier topology where both inputs connect to the inverting node via matched resistors to cancel common-mode signals.\nThe gain formula is $A_v = R_f / R_{in}$, so with $R_f = 10k$ and $R_{in} = 2k$, the gain is 5 (14 dB).\n```\nR1 in m 2k\nR2 in2 m 2k\nR3 m out 10k\nR4 m 0 2k\nU1 0 m out OPAMP\n```"}

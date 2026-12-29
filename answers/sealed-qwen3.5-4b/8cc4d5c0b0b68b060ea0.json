@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use two non-inverting op-amp stages to achieve a total gain of 100 with a bandwidth extending to 20 kHz.\nGain = 1 + Rf/Rg for each stage, requiring a gain of ~10 per stage using 90k feedback and 9k input resistors.\n```\nR1 in fb1 9k\nR2 fb1 out1 90k\nR3 fb2 9k\nR4 out1 fb2 90k\nU1 in fb1 out1 OPAMP\nU2 fb2 out out OPAMP\n```"}

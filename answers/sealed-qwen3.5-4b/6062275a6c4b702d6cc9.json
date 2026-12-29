@@ -1,0 +1,1 @@
+{"seed": 203, "answer": "Use an NPN transistor with the 3.3 V input at the base and a resistor to limit base current to about 0.3 mA.\nThe collector resistor sets the LED current: R = (9 - 2) / 5 mA = 1.4 k\u03a9.\n```\nR1 in b 0.47k\nR2 vcc c 1.4k\nQ1 b c e NPN\n```"}

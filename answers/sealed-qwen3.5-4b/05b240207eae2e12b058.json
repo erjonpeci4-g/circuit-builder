@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "One capacitor blocks DC and the heavy 10k load to set the corner frequency at 5 kHz while the op-amp buffers the signal. The formula is $f_c = 1 / (2 \\pi R C)$, so with $R = 10k$ and $f_c = 5k$, $C = 3.18n$.\n```\nU1 in out out OPAMP\nC1 in out 3n2\n```"}

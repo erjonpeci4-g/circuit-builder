@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Using a voltage divider with the 100k load, the total lower resistance is approximately 110k ohms, requiring a top resistor of roughly 220k ohms to achieve 1.8V.\nThe current drawn from the supply is V/R_top = 5V/220k\u03a9 \u2248 22.7 \u00b5A, which is well under the 1 mA limit.\n```\nR1 vcc out 220k\n```"}

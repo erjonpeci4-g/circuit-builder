@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use a current mirror with a reference resistor to set a stable current independent of the load resistance.\nThe reference current is $I_{ref} = V_{cc} / R_{ref}$, and this current is mirrored to the load branch by a PNP transistor.\n```\nR1 vcc ref 4.5k\nQ1 vcc b e PNP\nR2 ref out 4.5k\n```"}

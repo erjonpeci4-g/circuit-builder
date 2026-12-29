@@ -1,0 +1,1 @@
+{"seed": 1101, "answer": "A transistor in a common-emitter configuration with a fixed base current ensures constant collector current regardless of the load resistance.\nThe collector current is determined by $I_C \\approx \\beta \\cdot I_B$, where a base resistor sets $I_B$ to maintain $I_C$ at 2 mA.\n```\nR1 vcc b 10k\nR2 b 0 100\nQ1 vcc out e NPN\n```"}

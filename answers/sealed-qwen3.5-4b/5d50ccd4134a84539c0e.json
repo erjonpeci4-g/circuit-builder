@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use a differential amplifier with gain of 5 to scale the small signal, then clamp the amplified output to \u00b10.9 V using two diodes in series with the output.\n```\nR1 in p 20k\nR2 0 p 20k\nU1 p m out OPAMP\nD1 out 0 1N4148\nD2 0 out 1N4148\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "Connect \"in\" and \"in2\" to the + input via equal resistors so common modes cancel, then set Rf/Rg = 4 for a non-inverting gain of 5.\nGain = 1 + Rf/Rg = 5, so Rf = 34k and Rg = 6.8k (using 4.7k and 10k approximations) from output to - input and ground to - input.\n```\nR1 in p 10k\nR2 in2 p 10k\nR3 p out 34k\nR4 p 0 6.8k\nU1 p p out OPAMP\n```"}

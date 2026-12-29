@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a difference amplifier where R1 and R2 connect \"in\" and \"in2\" to the - input, and Rf and Rg connect the output and - input to ground, achieving a gain of Rf/R1 = 5.\n```\nR1 in m 2k\nR2 in2 m 2k\nR3 m out 10k\nR4 m 0 2k\nU1 0 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use a Schottky diode to reduce the forward voltage drop to roughly 0.2 V instead of 0.6 V.\nThe output voltage is determined by the supply voltage minus the diode drop: $V_{out} = V_{cc} - V_D$.\n```\nR1 in vcc 1k   resistor\nD1 in out 1N5711 diode\nC1 in 0 100n   capacitor\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a differential amplifier configuration where the shared signal cancels out and the difference is amplified by a gain of 5.\nGain = Rf / Rg, so with Rf = 50k and Rg = 10k, the circuit achieves the required 5x amplification for the difference.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m fb 50k\nR4 fb out 10k\nU1 in m fb out OPAMP\n```"}

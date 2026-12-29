@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "One resistor in series and one capacitor to ground to create a high-pass filter. The -3dB corner is f = 1 / (2 pi R C), so with C=10n, R = 1/(2*pi*300*10n) \u2248 53k.\n```\nR1 in out 56k\nC1 out 0 10n\n```"}

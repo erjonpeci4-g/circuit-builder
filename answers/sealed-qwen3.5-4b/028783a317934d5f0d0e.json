@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Set the first input resistor to 10k for a gain of 1 (6 dB) and the second to 3.33k for a gain of 3 (9.54 dB) to meet the magnitude requirements.\nUse the formula Gain = -Rf/Rin, choosing Rf = 10k and Rin values of 10k and 3.33k respectively.\n```\nR1 in m 10k\nR2 in2 m 3333\nR3 m out 10k\nU1 0 m out OPAMP\n```"}

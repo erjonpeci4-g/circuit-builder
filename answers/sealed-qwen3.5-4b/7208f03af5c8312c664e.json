@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "Use a difference amplifier where the shared signal appears at both inputs to create a gain of zero for common modes. Gain = Rf / Rg for the differential signal, so Rf = 33k and Rg = 10k to achieve ~14.5 dB.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 33k\nU1 0 m out OPAMP\n```"}

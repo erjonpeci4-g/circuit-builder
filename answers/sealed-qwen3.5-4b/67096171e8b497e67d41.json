@@ -1,0 +1,1 @@
+{"seed": 2006, "answer": "Use a multiple-feedback high-pass filter with a feedback capacitor and a shunt resistor to achieve the required slope. The cutoff frequency is f_c = R / (2 * pi * C), and we set R=10k and C=79.6n for f_c=200Hz.\n```\nR1 in a 10k\nR2 out a 10k\nC1 a 0 79.6n\n```"}

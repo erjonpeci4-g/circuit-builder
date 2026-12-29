@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "A notch filter using a series LC tank circuit (1.5kH L in series with 130n H C in series) followed by a resistor to ground. The resonant frequency is f = 1 / (2 * pi * sqrt(L * C)).\n```\nL1 in a 1.5kH\nC1 a out 130n\nR1 out 0 10k\n```"}

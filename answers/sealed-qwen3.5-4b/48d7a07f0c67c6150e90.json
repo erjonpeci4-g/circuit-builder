@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use an active high-pass filter with a resistor from input to op-amp and capacitor from output to ground to set the corner frequency near 5 kHz.\nThe gain at 5 kHz is -3 dB and at 50 kHz is 0 dB, satisfying the attenuation requirement for high frequencies.\n```\nU1 in out out OPAMP\nR1 in out 10k\nC1 out 0 3n\n```"}

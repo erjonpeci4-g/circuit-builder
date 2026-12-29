@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "A multiple-feedback high-pass filter uses two resistors and two capacitors to achieve a cutoff at 200 Hz with a slope of 40 dB/decade. The cutoff frequency is defined by f = 1 / (2 pi R1 C1) where R1 is the input resistor and C1 is the input capacitor.\n```\nR1 in a 796\nC1 in 0 16n\nR2 a b 10k\nC2 b 0 796\nU1 a b out OPAMP\n```"}

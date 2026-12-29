@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "A multiple-feedback high-pass filter with two capacitors provides the required steep roll-off (order 2). The cutoff frequency is approx f_c = R / (2 * pi * C) for identical components, so with R=10k and C=8uF, the transition occurs right at 200 Hz.\n```\nC1 in a 8uF\nC2 a out 8uF\nR1 in out 10k\nR2 a 0 10k\nU1 a out out OPAMP\n```"}

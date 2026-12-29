@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a unity-gain buffer to isolate the input from the heavy load, then add a high-pass filter to cut frequencies below 5 kHz.\nThe buffer uses `U1` with inputs `in` to `+` and `out` to `-`, while the filter uses `R1` and `C1` with cutoff `f = 1 / (2 * pi * R * C) \u2248 3.18k`.\n```\nU1 in out out OPAMP\nR1 in out 5k\nC1 in 0 3.3n\n```"}

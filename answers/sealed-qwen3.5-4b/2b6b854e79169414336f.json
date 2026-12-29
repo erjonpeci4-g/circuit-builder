@@ -1,0 +1,1 @@
+{"seed": 3004, "answer": "Use an NPN transistor with its base connected to \"in\", collector to the LED, and emitter to ground to switch the circuit.\nThe base resistor sets the current limit: Rb = (3.3 - 0.7) / 0.5 mA = 5 k\u03a9.\n```\nR1 in b 5k\nQ1 c b e NPN\nR2 vcc c 470\n```"}

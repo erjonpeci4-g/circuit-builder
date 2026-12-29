@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "A multiple-feedback active filter with two capacitors and two resistors provides a steep roll-off. The cutoff frequency is set by f = 1 / (2\u03c0RC), and the -40dB/decade slope requires specific resistor ratios to the feedback nodes.\n```\nR1 in a 10k\nR2 a b 10k\nC1 b out 4.7n\nC2 b 0 4.7n\nR3 out a 10k\nU1 b out out OPAMP\n```"}

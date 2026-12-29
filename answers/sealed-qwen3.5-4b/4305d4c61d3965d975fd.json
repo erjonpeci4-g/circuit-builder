@@ -1,0 +1,1 @@
+{"seed": 1202, "answer": "To maintain a constant current of 2 mA from 9 V to a variable load (100 \u03a9 to 2 k\u03a9), a current mirror using a BJT and a reference resistor is used. The reference resistor sets the base-emitter voltage to establish the target current: R_ref = (Vcc - Vbe) / I_ref.\n```\nR1 vcc base 4.05k\nQ1 base emitter collector NPN\nR2 emitter 0 1k\n```"}

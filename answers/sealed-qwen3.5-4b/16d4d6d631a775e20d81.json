@@ -1,0 +1,1 @@
+{"seed": 3004, "answer": "Use a difference amplifier where both inputs connect to the - input via equal resistors, and the output feedback is set to provide a gain of 5.\nGain = 5, so Rf = 20k and Rin = 4k. Rf connects output to - input, and two 4k resistors connect in and in2 to the - input.\n```\nR1 in m 4k\nR2 in2 m 4k\nR3 out m 20k\nU1 0 m out OPAMP\n```"}

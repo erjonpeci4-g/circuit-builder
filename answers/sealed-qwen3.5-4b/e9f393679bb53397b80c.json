@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "The divider sets Vout = Vcc * Rb / (Ra + Rb) while the load in parallel with Rb reduces the total current draw to under 2 mA.\n```\nR1 vcc out 5.1k\nR2 out 0 3k\n```"}

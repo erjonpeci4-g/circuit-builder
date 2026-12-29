@@ -1,0 +1,1 @@
+{"seed": 4001, "answer": "R1 vcc out 10k creates a voltage divider that sets the base voltage to 1.8V, calculated as $V_{base} = 3.3V \\times \\frac{10k}{10k+10k}$.\nQ1 out b e NPN uses this 1.8V base voltage to source a steady 1.8V at the emitter with a low output impedance.\n```\nR1 vcc out 10k\nQ1 out b e NPN\n```"}

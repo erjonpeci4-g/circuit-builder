@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "Use a series capacitor to block low frequencies and a shunt capacitor to attenuate the 50 Hz hum. The attenuation at 50 Hz is $20 \\log_{10}(50/500) \\approx -14$ dB when the shunt capacitor creates a low-pass filter with a corner at 500 Hz.\n```\nC1 in a 0.47u\nR1 a 0 10k\nC2 a out 0.47u\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use an NPN transistor as a switch with the 3.3 V input at the base, a resistor to limit base current to ~0.5 mA, and a large resistor in series with the LED to drop the voltage and limit current to ~4.5 mA when saturated.\n```\nR1 in b 750\nQ1 b c e NPN\nR2 vcc leda 1500\nLEDa out 0\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "A transistor in common-emitter mode with a fixed base voltage and a low collector resistor maintains roughly 2 mA regardless of the load.\n```\nR1 vcc b 5k\nR2 b 0 1k\nQ1 vcc out e NPN\n```"}

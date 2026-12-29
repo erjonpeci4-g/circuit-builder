@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a current sink transistor with an emitter resistor to set the current regardless of load resistance: $I_E \\approx V_{EE} / R_E$ where $V_{EE}$ is the voltage across the emitter resistor.\n```\nR1 out 0 2k5\nQ1 vcc b e NPN\n```"}

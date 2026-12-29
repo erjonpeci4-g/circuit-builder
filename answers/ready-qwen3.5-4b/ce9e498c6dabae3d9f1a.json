@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "The output voltage rises as $V(t) = V_{in}(1 - e^{-t/RC})$, so setting $2.5 = 5(1 - e^{-0.5/RC})$ yields $RC \\approx 427$ ms. With a 10 nF capacitor, the required resistor is about 43 k\u03a9.\n```\nR1 in out 43k\nC1 out 0 10n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "A phase shift of -90 degrees at 1 kHz is achieved by a single-pole low-pass filter where the corner frequency is 1/2\u03c0RC.\n```\nU1 in fb out OPAMP\nR1 fb 0 3.2k\nC1 fb in 20n\nR2 out fb 1k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a voltage divider where the output voltage is set by the ratio of the lower resistor to the total resistance, accounting for the 10k load.\nFormula: $V_{out} = V_{cc} \\times \\frac{R_{lower}}{R_{upper} + R_{lower}} + V_{cc} \\times \\frac{R_{upper}}{R_{upper} + R_{lower}}$\n```\nR1 vcc out 47k\nR2 out 0 22k\n```"}

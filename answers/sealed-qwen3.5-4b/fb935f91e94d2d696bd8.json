@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "A phase shifter network using a resistor and capacitor creates the required 90-degree lag at 1 kHz. The transfer function magnitude is 1, and the phase shift is -atan(\u03c9RC), so R*C = 1/(4\u03c0*1000) \u2248 80 \u00b5s.\n```\nU1 in fb out OPAMP\nR1 in fb 10k\nC1 fb 0 80u\n```"}

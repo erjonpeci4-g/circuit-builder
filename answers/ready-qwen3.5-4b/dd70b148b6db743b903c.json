@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The circuit is a non-inverting amplifier with gain of 3, calculated as $Gain = 1 + R_f/R_g = 3$, requiring $R_f = 20k$ and $R_g = 10k$.\n```\nR1 in m 10k\nR2 out m 20k\nU1 m m out OPAMP\n```"}

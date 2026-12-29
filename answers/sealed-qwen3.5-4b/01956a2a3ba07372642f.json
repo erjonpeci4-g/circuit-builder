@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "Use a difference amplifier where the two inputs have equal resistors to the inverting input, and the output feeds back with a gain of 4 to achieve a 20x differential gain (13.5-14.5 dB). The formula is Gain_diff = Rf/R and Gain_common = 0.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 40k\nU1 0 m out OPAMP\n```"}

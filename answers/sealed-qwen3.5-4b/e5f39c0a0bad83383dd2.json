@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "A notch filter at 50 Hz uses a series capacitor and a parallel resistor to create a high-Q rejection. The resonant frequency is f = 1 / (2\u03c0\u221a(R_series * C)). With R = 1k and C = 1.5n, the gain at 50 Hz is roughly -20 dB.\n```\nC1 in a 1.5n\nR1 a out 1k\n```"}

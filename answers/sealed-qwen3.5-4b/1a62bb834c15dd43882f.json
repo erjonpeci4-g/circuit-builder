@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "A transistor acts as a switch controlled by the weak input, pulling the LED node to ground to cut current when active. The base resistor limits input current to 0.5 mA: R = 3.3V / 0.5mA = 6.6k ohms.\n```\nR1 in b 6600\nQ1 b r e NPN\nR2 vcc r 220\n```"}

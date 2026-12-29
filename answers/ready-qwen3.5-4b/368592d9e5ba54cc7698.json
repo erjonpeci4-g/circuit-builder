@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "To pass 2.5V (half of 5V) after 100ms, the RC time constant must be 144ms, achieved with a 100k resistor and 1.44uF capacitor (or 100k and 1uF with a slight timing margin).\n```\nR1 in out 100k\nC1 out 0 1u\n```"}

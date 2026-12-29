@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A transistor acts as a constant current source where collector current is set by the emitter resistor.\n```\nQ1 vcc out e NPN\nR1 out 0 4.5k\n```"}

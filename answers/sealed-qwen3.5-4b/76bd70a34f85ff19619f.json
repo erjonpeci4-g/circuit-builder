@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "Use a Multiple Feedback (MFB) active high-pass filter with two op-amp feedback loops to achieve a steep rolloff. The cutoff frequency is set by R2, R3, C1, and C2 using f = 1 / (2\u03c0 * R2 * C1).\n```\nR1 in a 1k\nC1 a 0 10n\nR2 a b 10k\nR3 b out 10k\nC2 out 0 1n\nU1 b a out OPAMP\n```"}

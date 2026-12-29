@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "A high-pass filter using an op-amp in a non-inverting configuration with an input series capacitor and a feedback resistor network. The cutoff frequency is f = 1 / (2\u03c0RC), and the gain is set by the feedback resistors to 1 dB at the target band.\n```\nC1 in a 100n\nR1 a p 32k\nR2 p out 32k\nU1 a p out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use a PNP transistor with its emitter at the supply to provide a constant current source independent of the load resistance.\nThe emitter current is set by the resistor to ground: $I_E \\approx V_{EE} / R_E$, where $V_{EE}$ is the negative supply voltage.\n```\nQ1 vcc in 0 NPN\nR1 0 vcc 4.5k\n```"}

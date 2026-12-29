@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "Use an NPN transistor with base resistor R1 to limit base current to under 0.5 mA from the 3.3 V input while driving the 9 V LED through R2.\nFormula: R1 = (3.3 - 0.7) / 0.5 mA = 5.2 k\u03a9 and R2 = (9 - 2) / 5 mA = 1.4 k\u03a9.\n```\nR1 in b 5.2k\nR2 vcc out 1.4k\nQ1 b c e NPN\n```"}

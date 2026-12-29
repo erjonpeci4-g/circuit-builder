@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use an op-amp in a precision half-wave rectifier configuration with a diode in the feedback loop to clamp the negative swing and an input resistor to set the gain so the peak output is 0.2 V.\n```\nR1 in a 20k\nD1 a b 1N4148\nR2 b c 200k\nU1 c a d OPAMP\nR3 d b 200k\n```"}

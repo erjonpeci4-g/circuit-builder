@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use a current mirror or op-amp reference to set a constant current independent of load resistance variations.\nThe reference current is set by a resistor to a stable voltage, and a transistor replicates this current to the output node.\n```\nR1 out 0 4.7k\nQ1 vcc out b e NPN\nR2 vcc b 2.5k\n```"}

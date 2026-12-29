@@ -1,0 +1,1 @@
+{"seed": 1103, "answer": "A constant current source using an op-amp and a sense resistor ensures the current is set by $I = V_{ref} / R_{sense}$ regardless of the load resistance.\n```\nR1 vcc out 100k\nU1 vcc out out OPAMP\nR2 out out 0.1k\n```"}

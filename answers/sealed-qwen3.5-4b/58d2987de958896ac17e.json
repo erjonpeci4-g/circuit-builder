@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a PNP transistor with its emitter at vcc and base connected to the input via a large resistor to limit base current to ~0.5 mA. The LED current is set by the ratio of the emitter resistor to the input resistor: $I_{LED} \\approx (V_{CC} - V_{BE} - V_{LED}) / R_E$.\n```\nR1 in b 100k\nR2 e b 470\nQ1 vcc b e PNP\nD1 vcc out 1N4148\n```"}

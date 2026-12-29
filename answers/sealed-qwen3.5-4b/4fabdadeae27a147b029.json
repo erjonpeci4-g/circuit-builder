@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "A multiple feedback notch filter: two resistors and two capacitors create a zero at the cutoff frequency with a slope of -40 dB/decade. The quality factor Q = 100 Hz / 200 Hz = 0.5, so C1 = 1 / (2 * pi * 200 * 200 * Q) = 2.0nF and R1 = 1 / (2 * pi * 200 * 200) = 4.0k.\n```\nR1 in a 4k\nR2 a p 4k\nC1 in 0 2n\nC2 a out 2n\nU1 p in a out OPAMP\n```"}

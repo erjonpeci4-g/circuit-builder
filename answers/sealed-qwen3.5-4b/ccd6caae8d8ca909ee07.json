@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "This circuit uses a non-inverting amplifier with a high-pass filter to select the 1 kHz tone and boost it by about 3x (approx 9.5 dB). The input impedance is set to 10k for the op-amp input, and the gain formula is $1 + R_f/R_{in}$.\n```\nR1 in m 10k\nR2 m 0 10k\nR3 m out 10k\nC1 in m 0 10n\nU1 0 m out OPAMP\n```"}

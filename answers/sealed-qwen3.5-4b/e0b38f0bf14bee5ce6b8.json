@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use a high-pass filter to block low-frequency noise while letting the 5 kHz signal pass to the heavy load.\nThe cutoff frequency is $f_c = \\frac{1}{2\\pi RC}$, setting R to 10k and C to 3n gives a cutoff near 5 kHz.\n```\nR1 in out 10k\nC1 in 0 3n\n```"}

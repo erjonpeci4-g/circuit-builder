@@ -1,0 +1,1 @@
+{"seed": 202, "answer": "Use an NPN transistor with the 3.3V input at the base to switch the 9V supply current through the LED.\nThe base resistor sets the current limit: R = (3.3 - 0.7) / 0.5 mA = 5.2 k\u03a9.\n```\nR1 in b 5200\nQ1 b out e NPN\n```"}

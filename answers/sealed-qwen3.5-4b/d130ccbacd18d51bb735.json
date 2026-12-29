@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "The PNP transistor acts as a switch controlled by the weak input pin, and a resistor sets the LED current: $I_{LED} \\approx (9 - 2) / R = 4 \\text{ mA}$.\n```\nQ1 vcc in out PNP\nR1 in 0 51k\nR2 vcc out 1.8k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "A resistor divider sets the op-amp threshold at 1.5 V (half of 5 V) so the output flips at the midpoint of your required 1 V to 4 V range. The output transitions slowly via a passive RC network from the op-amp to the load, controlled by a large time constant.\n```\nR1 in r 10k\nR2 r 0 10k\nU1 in r out OPAMP\nR3 out load 1M\nC1 out load 100u\n```"}

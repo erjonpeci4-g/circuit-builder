@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "Use a voltage divider to set a base voltage, then a transistor acts as a constant current source to maintain 2 mA regardless of the load.\nFormula: Vb = 0.7 V, R1 = (9-0.7)/2mA = 4.15k, R2 = 0.7/2mA = 350 ohm, Rc = (9-Vc)/2mA where Vc is load voltage.\n```\nR1 vcc b 4.15k\nR2 b 0 350\nQ1 b vcc out PNP\n```"}

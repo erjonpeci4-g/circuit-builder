@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To pass frequencies above 50 Hz with a -3dB point, I use a high-pass filter where the corner frequency is $f_c = 1 / (2 \\pi R C)$. Setting $C = 10n$ and solving for $R$ gives approximately $3.2k\\Omega$.\n```\nC1 in out 10n\nR1 out 0 3.3k\n```"}

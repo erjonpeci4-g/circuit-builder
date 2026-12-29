@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To pass 2.5 V (half of 5 V) after 500 ms, the RC time constant must be approximately 722 ms, so with a 1 \u00b5F capacitor, the resistor should be 722 k\u03a9.\n```\nR1 in out 720k\nC1 in out 1u\n```"}

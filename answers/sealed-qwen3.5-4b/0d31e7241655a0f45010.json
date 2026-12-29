@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "An active high-pass filter with unity gain and a cutoff near 5 kHz will pass the low-frequency signal while attenuating the high-frequency hiss.\nThe formula for the cutoff frequency is $f_c = 1 / (2 \\pi R C)$, which yields $R = 1 / (2 \\pi \\cdot 5000 \\cdot 0.1\\mu) \\approx 3.2 k\\Omega$.\n```\nR1 in out 3.2k\nC1 in 0 0.1u\n```"}

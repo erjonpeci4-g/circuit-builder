@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A 60-degree phase shift at 1 kHz is achieved by a simple RC low-pass filter where the cutoff frequency is set to 1 kHz, ensuring minimal gain loss. The formula for the cutoff frequency is $f_c = 1 / (2 \\pi R C)$.\n```\nR1 in out 39k\nC1 in 0 4n\n```"}

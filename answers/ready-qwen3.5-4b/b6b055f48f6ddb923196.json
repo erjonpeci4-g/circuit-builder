@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A 555 timer or op-amp astable multivibrator oscillates, and the frequency is $f = \\frac{1}{0.693(R_A + 2R_B)C}$ for a standard 555, or $f = \\frac{1}{2RC\\ln(1+\\frac{R_2}{R_1})}$ for an op-amp relaxation oscillator.\n```\nU1 p m out OPAMP\nR1 out m 10k\nR2 p m 10k\nR3 out 0 470k\nC1 p 0 33n\n```"}

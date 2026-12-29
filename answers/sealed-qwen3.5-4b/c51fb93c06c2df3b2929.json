@@ -1,0 +1,1 @@
+{"seed": 2007, "answer": "A constant current source using an op-amp and a reference resistor ensures stable current regardless of load.\nThe current is set by $I = V_{ref} / R_{set}$, where $V_{ref}$ is the op-amp output voltage and $R_{set}$ is the feedback resistor.\n```\nU1 vcc out opamp\nR1 out 0 4.7k\n```"}

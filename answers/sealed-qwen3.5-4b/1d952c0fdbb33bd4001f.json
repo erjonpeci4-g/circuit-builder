@@ -1,0 +1,1 @@
+{"seed": 2007, "answer": "A single-pole low-pass filter creates a phase lag of -90 degrees at high frequencies where the capacitive reactance equals the resistance; using $R=2.2k$ ohms and $C=1u$ F gives a cutoff of 72 Hz, ensuring 1 kHz sees the desired lag.\n```\nU1 in fb out OPAMP\nR1 in fb 2.2k\nC1 fb 0 1u\n```"}

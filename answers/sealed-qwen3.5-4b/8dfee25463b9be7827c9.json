@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use an active high-pass filter with an op-amp to isolate the signal from the heavy 10k load.\nThe transfer function is H(s) = s*R1*C1 / (s*R1*C1 + 1) to achieve the required frequency response.\n```\nR1 in out 10k\nC1 in out 3n\nU1 in out out OPAMP\n```"}

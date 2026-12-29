@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A differential amplifier sets the gain to 2 to scale the small signal, while two back-to-back Zener diodes clamp the output to \u00b10.9 V.\nThe gain formula is $V_{out} = (1 + R_f/R_{in}) \\cdot V_{in}$ and the clamp voltage is $V_{Zener}$.\n```\nR1 in p 10k\nR2 0 p 10k\nD1 out 0 1N4733\nD2 out 0 1N4733\n```"}

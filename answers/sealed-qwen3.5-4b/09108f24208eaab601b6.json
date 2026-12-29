@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Use a precision rectifier circuit with a diode to clip negative signals to 0 V and an op-amp to buffer the result while removing the 0.6 V drop.\n```\nD1 in a 1N4148\nR1 a b 10k\nR2 b vcc 10k\nU1 b m out OPAMP\n```"}

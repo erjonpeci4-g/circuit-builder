@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Use an op-amp in a difference amplifier configuration with matching resistors to reject common-mode signals.\nThe gain is set by R2/R1 = 5, calculated as $V_{out} = (R2/R1) * (V_{in} - V_{in2})$.\n```text\nR1 in - 10k        resistor\nR2 out - 50k       resistor\nU1 - - out OPAMP  op-amp\n```"}

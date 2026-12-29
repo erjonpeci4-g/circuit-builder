@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The signal is amplified non-invertingly with a gain of 3 using the formula Gain = 1 + Rf/Rg. To meet the input resistance requirement, Rg must be 3k ohm, and Rf is set to 2k ohm.\n```\nU1 in fb out OPAMP\nR1 fb 0 3k\nR2 out fb 2k\n```"}

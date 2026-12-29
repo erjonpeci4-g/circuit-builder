@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "To achieve a gain that drops at 6 dB/octave with a specific DC limit, a single-pole high-pass filter with a feedback resistor and an input capacitor is needed. The corner frequency is set using $f_c = 1 / (2 \\pi R C)$ to place the roll-off start point correctly.\n```\nR1 in m 1k\nC1 m out 15.9n\nU1 0 m out OPAMP\n```"}

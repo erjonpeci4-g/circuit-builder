@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "A multiple-feedback active filter topology provides a high-order roll-off. The cutoff frequency is $f_c \\approx 1 / (2\\pi R C)$ and the attenuation slope is determined by the resistor ratios, allowing steep attenuation like 60 dB/decade.\n```\nR1 in p 10k\nR2 p out 10k\nC1 p 0 1n\nC2 p 0 1n\nR3 out n 10k\nR4 n in 10k\nU1 p n out OPAMP\n```"}

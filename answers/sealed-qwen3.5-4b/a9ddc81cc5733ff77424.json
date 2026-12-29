@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "The output voltage is set by a voltage divider where Vout = 3.3 * R2 / (R1 + R2), and R2 must account for the 10k load in parallel.\nTo limit supply current to 2mA, the total resistance from vcc to out must be at least 3.3V/0.002A = 1.65k\u03a9, so R1 is chosen as 1.6k and R2 as 3.3k.\n```\nR1 vcc out 1.6k\nR2 out 0 3.3k\n```"}

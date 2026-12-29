@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Use a non-inverting op-amp stage with a low-pass RC filter at the input to set the corner frequency between the gain requirements.\nThe gain is determined by $1 + R_f/R_{in}$ and the bandwidth by $f_c = 1/(2\\pi R_{in}C)$.\n```\nR1 in m 10k\nC1 m out 1n\nR2 m out 0 10k\nU1 0 m out OPAMP\n```"}

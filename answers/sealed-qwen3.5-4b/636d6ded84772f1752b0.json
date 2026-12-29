@@ -1,0 +1,1 @@
+{"seed": 1102, "answer": "A constant current source using an op-amp and a sense resistor ensures stable current regardless of load resistance changes. The formula for the current is I = Vref / Rsense, where Vref is set by the op-amp configuration and Rsense determines the current value.\n```\nU1 0 out 1 op-amp\nR1 out 0 2.5k\n```"}

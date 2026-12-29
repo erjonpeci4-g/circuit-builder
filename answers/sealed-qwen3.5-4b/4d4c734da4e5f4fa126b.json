@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "A multiple feedback notch filter using an op-amp provides a steep roll-off of 40 dB/decade at the target frequency. The formula for the notch frequency is f0 = 1 / (2 * pi * R1 * C1) where R1 and C1 are selected to place the null at 200 Hz.\n```\nR1 in a 16k\nR2 a 0 16k\nC1 a out 5n\nC2 out 0 5n\nU1 p a out OPAMP\n```"}

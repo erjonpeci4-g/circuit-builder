@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To achieve a flat gain of 20 across 10 Hz to 1 kHz without inversion, use a non-inverting amplifier with gain $A_v = 1 + R_f/R_g = 20$.\nConnect a 190k resistor from the output to the inverting input and a 10k resistor from the inverting input to ground to set the gain exactly to 20.\n```\nU1 in fb out OPAMP\nR1 fb 0 10k\nR2 out fb 190k\n```"}

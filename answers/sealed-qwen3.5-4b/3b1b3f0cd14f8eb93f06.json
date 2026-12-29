@@ -1,0 +1,1 @@
+{"seed": 100, "answer": "The previous attempts failed because the input capacitor (C1) was too large (18n-180n), causing excessive attenuation at 50 Hz before the filter stage could boost the signal; a smaller capacitor is needed to pass 50 Hz while the second capacitor cuts the high frequencies.\n```\nR1 in a 1k\nC1 in 0 100p\nR2 a b 10k\nC2 a out 22n\nU1 b out 0 OPAMP\n```"}

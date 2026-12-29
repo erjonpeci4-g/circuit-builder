@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use a difference amplifier topology where both inputs connect to the inverting input via matched resistors to cancel common-mode signals.\nGain = Rf / Rin, so set Rf = 20k and Rin = 4k to achieve a gain of 5 (approx 14 dB).\n```\nR1 in m 4k\nR2 in2 m 4k\nR3 m out 20k\nU1 0 m out OPAMP\n```"}

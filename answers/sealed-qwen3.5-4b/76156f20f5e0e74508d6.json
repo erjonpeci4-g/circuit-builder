@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Use an inverting integrator where the phase shift at 1 kHz approaches -90 degrees; the formula for the phase angle $\\phi$ is $\\arctan(-\\omega RC)$.\n```\nU1 in inv out OPAMP\nR1 inv 0 10k\nC1 inv out 1u\n```"}

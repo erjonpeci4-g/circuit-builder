@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A capacitor charges through a resistor to reach half the supply voltage after a time $t \\approx 0.69 RC$; for $t=500$ ms and $V_{peak}=5$ V, we need $RC \\approx 725$ ms, so using $R=72.5k$ and $C=10n$ satisfies the requirement.\n```\nR1 in out 72.5k\nC1 out 0 10n\n```"}

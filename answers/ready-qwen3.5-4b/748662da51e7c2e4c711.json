@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The circuit uses a non-inverting amplifier with gain $1 + R_f/R_{in} = 3$, requiring $R_f \\approx 20k\\Omega$ and $R_{in} \\approx 6.67k\\Omega$.\n```\nR1 in fb 6.8k\nR2 fb out 20k\nU1 in fb out OPAMP\n```"}

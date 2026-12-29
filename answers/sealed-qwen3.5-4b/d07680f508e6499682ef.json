@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use an op-amp as a precision rectifier with a diode in the feedback loop to clip negative signals and boost the positive peak to match the 0.2 V input amplitude, then scale the result down to the required average level.\n```\nD1 in a 1N4148\nR1 a m 2k\nU1 m in+ a - out\nR2 out 0 1k\n```"}

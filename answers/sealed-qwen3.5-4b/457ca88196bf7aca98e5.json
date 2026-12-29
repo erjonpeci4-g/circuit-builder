@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a series capacitor to block low frequencies and a shunt capacitor across the output to form a high-pass filter with a cutoff around 100 Hz. The cutoff frequency is calculated as f = 1 / (2 * pi * R * C).\n```\nC1 in out 10n\nR1 out 0 8k\n```"}

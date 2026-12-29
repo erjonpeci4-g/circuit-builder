@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "R = (Vcc - Vout) * (Rload + R) / Vload implies using a voltage divider where Rb/(Ra+Rb) \u2248 0.8, but the load pulls the voltage down, so we need a very large Ra to limit current.\n```\nR1 vcc out 500k\n```"}

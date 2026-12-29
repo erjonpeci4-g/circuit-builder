@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use an active low-pass filter with a high input impedance to drive the 10k load while attenuating frequencies above the cutoff.\nThe cutoff frequency is $f_c = 1 / (2 \\pi R C)$; setting $R=10k\\Omega$ and $C=32nF$ gives $f_c \\approx 5000$ Hz, meeting the gain requirements.\n```\nU1 in out out OPAMP\nR1 in out 10k\nC1 out 0 32n\n```"}

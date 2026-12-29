@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A high-pass filter blocks the 50 Hz hum while passing 5 Hz and 500 Hz. The cutoff frequency is calculated as $f_c = 1 / (2 \\pi R C)$, setting $R=100\\text{k}$ and $C=32\\text{n}$ yields $f_c \\approx 50\\text{Hz}$.\n```\nR1 in a 100k\nC1 a 0 32n\n```"}

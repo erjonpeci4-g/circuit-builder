@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "To delay the output reaching 2.5 V (half of 5 V) by 5 ms, the RC time constant must satisfy $\\tau = R \\cdot C = \\ln(2) \\cdot t_{50\\%} \\approx 3.46$ ms.\n```\nR1 in out 1k\nC1 out 0 3.5u\n```"}

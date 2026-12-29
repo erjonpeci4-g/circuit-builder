@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Two feedback paths set the gain at 0.1 Hz to 40 dB and 1 kHz to 0 dB using an inverting summing amplifier. The high-frequency gain is controlled by the ratio of the feedback resistor to the input resistor for 1 kHz.\n```\nR1 in 0 10k\nR2 in 0 10k\nR3 in 0 100k\nRf out 0 10k\nU1 0 m out OPAMP\n```"}

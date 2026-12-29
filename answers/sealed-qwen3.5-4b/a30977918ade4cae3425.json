@@ -1,0 +1,1 @@
+{"seed": 1201, "answer": "The previous circuit failed because the PNP transistor's emitter was tied to VCC (9V) while the input was only 3.3V, preventing the base-emitter junction from turning on; the transistor needs a ~0.7V potential difference across its base-emitter to conduct.\n```\nR1 in b 47k\nR2 b e 1k\nQ1 vcc b e PNP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2006, "answer": "A PNP transistor acts as a switch: the base current is $I_B \\approx 3.3 \\text{V} / R_1$, and the collector current is $I_C \\approx \\beta I_B$.\n```\nR1 in b 3.3k\nQ1 vcc b c PNP\n```"}

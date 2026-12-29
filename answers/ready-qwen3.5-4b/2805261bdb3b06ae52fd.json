@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a Schmitt trigger op-amp configuration with an RC timing loop where the frequency is $f = 1 / (2RC \\ln(1+2R_{set}/R_{fb}))$, setting $R=10k$ and $C=2n$ yields roughly 440 Hz while the $\\pm 2.5$ V rails provide 5 V peak-to-peak swing.\n```\nU1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 10k\nC1 m 0 2n\n```"}

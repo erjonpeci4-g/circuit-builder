@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "The circuit uses a difference amplifier with matched resistors to cancel common-mode signals. Gain = Rf / Rin, so Rf = 10k and Rin = 2k gives a gain of 5.\n```\nR1 in a 2k\nR2 in2 a 2k\nR3 out a 10k\nU1 a m out OPAMP\n```"}

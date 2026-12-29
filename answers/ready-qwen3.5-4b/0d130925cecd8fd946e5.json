@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A non-inverting amplifier with gain 5 requires a feedback resistor of 20k and a ground resistor of 10k, since Gain = 1 + Rf/Rg.\n```\nU1 in fb out OPAMP\nR1 fb 0 10k\nR2 out fb 20k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "The output voltage rises as $V(t) = V_{in}(1 - e^{-t/RC})$; to reach 2.5 V (half of 5 V) at 50 ms, the time constant $RC$ must be 50 ms. With a 1 \u03bcF capacitor, the required resistance is $R = 50 k\\Omega$.\n```\nR1 in out 50k\nC1 out 0 1u\n```"}

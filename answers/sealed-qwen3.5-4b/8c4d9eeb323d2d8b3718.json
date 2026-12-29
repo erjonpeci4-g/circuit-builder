@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "A multiple-feedback active filter with two capacitors and resistors set the pole at 1 kHz and the zero to achieve 40dB/decade roll-off. Using R=10k and C=15.9n creates a -3dB point at 1kHz, and the second pole at 10kHz ensures 4kHz is attenuated to the required level.\n```\nR1 in a 10k\nR2 a p 10k\nC1 a out 15.9n\nC2 p 0 15.9n\nU1 p out out OPAMP\n```"}

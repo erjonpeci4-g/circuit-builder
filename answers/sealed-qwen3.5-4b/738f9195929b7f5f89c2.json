@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A high-pass filter with a corner frequency of 100 Hz will block 1 kHz and boost very low frequencies. The gain at 0.1 Hz is determined by the ratio of the capacitor's reactance to the resistor, while the gain at 1 kHz is near zero.\n```\nR1 in m 10k\nC1 m 0 1.6n\n```"}

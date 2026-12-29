@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in 0 10k        resistor between in and 0\nC1 in 0 1uF        capacitor\nU1 0 in - out out  op-amp\nR2 out 0 100k      feedback resistor for gain\nR3 out - 10k       resistor from output to negative input for stability\nR4 - 0 10k         resistor from negative input to ground"}

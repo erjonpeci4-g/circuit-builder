@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A double-pole active filter using an op-amp provides the required steeper roll-off. The cutoff frequency is set by f = 1 / (2 pi R C), and with R = 22k and C = 72n, the response meets the attenuation specs.\n```\nR1 in a 22k\nR2 a p 22k\nC1 a out 72n\nC2 p 0 72n\nU1 p in out OPAMP\n```"}

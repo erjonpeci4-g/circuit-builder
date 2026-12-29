@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A resistor divider sets the voltage at the midpoint: $V_{out} = V_{cc} \\cdot \\frac{R_2}{R_1 + R_2 + R_{load}}$. Choosing $R_1=10k\\Omega$ and $R_2=27k\\Omega$ yields approximately 1.81 V with the 100k load, and the total current draw is roughly 0.18 mA.\n```\nR1 vcc out 10k\nR2 out 0 27k\n```"}

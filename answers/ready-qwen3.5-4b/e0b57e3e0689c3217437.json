@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A 2nd-order active low-pass filter (Sallen-Key) provides the required twice-steep roll-off. The cutoff frequency is set by $f_c = \\frac{1}{2\\pi RC}$, using $R=16k\\Omega$ and $C=10nF$ to place the corner at roughly 1 kHz.\n```\nR1 in a 16k\nR2 a b 16k\nC1 a 0 10n\nC2 b out 10n\nU1 a b out OPAMP\n```"}

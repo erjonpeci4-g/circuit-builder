@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use a non-inverting op-amp stage for gain of 100 since one stage is insufficient for 20 kHz bandwidth, and set resistors so Rf/Rg=99.\nGain = 1 + Rf/Rg = 100, so Rf = 99k and Rg = 1k; add input/output capacitors for stability and bias.\n```\nC1 in fb 10u\nU1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 99k\nC2 out 0 10u\n```"}

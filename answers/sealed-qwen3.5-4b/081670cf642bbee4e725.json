@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Use a single-pole low-pass active filter with an op-amp integrator stage to roll off gain linearly with frequency. The gain in dB is $20 \\log_{10}(\\frac{f_{pole}}{f})$, setting $f_{pole}$ to 100 Hz to meet the 19-21 dB requirement at 100 Hz and the -1 dB requirement at 1 kHz.\n```\nR1 in m 1.6k\nR2 m out 33k\nC1 m 0 10u\nU1 0 m out OPAMP\n```"}

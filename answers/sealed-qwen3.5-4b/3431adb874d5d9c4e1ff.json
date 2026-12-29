@@ -1,0 +1,1 @@
+{"seed": 103, "answer": "Use an active low-pass filter with a gain of 10 (20 dB) at the target frequency. The -3dB point is set to 1 kHz, so gains above this frequency drop below the 19 dB limit.\n```\nR1 in m 1.6k\nR2 m out 100k\nC1 out 0 16n\n```"}

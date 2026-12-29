@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "Use a Sallen-Key topology with resistors R1=10k and R2=100k to set the 10x gain and corner frequency to 1 kHz.\n```\nR1 in m 10k\nR2 m m 100k\nC1 m 0 1n\nC2 m m 1n\nU1 0 m out OPAMP\n```"}

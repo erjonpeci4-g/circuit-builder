@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a non-inverting op-amp with feedback to achieve the required gain while handling the bandwidth with a single stage, since a gain of 100 (40 dB) is feasible for modern op-amps at 20 kHz. The gain formula is $A_v = 1 + R_f/R_g$, so with a target gain of 100, we set $R_f = 99k$ and $R_g = 1k$.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nR2 out fb 99k\n```"}

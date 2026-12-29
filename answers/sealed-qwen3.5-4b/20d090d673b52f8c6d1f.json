@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Two back-to-back Zener diodes clamp the voltage at \u00b10.9 V while the resistor sets the gain for small signals using the formula V_out = (R2/(R1+R2)) * V_in.\n```\nD1 in 0 0.9 ZENER\nD2 in 0 0.9 ZENER\nR1 in 0 10k\nR2 0 out 10k\n```"}

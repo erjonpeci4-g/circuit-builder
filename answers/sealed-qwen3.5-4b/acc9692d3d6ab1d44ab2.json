@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "The circuit uses an inverting op-amp configuration where the input resistor sets the high impedance and the feedback resistor sets the gain. Gain magnitude = Rf / Rin, so with Rin = 45k and target gain ~4.7, Rf must be approximately 211.5k.\n```\nR1 in m 45k\nR2 m out 211k\nU1 0 m out OPAMP\n```"}

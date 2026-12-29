@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use two back-to-back diodes to clamp the output to roughly \u00b10.6 V, then add a series resistor to limit the voltage drop so that 0.2 V input yields ~0.19 V output.\nThe circuit uses a series resistor R1 and two diodes D1, D2 between output and ground/vcc to set the clamp levels.\n```\nD1 out 0 1N4148\nD2 out vcc 1N4148\nR1 in out 1k\n```"}

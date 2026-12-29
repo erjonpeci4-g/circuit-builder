@@ -1,0 +1,1 @@
+{"seed": 3003, "answer": "R1 in out 10k sets a high gain for the low frequencies near 100 Hz.\nC1 in out 220n creates a high-pass filter that attenuates the 5 kHz hiss while passing the signal.\nR2 out 0 10k forms a voltage divider with the load to set the gain at higher frequencies.\n\n```text\nR1 in out 10k\nC1 in out 220n\nR2 out 0 10k\n```"}

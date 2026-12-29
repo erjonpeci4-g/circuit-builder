@@ -1,0 +1,1 @@
+{"seed": 200, "answer": "Use a PNP transistor with its emitter at vcc and base pulled down by a resistor to ground; the base current is $I_B = 3.3V / R_{pull}$.\n```\nR1 in 0 100k\nQ1 vcc b e PNP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2005, "answer": "Use a differential op-amp configuration where both inputs connect to resistors tied to a common virtual ground point, and a feedback resistor sets the gain. The shared signal cancels out because it appears equally at both inputs, while the difference is amplified by Gain = Rf / Rg.\n```\nR1 in m 10k\nR2 in2 m 10k\nR3 m out 47k\nU1 0 m out OPAMP\n```"}

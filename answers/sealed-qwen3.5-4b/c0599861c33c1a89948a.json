@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp with a high-pass input filter and a band-pass feedback network. The high-pass sets the low cutoff to 100 Hz and the band-pass sets the high cutoff to 10 kHz. Gain = Q * (Rf / Rin) and the phase is near 0 degrees at resonance.\n```\nU1 in m out OPAMP\nR1 in m1 1k\nC1 m1 m 1u\nR2 m out 10k\nR3 m out 100k\nR4 m m 1k\n```"}

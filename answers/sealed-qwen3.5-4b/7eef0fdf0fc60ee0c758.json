@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "Use a Sallen-Key bandpass filter with an op-amp to select 1 kHz and amplify it to ~5.6 times (9-11 dB).\nThe gain formula is $A = 1 + R_f/R_{g}$ and the center frequency is $f_0 = 1/(2\\pi RC)$.\n```\nU1 in m out OPAMP\nR1 in m 1k\nR2 m out 100k\nR3 m out 10k\nC1 m 0 10n\nC2 m 0 10n\n```"}

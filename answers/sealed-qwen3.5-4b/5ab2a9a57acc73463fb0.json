@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "Use a diode to clip negative voltages and an op-amp with a diode in the feedback loop to boost the positive peak and set the negative output to zero. The gain is set by the op-amp feedback ratio while the diode ensures the negative half-cycle is rejected.\n```\nD1 in a 1N4148\nR1 a b 1k\nR2 b 0 10k\nU1 b p m out OPAMP\n```"}

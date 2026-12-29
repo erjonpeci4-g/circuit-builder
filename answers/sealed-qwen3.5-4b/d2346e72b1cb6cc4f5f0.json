@@ -1,0 +1,1 @@
+{"seed": 3004, "answer": "Use a notch filter with two identical series-resistor/shunt-capacitor sections tuned to 50 Hz. The notch frequency is f = 1 / (2\u03c0RC), and setting R = 10k and C = 32n gives a -15 dB attenuation at 50 Hz while passing 5 Hz and 500 Hz.\n```\nR1 in a 10k\nC1 a 0 32n\nR2 a out 10k\nC2 out 0 32n\n```"}

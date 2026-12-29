@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "The output is held low by a diode conducting until the capacitor voltage reaches the input threshold, then it rises via a diode drop. The hold time is set by the RC constant such that Vout(50ms) <= 1V and Vout(500ms) >= 4V.\n```\nR1 in out 10k\nC1 out 0 100n\nD1 in out 1N4148\nD2 out out 1N4148\n```"}

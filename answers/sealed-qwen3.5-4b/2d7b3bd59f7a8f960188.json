@@ -1,0 +1,1 @@
+{"seed": 3003, "answer": "A high-pass filter using an op-amp in a non-inverting configuration with an RC high-pass network at the input. The cutoff frequency is $f_c = 1 / (2\\pi RC)$, so for $f_c = 200$ Hz and $R=10$ k\u03a9, $C = 79.6$ nF.\n```\nR1 in a 10k\nC1 a in 80n\nR2 a out 1k\nR3 vcc out 10k\n```"}

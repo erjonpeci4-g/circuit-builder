@@ -1,0 +1,1 @@
+{"seed": 1100, "answer": "To maintain constant current regardless of load resistance, a current source circuit is needed since the load is fixed to the supply voltage.\n```\nQ1 vcc 0 c n p npn\nR1 out 0 1000\n```"}

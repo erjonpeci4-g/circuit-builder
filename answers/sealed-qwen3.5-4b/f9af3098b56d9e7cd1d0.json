@@ -1,0 +1,1 @@
+{"seed": 3003, "answer": "Use a capacitor to charge slowly through a resistor so the voltage rises gradually from 0 to 5 V. The time constant $RC = 250$ ms ensures the output crosses the thresholds at the required times, with $R=25k$ and $C=10n$.\n```\nR1 in out 25k\nC1 out 0 10n\n```"}

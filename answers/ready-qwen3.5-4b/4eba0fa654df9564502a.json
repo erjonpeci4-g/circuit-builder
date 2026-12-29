@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "The output voltage rises as $V(t) = V_{in}(1 - e^{-t/RC})$; to reach 2.5 V (half of 5 V) at 100 ms, the time constant must be $RC \\approx 146$ ms. With a 1 \u00b5F capacitor, the required resistor is $146$ k\u03a9.\n```\nR1 in out 150k\nC1 out 0 1u\n```"}

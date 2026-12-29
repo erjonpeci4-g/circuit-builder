@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use an op-amp voltage follower with a voltage divider to set the reference voltage while limiting supply current.\nThe divider ratio is set to 3.3V/5V, and the op-amp output buffers this to drive the load without drawing extra supply current.\n```\nR1 vcc out 8.2k\nR2 out 0 4.7k\nU1 vcc in1 0 out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Set input resistors to 10k and 2k respectively to create gains of -5 and -2.5, then sum them to get a total gain of -7.5.\n```\nR1 in m 10k\nR2 in2 m 2k\nR3 m out 75k\nU1 0 m out OPAMP\n```"}

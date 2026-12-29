@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A series capacitor blocks low frequencies while a shunt capacitor across the output further attenuates 50 Hz. The cutoff frequency is $f = 1 / (2 \\pi R C)$.\n```\nC1 in out 0.01u\nC2 out 0 1u\n```"}

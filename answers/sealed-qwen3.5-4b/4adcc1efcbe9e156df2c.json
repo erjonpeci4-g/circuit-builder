@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "A notch filter using two resonant peaks (LC or RC) to create a deep dip at 50 Hz while passing 5 Hz and 500 Hz. The notch frequency is f = 1 / (2 * pi * R * C).\n```\nR1 in a 100k\nC1 a b 1n\nR2 b c 100k\nC2 c d 10n\nR3 d out 10k\n```"}

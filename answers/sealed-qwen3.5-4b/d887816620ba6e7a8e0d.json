@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "Use a PNP transistor with its base connected to the input via a resistor and emitter to the 9 V supply to sink current.\nThe base resistor limits input current to $R = (3.3 - 0.7) / 0.5$ mA $\\approx$ 5 k$\\Omega$, and the transistor sets LED current to $(9 - 2) / 10$ mA $\\approx$ 700 $\\Omega$.\n```\nR1 in b 5k\nR2 vcc out 700\nQ1 vcc b e PNP\n```"}

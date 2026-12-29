@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Two diodes clamp the output voltage to $\\pm 0.7$ V relative to ground, so the resistor divider must scale the 0.2 V input to 0.7 V.\nWith $V_{in}=0.2$V requiring $V_{out}=0.7$V, the ratio $R_{clamp}/R_{in} = 3.5$.\n```\nD1 0 out 1N4148\nD2 0 out 1N4148\nR1 in out 2k\nR2 out 0 3.5k\n```"}

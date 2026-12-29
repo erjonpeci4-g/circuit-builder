@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use a high-pass filter to pass the low-frequency signal while attenuating the high-frequency noise before it hits the heavy load. The cutoff frequency is set to 5 kHz using a 10 k\u03a9 resistor and a 3.18 nF capacitor.\n```\nR1 in out 10k\nC1 out 0 3.18n\n```"}

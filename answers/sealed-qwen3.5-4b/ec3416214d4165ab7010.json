@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "The circuit uses a band-pass topology with a high-pass input and low-pass output to isolate 1 kHz. Gain is set by Rf/Rin for the boost, and cutoff frequencies are defined by f = 1/(2*pi*R*C).\n```\nR1 in m 16k\nC1 m 0 10n\nR2 m out 16k\nC2 out 0 10n\nU1 m m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "An active high-pass filter with a gain of roughly 1 uses a capacitor in series with the input and a feedback resistor to ground. The cutoff frequency is set by f = 1 / (2 * pi * R * C). To get a 5 kHz cutoff with a 10k load, R should be around 3.2k and C around 10nF.\n```\nC1 in out 10n\nR1 out 0 3200\n```"}

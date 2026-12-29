@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a diode to clamp the negative half to ground and a diode-to-neg-feedback configuration to shift the positive half down by ~0.6 V.\n```\nD1 in a 1N4148\nD2 b 0 1N4148\nR1 a b 1k\nR2 b vcc 10k\nR3 b 0 10k\nU1 p m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1101, "answer": "The previous attempts failed because a simple passive RC low-pass filter has a constant passband gain of 0 dB, which cannot reach the required +20 dB gain at 100 Hz; an active high-pass filter using an op-amp is needed.\n```\nU1 0 m out OPAMP\nR1 in m 0 10k\nC1 in m 0 100n\n```"}

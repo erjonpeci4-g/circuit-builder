@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a diode to clamp the negative cycle to ground and an op-amp with a large positive feedback resistor to hold the output high when the input is negative, allowing a negative feedback resistor to scale the positive half-wave down to ~0.2 V.\n```\nD1 in a 1N4148\nR1 a 0 10k\nR2 out 0 100k\nR3 a out 1k\nU1 a m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in 0 200k resistor between points in and 0\nC1 0 out 100n capacitor\nR2 out 0 200k resistor between points out and 0\nR3 0 in 10k resistor between points in and 0\nC2 in 0 10n capacitor\nC3 out 0 10n capacitor"}

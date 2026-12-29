@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in out 1k and R2 in2 out 1k form a difference amplifier with a gain of 5. The op-amp U1 configured as a differential amplifier uses the formula Av = Rf/Rin where Rf = 5*Rin to achieve the required 5x gain.\n\n```text\nR1 in out 1k\nR2 in2 out 1k\nU1 0 out in+ in- OPAMP\n```"}

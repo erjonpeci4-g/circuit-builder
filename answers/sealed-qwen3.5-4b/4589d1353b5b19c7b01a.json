@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a single 0.7 V diode in series with a resistor to clamp the signal: the diode conducts at 0.7 V, limiting the output to roughly 0.7 V plus the resistor drop.\nThe resistor value is set so that at 0.2 V input the drop across it is 0.05 V, yielding 0.25 V total.\n```\nR1 in out 1k\nD1 out 0 1N4148\n```"}

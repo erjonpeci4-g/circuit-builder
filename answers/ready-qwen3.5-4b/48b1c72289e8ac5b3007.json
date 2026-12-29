@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To pass 2.5 V (half of 5 V) after 100 ms, the RC time constant must be 144 ms, so with a 1 \u03bcF capacitor we need R = 144 k\u03a9.\n```\nR1 in out 144k\nC1 out 0 1u\n```"}

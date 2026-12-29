@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "An op-amp non-inverting amplifier with a feedback divider sets the low-frequency gain, while an input series capacitor blocks high frequencies above 5 kHz. The gain is $1 + R_f/R_1$ and the cutoff frequency is $f_c = 1/(2\\pi R_{in} C_{in})$.\n```\nU1 in out out OPAMP\nR1 in out 10k\nR2 out 0 100k\nC1 in in 100n\n```"}

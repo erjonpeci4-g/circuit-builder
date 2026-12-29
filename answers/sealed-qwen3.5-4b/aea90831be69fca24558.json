@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The circuit uses an inverting op-amp configuration where the input resistance is set to the source resistance to meet the 45k minimum. Gain = -Rf / Rin, so with Rin = 47k, Rf must be 219.1k (approximated as 220k).\n```\nR1 in m 47k\nR2 m out 220k\nU1 0 m out OPAMP\n```"}

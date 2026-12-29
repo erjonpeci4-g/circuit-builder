@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a voltage divider where the equivalent resistance of R1 and the 10k load matches the desired output voltage with a 3.3V source.\nR1 out 0 5.1k\n```\nR1 vcc out 5.1k\nR2 out 0 10k\n```"}

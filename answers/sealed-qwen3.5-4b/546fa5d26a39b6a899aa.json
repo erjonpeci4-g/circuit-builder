@@ -1,0 +1,1 @@
+{"seed": 1006, "answer": "A lead network with a zero before the pole creates the required phase shift and maintains unity gain; the formula is $\\tau = R \\cdot C$ where $f_{pole} = \\frac{1}{2\\pi RC}$.\n```\nU1 in fb out OPAMP\nR1 fb 0 10k\nC1 fb out 10n\n```"}

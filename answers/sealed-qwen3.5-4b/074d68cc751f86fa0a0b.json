@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An op-amp configured as a precision rectifier with a diode in the feedback loop follows the input signal during the positive half-cycle and clamps the output to near zero during the negative half-cycle.\n```\nD1 in p 1N4148\nU1 p m out OPAMP\nR1 out 0 10k\n```"}

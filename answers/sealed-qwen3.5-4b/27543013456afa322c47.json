@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "The previous circuits failed because the input capacitor (C1) was too large, allowing insufficient attenuation at 50 Hz; a smaller C1 value (e.g., 2nF) is required to increase the cutoff frequency and meet the -21.5 dB requirement while preserving the passband above 200 Hz.\n```\nR1 in a 100\nC1 in 0 2n\nR2 a b 680\nC2 a out 10n\nU1 b out 0 OPAMP\n```"}

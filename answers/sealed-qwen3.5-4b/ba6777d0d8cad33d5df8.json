@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "Use a passive RC low-pass filter where the cutoff frequency is 2.5 kHz to achieve the required phase shift and unity gain.\nThe phase shift $\\phi$ at frequency $f$ is calculated as $\\phi = -\\arctan(2\\pi f R C)$, setting $RC = 1/(2\\pi \\cdot 2500)$ yields the target response.\n```\nR1 in out 3900\nC1 in 0 33n\n```"}

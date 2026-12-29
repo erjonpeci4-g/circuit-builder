@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "The circuit uses an RC time constant to delay the op-amp output, where $\\tau = R_{in}C_{in} = 500 \\mu s$ sets the rise time to satisfy the 50 ms constraint, while a separate fast path ensures the output reaches 4 V quickly once the delay expires.\n```text\nR1 in a 10k        resistor\nC1 a out 100n      capacitor\nU1 in a out OPAMP  op-amp\n```"}

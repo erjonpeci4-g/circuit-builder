@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "A single-pole high-pass filter with a gain of 10 (10dB) at 100 Hz requires a pole frequency of approximately 10 Hz, which sets the resistor value using the formula R = 1 / (2 * pi * f_pole * C).\n```\nR1 in out 16k\nC1 in 0 10n\n```"}

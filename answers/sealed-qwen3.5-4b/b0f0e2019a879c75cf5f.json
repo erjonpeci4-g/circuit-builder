@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use an NPN transistor with the input pin driving the base to switch the LED on or off.\nThe base resistor is set to R = (3.3 - 0.7) / 0.5 mA = 5 k\u03a9 to limit input current.\n```\nR1 in b 5k\nQ1 vcc out 0 NPN\nR2 vcc leda 10k\n```"}

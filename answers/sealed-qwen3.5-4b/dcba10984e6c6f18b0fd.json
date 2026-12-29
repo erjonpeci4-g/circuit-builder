@@ -1,0 +1,1 @@
+{"seed": 1100, "answer": "The previous attempts failed because the phase lag was too small (near 0 degrees), indicating the feedback loop was too direct; a 90-degree lag requires an integrator structure where a capacitor sits in the feedback path while a resistor is in the input path.\n```\nR1 in x 10k\nC1 x out 1u\nR2 out 0 10k\n```"}

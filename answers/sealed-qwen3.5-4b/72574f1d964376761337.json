@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "I used a resistive divider where the upper resistor is calculated as R = (3.3 * 10k) / (3.3 - 1.8) to set the target voltage, ensuring the total current stays below 2 mA.\n```\nR1 vcc out 36k\nR2 out 0 10k\n```"}

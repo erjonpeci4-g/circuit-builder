@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "To attenuate high-frequency noise while maintaining low-frequency gain, I will use a passive RC low-pass filter at the input followed by a unity-gain op-amp buffer. The cutoff frequency is set to 5 kHz using the formula $f_c = \\frac{1}{2\\pi RC}$.\n\n```text\nR1 in 1 10k      resistor\nC1 1 out 100n    capacitor\nU1 1 0 out OPAMP op-amp\n```"}

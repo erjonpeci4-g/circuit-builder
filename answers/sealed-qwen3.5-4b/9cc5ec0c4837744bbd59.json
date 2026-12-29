@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "To maintain constant current regardless of load, a transistor in a fixed-bias configuration with a sense resistor works. The current is set by R1 and Vcc via the formula I = Vcc / (R1 + Rs).\n```\nQ1 0 out vcc NPN\nR1 vcc out 4.5k\n```"}

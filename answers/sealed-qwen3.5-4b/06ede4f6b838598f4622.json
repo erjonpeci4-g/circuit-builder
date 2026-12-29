@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "The signal goes through a large input resistor to the - input, while a feedback resistor sets the gain; the + input is grounded. Gain = -Rf / Rin, so with Rin = 45k and target gain of 4.7, Rf must be approximately 211k.\n```\nR1 in m 45k\nR2 m out 211k\nU1 0 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 102, "answer": "A high-pass filter with a corner frequency at 100 Hz allows the 100 Hz signal to pass with unity gain while attenuating lower frequencies.\nThe corner frequency is set by f = 1 / (2 * pi * R * C), so for f = 100 Hz and R = 10k, C needs to be approximately 0.16 nF.\n```\nR1 in m 10k\nC1 m out 0.16n\n```"}

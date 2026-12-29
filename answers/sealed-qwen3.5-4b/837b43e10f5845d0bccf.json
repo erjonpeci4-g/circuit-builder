@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "Use a PNP transistor with its emitter at 9 V, base connected to the input via a pull-down resistor, and collector driving the LED node to sink current.\nThe base current is limited by R_base = (Vcc - Vin) / Ib, and the LED current is I_led = beta * Ib, so Ib = I_led / beta.\n```\nQ1 vcc out c NPN\nR1 in base 10k\nR2 base 0 10k\nR3 c out 330\n```"}

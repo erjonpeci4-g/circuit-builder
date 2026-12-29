@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "Use a PNP transistor with its emitter at vcc and base controlled by a voltage divider to ensure the base current never exceeds 0.5 mA.\nThe resistor ratio is set so that at 3.3 V the base voltage is roughly 2 V, keeping the transistor in saturation, while at 0 V it cuts off completely.\n```\nR1 in r 100k\nR2 r 0 100k\nQ1 vcc r out PNP\n```"}

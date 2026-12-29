@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "A high-pass active filter using a series capacitor and a feedback network provides a slope of -40 dB/decade above the cutoff. The cutoff frequency is f = 1 / (2 pi R C), setting R to 10k and C to 159n for 100 Hz.\n```\nC1 in out 159n\nR1 out 0 10k\nU1 p out out OPAMP\n```"}

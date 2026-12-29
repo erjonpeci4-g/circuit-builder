@@ -1,0 +1,1 @@
+{"seed": 2003, "answer": "R1 in out 10k resistor limits current from input to output node\nD1 in out 1N4148 diode clamps positive voltage at roughly 0.7V to keep output under 0.9V\nD2 out 0 1N4148 diode clamps negative voltage to prevent output from dropping below -0.9V\nR3 out 0 10k resistor sets the gain so that a small input of 0.2V produces an output near 0.19V"}

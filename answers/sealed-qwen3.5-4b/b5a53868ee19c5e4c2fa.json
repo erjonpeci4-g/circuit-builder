@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "A multiple-feedback (MFB) active filter provides the steeper roll-off needed to attenuate 4 kHz by 40 dB.\nThe cutoff frequency is set by R and C as f = 1/(2*pi*R*C), and the gain is determined by the feedback resistor ratio.\n```\nR1 in p 10k\nR2 p out 10k\nR3 out a 10k\nC1 p 0 1n\nC2 a 0 1n\nU1 p a out OPAMP\n```"}

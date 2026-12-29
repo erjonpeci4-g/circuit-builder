@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "One capacitor in series and one resistor to ground. The corner frequency is f = 1 / (2 pi R C). With C = 10n, R = 1 / (2 pi * 1000 * 10n) = 15.9k.\n```\nC1 in out 10n\nR1 out 0 16k\n```"}

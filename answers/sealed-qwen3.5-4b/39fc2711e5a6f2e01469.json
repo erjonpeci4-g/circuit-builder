@@ -1,0 +1,1 @@
+{"seed": 3006, "answer": "To attenuate 50 Hz hum while passing 5 Hz and 500 Hz, a notch filter with two poles is required. The formula for the 50 Hz resonance is $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, and the pole locations are set at $f_p = f_0/2$ and $f_z = 2f_0$.\n```\nC1 in a 100n\nR1 a 0 47k\nC2 a b 100n\nR2 b 0 47k\nR3 out 0 10k\nC3 out 0 10n\n```"}

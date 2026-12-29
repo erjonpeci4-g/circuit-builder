@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To pass 2.5 V (half of 5 V) after 100 ms, the RC time constant must be 144 ms since $V = V_{peak}(1-e^{-t/\\tau}) = 0.5V_{peak}$ implies $\\tau \\approx 0.693 \\times 144$.\n```\nR1 in out 150k\nC1 out 0 1u\n```"}

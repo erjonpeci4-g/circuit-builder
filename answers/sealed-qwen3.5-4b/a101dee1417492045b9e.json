@@ -1,0 +1,1 @@
+{"seed": 2006, "answer": "An active high-pass filter with a zero at DC and a pole at 1 kHz achieves this slope. The corner frequency is set by R and C such that f_c = 1 / (2 * pi * R * C) = 1 kHz, while the DC gain is determined by the feedback network ratio Rf/R.\n```\nR1 in m 10k\nC1 m out 16n\nR2 out m 0 10k\nU1 0 m out OPAMP\n```"}

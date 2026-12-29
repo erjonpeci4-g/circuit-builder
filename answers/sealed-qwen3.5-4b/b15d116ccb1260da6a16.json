@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use an NPN transistor with its base connected to \"in\" and collector to \"out\" to switch the LED on, ensuring the pin current stays below 0.5 mA since the transistor provides the main drive.\n```\nR1 in b 47k\nQ1 b c o NPN\nR2 vcc c 220\nLEDa vcc 9\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "R1 in 0 10k resistor sets input impedance to 10k ohm\nR2 out 0 100k resistor sets non-inverting gain to 101 (approx 40dB)\nU1 0 in out OPAMP op-amp provides the 100x gain with low noise and wide bandwidth"}

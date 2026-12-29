@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use a series capacitor to block the 50 Hz signal before a series resistor to set the impedance, forming a high-pass filter. The cutoff frequency is f = 1 / (2 * pi * C * R), calculated as C = 0.33uF and R = 3k to place the corner at 50 Hz.\n```\nC1 in a 330n\nR1 a out 3k\n```"}

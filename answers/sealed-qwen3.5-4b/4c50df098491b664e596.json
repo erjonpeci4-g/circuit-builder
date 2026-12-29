@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use an active integrator with a capacitor in the feedback loop and a resistor at the input to create a $1/f$ response where gain $A(f) = 1 / (2\\pi f R C)$.\n```\nR1 in m 1k\nC1 m out 10u\nU1 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "Use two op-amps in a non-inverting cascade to reach 100x gain (30dB each) and extend bandwidth to 20 kHz.\nGain for one stage is 1 + Rf/Rg = 10, so set Rf=10k and Rg=1k for both stages.\n```\nU1 in fb1 out1 OPAMP\nR1 fb1 0 1k\nR2 out1 fb1 10k\nU2 out1 fb2 out OPAMP\nR3 fb2 0 1k\nR4 out2 fb2 10k\n```"}

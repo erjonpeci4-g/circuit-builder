@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "A multiple-feedback high-pass filter with one capacitor in series and one in the feedback loop provides the required second-order roll-off. The cutoff frequency is set by f = 1 / (2 * pi * R * C).\n```\nC1 in p 1n\nR1 p out 2.2k\nR2 out out 1k\nC2 out 0 1n\n```"}

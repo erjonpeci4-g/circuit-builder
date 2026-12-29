@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Set R1 for \"in\" to achieve a gain of -2 and R2 for \"in2\" to achieve a gain of -5 using the formula Rf/R = |Gain|. Connect both inputs to the op-amp's negative input via these resistors while the positive input is grounded.\n```\nR1 in m 10k\nR2 in2 m 50k\nR3 m out 20k\nU1 0 m out OPAMP\n```"}

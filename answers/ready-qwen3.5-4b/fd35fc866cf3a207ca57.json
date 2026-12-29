@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "The signal is fed to the non-inverting input with a gain of 5 using the formula $A_v = 1 + R_f/R_g$.\nRf is 60k ohm and Rg is 10k ohm connected to ground to set the DC gain and input resistance.\n```\nR1 in m 10k\nR2 m out 60k\nU1 0 m out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Set the first input resistor to 10k ohms for a gain of -2 and the second to 2k ohms for a gain of -5.\nThe feedback resistor is calculated as 100k ohms using Gain = -Rf/Rin.\n```\nR1 in m 10k\nR2 in2 m 2k\nR3 m out 100k\nU1 0 m out OPAMP\n```"}

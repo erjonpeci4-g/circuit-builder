@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "R = (Vcc - Vout) * (Rload + R) / Vout ensures the voltage divider meets the target with the 100k load.\n```\nR1 vcc out 100k\n```"}

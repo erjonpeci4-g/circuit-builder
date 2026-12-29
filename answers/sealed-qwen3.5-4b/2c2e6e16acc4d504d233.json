@@ -1,0 +1,1 @@
+{"seed": 1003, "answer": "Use an RC filter with a time constant $\\tau = RC = 100$ ms to create the required delay, where $R=10k\\Omega$ and $C=10nF$ satisfy the 50 ms and 500 ms constraints.\n```\nR1 in out 10k\nC1 out 0 10n\n```"}

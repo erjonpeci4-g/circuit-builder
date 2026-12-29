@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "The output voltage $V_{out}$ follows $V_{in}$ through a voltage divider, then a diode rectifies the signal to create a positive pulse. The resistor $R$ is set to 1.2k to scale the 5V input to the 2.5V threshold via the divider.\n```\nR1 in out 1.2k\nD1 in out 1N4148\n```"}

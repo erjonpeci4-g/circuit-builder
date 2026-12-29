@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "An RC circuit where the output is taken from the capacitor node will reach 50% of the supply voltage after a delay of 0.69 * R * C. For a 5V supply to reach 2.5V in 5ms, the time constant RC must be approximately 7.36ms.\n```\nR1 in out 7.36k\nC1 out 0 1n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "Use a difference amplifier configuration where both inputs connect to the negative input via equal resistors and the output feeds back via an equal resistor.\nGain = Rf / Rin, so with Rf = 10k and Rin = 2k, the gain is 5 (13.98 dB).\n```\nR1 in m 2k\nR2 in2 m 2k\nR3 m out 10k\nU1 0 m out OPAMP\n```"}

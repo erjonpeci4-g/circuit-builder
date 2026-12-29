@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To reach 2.5 V (half of 5 V) in 10 ms, the RC time constant must be approximately 14.4 ms, calculated as $t = 0.693 \\times R \\times C$.\nWith a 1 \u00b5F capacitor and a 14.4 k\u03a9 resistor, the output voltage will naturally rise to meet the timing requirement.\n```\nR1 in out 14.4k\nC1 out 0 1u\n```"}

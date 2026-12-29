@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A notch filter using two active stages (one high-pass, one low-pass) cancels the 50 Hz tone while passing neighbors. The corner frequencies are set to 30 Hz and 70 Hz using $f = 1 / (2\\pi RC)$.\n```\nC1 in a 1n\nR1 a 0 27k\nR2 in b 10k\nC2 b 0 2n\n```"}

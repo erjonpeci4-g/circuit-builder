@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To remove low frequencies, place a capacitor in series with the input and a resistor to ground. The cutoff frequency is f = 1 / (2 * pi * R * C). Using C = 10nF and R = 56k gives a cutoff of approximately 283 Hz, which meets the requirements.\n```\nC1 in out 10n\nR1 out 0 56k\n```"}

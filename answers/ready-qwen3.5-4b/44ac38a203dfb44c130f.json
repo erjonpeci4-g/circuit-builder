@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "To achieve a gain of 20 (26 dB) at 10 Hz and 1 kHz without inversion, use a non-inverting amplifier configuration where the input connects directly to the op-amp's positive terminal. The gain formula is $1 + R_f/R_g$, requiring a resistor ratio of 19 (e.g., 190k and 10k).\n```\nR1 in fb 10k\nR2 out fb 190k\nU1 in fb out OPAMP\n```"}

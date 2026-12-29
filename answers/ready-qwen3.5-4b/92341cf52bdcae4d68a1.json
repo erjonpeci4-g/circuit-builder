@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Gain = 1 + Rf/Rin sets the non-inverting amplification factor to 20, requiring Rf=190k and Rin=10k to meet the input resistance and gain specs.\n```\nR1 in 0 10k\nR2 out fb 190k\nU1 in fb out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3004, "answer": "A passive high-pass filter with a corner frequency at 200 Hz is sufficient to meet the -4.2 to -2 dB requirement at that frequency while attenuating 50 Hz.\nThe formula for the corner frequency is f_c = 1 / (2 * pi * R * C), so with R = 2.2k, C = 0.36u yields f_c \u2248 199 Hz.\n```\nR1 in out 2.2k\nC1 in 0 360n\n```"}

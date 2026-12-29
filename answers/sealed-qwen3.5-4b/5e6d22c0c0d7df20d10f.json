@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "Use a difference amplifier topology where both inputs connect to the inverting node via equal resistors to ensure common-mode rejection.\nGain = Rf / Rin, so with Rf = 47k and Rin = 9.4k (two 9.4k in parallel), the gain is 5 for the difference signal.\n```\nR1 in m 9.4k\nR2 in2 m 9.4k\nR3 m out 47k\nU1 m m out OPAMP\n```"}

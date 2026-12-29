@@ -1,0 +1,1 @@
+{"seed": 1203, "answer": "A current source circuit using an op-amp and a feedback resistor ensures constant current regardless of load changes. The value of the feedback resistor sets the current via the formula I = Vref / Rf, where Vref is the voltage at the non-inverting input.\n```\nR1 out 0 4.75k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "A multiple-feedback active low-pass filter provides a steeper roll-off than a single op-amp stage. The cutoff frequency is set by R and C such that f = 1 / (2 pi R C).\n```\nR1 in a 16k\nR2 a p 16k\nR3 p out 10k\nC1 a 0 2.2n\nC2 p 0 10n\nU1 p out out OPAMP\n```"}

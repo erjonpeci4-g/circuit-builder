@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "Use a second op-amp in a non-inverting configuration to achieve the 40x gain required, as a single 20k feedback resistor would exceed the 5V rail voltage limit for a 1V input. Gain = 1 + Rf/Rg, so set Rf to 19.6k and Rg to 980 ohms.\n```\nU1 in fb out OPAMP\nR1 fb 0 980\nR2 out fb 19600\nU2 in fb out OPAMP\nR3 fb 0 980\nR4 out fb 19600\n```"}

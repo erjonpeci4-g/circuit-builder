@@ -1,0 +1,1 @@
+{"seed": 3005, "answer": "A current source using an op-amp and a sense resistor sets I = Vref/Rsense regardless of the load resistance.\n```\nR1 vcc out 4.5k\nR2 out 0 0.5k\nU1 0 out out OPAMP\n```"}

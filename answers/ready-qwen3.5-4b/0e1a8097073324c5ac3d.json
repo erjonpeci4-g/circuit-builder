@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A resistor divider sets the voltage with Vout = Vcc * R2 / (R1 + R2), where R2 is the load plus the bottom resistor.\n```\nR1 vcc out 49k\nR2 out 0 1k\n```"}

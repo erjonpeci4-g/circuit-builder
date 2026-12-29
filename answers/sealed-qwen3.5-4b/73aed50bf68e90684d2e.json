@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "Use a band-pass topology with a high-pass input section and a low-pass feedback section to isolate 1 kHz. The high-pass cutoff sets the upper limit for 100 Hz attenuation, while the low-pass cutoff sets the upper limit for 10 kHz attenuation.\n```\nR1 in m 10k\nC1 m 0 10n\nR2 m out 16k\nC2 out 0 100n\nU1 m m out OPAMP\n```"}

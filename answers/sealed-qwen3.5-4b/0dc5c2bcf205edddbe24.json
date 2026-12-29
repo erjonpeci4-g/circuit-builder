@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "Use a series capacitor to block low frequencies and a parallel RC network to create a notch filter specifically at 50 Hz. The notch frequency is determined by $f = 1 / (2 \\pi R C)$.\n```\nC1 in out 10u\nR1 out 0 1k\nR2 in out 1k\nC2 in out 32u\n```"}

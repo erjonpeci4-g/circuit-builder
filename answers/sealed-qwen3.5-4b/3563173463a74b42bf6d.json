@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "Use a transistor in a constant current sink configuration where the load is on the collector and the emitter voltage sets the current.\nThe current is set by $I = (V_{vcc} - V_{cc\\_pin} - V_{ee}) / R_{set}$, effectively independent of the load resistance above a few volts.\n```\nR1 vcc out 4.7k\nQ1 vcc out e NPN\nR2 out 0 2.5k\n```"}

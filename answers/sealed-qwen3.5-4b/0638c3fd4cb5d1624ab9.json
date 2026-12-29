@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "Use a Sallen-Key high-pass filter where two capacitors block low frequencies and two resistors set the corner frequency at 200 Hz. The corner frequency is calculated as $f_c = 1 / (2 \\pi R \\sqrt{C_1 C_2})$, using $R = 10k$ and $C_1 = C_2 = 18nF$.\n```\nR1 in a 10k\nR2 a b 10k\nC1 in a 18n\nC2 a out 18n\nU1 b in out out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an op-amp astable multivibrator where the output swings between +5V and -5V (6V peak-to-peak) and the oscillation frequency is set by $f = 1 / (2 R C \\ln 3)$. Choosing $R=10k\\Omega$ and $C=10nF$ yields approximately 2.4 kHz, which is close to the 2 kHz target.\n```\nU1 p m out OPAMP\nR1 out p 10k\nR2 p 0 10k\nR3 out m 10k\nC1 m 0 10n\n```"}

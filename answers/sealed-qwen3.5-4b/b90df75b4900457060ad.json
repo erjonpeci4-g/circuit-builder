@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "R1 in 0 10k resistor between in and 0\nR2 0 out 10k resistor between 0 and out\nC1 in out 100n capacitor between in and out\nR3 0 out 100k resistor between 0 and out\nU1 in - 0 out op-amp with inputs at in and 0 and output at out"}

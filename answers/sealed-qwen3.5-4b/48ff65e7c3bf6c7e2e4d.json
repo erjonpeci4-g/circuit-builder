@@ -1,0 +1,1 @@
+{"seed": 2002, "answer": "R1 in 0 470k resistor from input to ground sets the low-frequency gain floor\nC1 in out 47nF capacitor from input to output forms a high-pass filter that blocks 50 Hz while passing 5 Hz\nThe transfer function is H(s) = sRC / (sRC + 1), where R=470k ohm and C=47nF, yielding a cutoff frequency of approximately 30 Hz which attenuates 50 Hz by over 15 dB"}

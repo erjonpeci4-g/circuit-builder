@@ -1,0 +1,1 @@
+{"seed": 100, "answer": "The previous attempts failed because a single RC high-pass stage only provides a -20 dB/decade roll-off, which is insufficient to reach -22 dB at 4 kHz (a factor of 4) when the cutoff is near 1 kHz; a 4-pole filter or a cascaded stage is needed for the steepness.\n```\nR1 in a 10k\nR2 a b 10k\nC1 b 0 10n\nC2 a 0 10n\nU1 b out out OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "A double-pole active high-pass filter using a Sallen-Key topology passes frequencies above the corner while attenuating lower ones. The formula for the corner frequency is $f_c = \\frac{1}{2\\pi R C}$.\n```\nR1 in a 20k\nR2 a b 20k\nC1 a b 1n\nC2 b out 1n\nU1 b in out OPAMP\n```"}

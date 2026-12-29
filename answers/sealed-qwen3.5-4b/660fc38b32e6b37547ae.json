@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "A current mirror using a BJT and a reference resistor sets the load current independent of resistance changes. The reference resistor defines the base current which the mirrored transistor copies to its collector.\n```\nR1 vcc vref 4.5k\nQ1 vref in out NPN\n```"}

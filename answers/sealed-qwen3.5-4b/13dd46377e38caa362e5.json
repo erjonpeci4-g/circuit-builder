@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "Use a precision rectifier (op-amp with diode) to shift the diode drop to zero while clipping the negative half of the 0.2 V signal.\nThe op-amp non-inverting input gets a reference derived from the signal peak to ensure the output tracks the input minus the diode drop exactly.\n```\nD1 in b out 1N4148\nR1 in b 10k\nU1 b m out OPAMP\nR2 out b 10k\n```"}

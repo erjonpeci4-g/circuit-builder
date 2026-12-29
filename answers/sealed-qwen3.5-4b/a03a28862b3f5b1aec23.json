@@ -1,0 +1,1 @@
+{"seed": 1004, "answer": "A phase shift is achieved by passing the signal through a low-pass RC filter, where the phase lag is $\\phi = -\\arctan(fRC)$.\n```\nU1 in fb out OPAMP\nR1 in 0 1k\nC1 0 out 1u\nR2 out 0 10k\n```"}

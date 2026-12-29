@@ -1,0 +1,1 @@
+{"seed": 1000, "answer": "Use an op-amp in a precision rectifier configuration with a diode in the feedback loop to overcome the 0.6 V drop and shift the positive signal down to ~0.2 V.\n```\nC1 in a 100n\nR1 a m 10k\nD1 m b 1N4148\nU1 m b m out OPAMP\nR2 out 0 10k\n```"}

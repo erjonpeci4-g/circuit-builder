@@ -1,0 +1,1 @@
+{"seed": 3001, "answer": "Use a comparator with a 0.2 V reference to switch an NPN transistor, letting it source current only when the input exceeds the threshold while sinking to ground when it is low.\n```\nU1 in m 0 OPAMP\nR1 m vcc 10k\nR2 out 0 1k\nQ1 m in e NPN\nR3 m vee 10k\n```"}

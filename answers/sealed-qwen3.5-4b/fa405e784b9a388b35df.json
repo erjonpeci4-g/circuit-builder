@@ -1,0 +1,1 @@
+{"seed": 1001, "answer": "Use a voltage divider where the output resistor $R_{out}$ and the 10k load form a parallel resistance, calculated as $R_{out} = 10k || R_{div2} = 10k / (R_{div2} + 10k)$.\nTo get 1.8V from 3.3V with this effective load, set $R_{div1} = 33k$ and $R_{div2} = 66k$, ensuring the total supply current stays under 2 mA.\n```\nR1 vcc out 33k\nR2 out 0 66k\n```"}

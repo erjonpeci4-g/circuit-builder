@@ -1,0 +1,1 @@
+{"seed": 3007, "answer": "A simple RC low-pass filter creates a phase lag that is approximately -90 degrees at 1 kHz with unity gain.\nUsing R=10k and C=159n gives a cutoff frequency of ~1 kHz, satisfying the phase and gain requirements.\n```\nU1 in out OPAMP\nR1 in out 10k\nC1 in 0 159n\n```"}

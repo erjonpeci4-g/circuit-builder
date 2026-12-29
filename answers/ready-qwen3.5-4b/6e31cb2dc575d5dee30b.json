@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A simple high-pass filter uses a capacitor in series and a resistor to ground, with the cutoff frequency calculated as f = 1 / (2 * pi * R * C). Using C = 10nF and R = 15.9k\u03a9 sets the cutoff at 100 Hz, satisfying the gain requirements.\n```\nC1 in out 10n\nR1 out 0 16k\n```"}

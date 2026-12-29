@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A single capacitor charging through a resistor reaches half the supply after $0.69 \\times R \\times C$ seconds, so for a 500 ms delay with 5 V supply, $R \\times C$ must be approximately 724 ms.\n```\nR1 in out 100k\nC1 out 0 7.2u\n```"}

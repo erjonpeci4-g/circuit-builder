@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "To delay the 50% voltage point to 50 ms, set the time constant R*C to approximately 72 ms.\n```\nR1 in out 72k\nC1 out 0 1u\n```"}

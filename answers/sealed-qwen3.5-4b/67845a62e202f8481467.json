@@ -1,0 +1,1 @@
+{"seed": 2001, "answer": "The signal goes to the - input via a 90k resistor while the + input is grounded, setting an inverting gain of -10. Gain = -Rf/Rin, so with Rin=90k and Rf=900k the magnitude is 10 (19.9 dB), which exceeds the 4.7x requirement of 13 dB.\n```\nR1 in m 90k\nR2 m out 900k\nU1 0 m out OPAMP\n```"}

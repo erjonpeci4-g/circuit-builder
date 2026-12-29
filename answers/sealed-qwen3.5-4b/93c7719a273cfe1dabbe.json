@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "Use an RC high-pass filter where the output is taken across the capacitor to delay the rise time. The time constant $\\tau = R C$ must satisfy $C = \\frac{\\tau}{R}$ for a chosen resistance to ensure the voltage reaches the target levels at the specified times.\n```\nR1 in out 10k\nC1 out 0 1uF\nR2 out 0 100k\n```"}

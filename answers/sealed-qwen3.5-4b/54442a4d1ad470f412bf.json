@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "To pass 1 kHz while attenuating lower and higher frequencies, I use a Sallen-Key bandpass topology with two resistors and two capacitors. The gain is set to approximately 3 (9.5 dB) using the standard formula for a unity-gain bandpass filter configuration.\n```\nR1 in m 1k\nR2 m 0 1k\nC1 in m 1n\nC2 m out 1n\nU1 m 0 out OPAMP\n```"}

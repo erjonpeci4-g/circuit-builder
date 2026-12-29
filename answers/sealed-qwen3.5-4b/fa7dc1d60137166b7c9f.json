@@ -1,0 +1,1 @@
+{"seed": 101, "answer": "Use an NPN transistor with its base connected to the input via a resistor to limit the base current to ~0.5 mA, allowing the transistor to saturate and switch the 9 V LED on.\nThe base resistor value is calculated as Rb = (3.3 - 0.7) / 0.5 mA = 5.2 k\u03a9.\n```\nR1 in b 5.2k\nQ1 vcc out c NPN\n```"}

@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A resistor divider sets the voltage: Vout = Vcc * Rb / (Ra + Rb), where Rb must be larger than the 100k load to keep the current low and the voltage stable.\n```\nR1 vcc out 10k\nR2 out 0 40k\n```"}

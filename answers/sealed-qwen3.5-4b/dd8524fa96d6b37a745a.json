@@ -1,0 +1,1 @@
+{"seed": 2202, "answer": "The previous attempts failed because the PNP transistor's base was being pulled down to the negative rail (0 V) when the input was low, causing it to saturate and conduct maximum current regardless of the input state; we must use an NPN transistor so the base floats high when the input is low.\n```\nQ1 vcc out 0 NPN\nR1 in b 10k\nR2 b 0 1k\n```"}

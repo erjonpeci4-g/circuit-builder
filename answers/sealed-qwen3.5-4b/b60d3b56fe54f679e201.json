@@ -1,0 +1,1 @@
+{"seed": 3002, "answer": "R1 in a 10k resistor connects the input to the first op-amp input.\nR2 a out 10k resistor provides the feedback path to stabilize gain.\nC1 a out 100n capacitor filters frequencies above 5 kHz to reduce noise.\n\n```text\nU1 0 in + out op-amp\nR1 in + 10k\nR2 out + 10k\nC1 out 0 100n\n```"}

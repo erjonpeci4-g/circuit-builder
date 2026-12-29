@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "A simple all-pass filter with a pole at 100 Hz and a zero at 10 kHz creates the required phase shift while maintaining unity gain. The phase angle is $\\phi = 180^\\circ \\cdot \\frac{f^2 - f_0^2}{f^2 + f_0^2}$, where $f_0$ is the pole frequency.\n```\nU1 in fb out OPAMP\nR1 fb 0 1k\nC1 fb out 100n\nR2 fb 0 1k\n```"}

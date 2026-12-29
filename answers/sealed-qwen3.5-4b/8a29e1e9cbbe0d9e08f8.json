@@ -1,0 +1,1 @@
+{"seed": 2004, "answer": "Use a bandpass filter with an op-amp to isolate the 1 kHz tone, ground the non-inverting input, and set the gain to 3 using feedback resistors. Gain = Rf/Rin for the amplifier stage and the filter corner frequencies are defined by R and C values.\n```\nR1 in m 10k\nR2 m 0 10k\nC1 m m 1.6n\nR3 m out 10k\nR4 m out 100k\nU1 0 m out OPAMP\n```"}

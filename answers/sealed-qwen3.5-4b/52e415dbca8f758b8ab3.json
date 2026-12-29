@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "R1 in vcc 10k resistor\nR2 out vee 10k resistor\nR3 out 0 1k resistor\nC1 in out 10nF capacitor\nC2 out out 100nF capacitor\nU1 0 vcc out OPAMP op-amp"}

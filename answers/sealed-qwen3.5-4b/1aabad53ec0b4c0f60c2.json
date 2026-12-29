@@ -1,0 +1,1 @@
+{"seed": 1005, "answer": "A simple phase shifter is a capacitive voltage divider where the output taps the intermediate node between the capacitor and resistor. The phase shift is approx -90 degrees at midband, so we tune the ratio to get -90 degrees and unity gain using R1 = 1k and C1 = 100nF between in and out.\n```\nR1 in out 1k\nC1 in out 100n\n```"}

@@ -1,0 +1,1 @@
+{"seed": 2000, "answer": "Two op-amps with hysteresis form a Schmitt trigger with upper threshold ~3.0 V and lower threshold ~1.5 V, ensuring clean switching despite jitter.\n```\nR1 in p 10k\nR2 vcc p 100k\nU1 in - out OPAMP\nR3 out p 1k\nR4 - p 10k\nR5 - p 0 50k\nU2 - m out2 OPAMP\nR6 in p 1k\nR7 out2 p 10k\nR8 out2 p 0 50k\n```"}

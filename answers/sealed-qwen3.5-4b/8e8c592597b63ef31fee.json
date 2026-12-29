@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "Use a Schottky diode at the - input of an op-amp to clamp the negative rail near ground while the op-amp follows the signal for the positive portion. The output follows the input minus the small diode drop (approx 0.2 V) for positive signals and stays near 0 for negative signals.\n```\nD1 in m 1N5819\nU1 m m out OPAMP\nR1 out 0 10k\n```"}

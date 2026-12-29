@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A 555 timer or op-amp astable multivibrator can generate this frequency; using the op-astable formula $f = \\frac{1}{1.4RC}$ with R=5k and C=22n yields approx 1300Hz, so increasing R to 7.5k or C to 33n brings it to ~2kHz.\n```\nU1 p m out OPAMP\nR1 out m 7.5k\nC1 out m 33n\nR2 out p 20k\nR3 p 0 20k\n```"}

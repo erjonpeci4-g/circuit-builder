@@ -1,0 +1,1 @@
+{"seed": 3000, "answer": "A multiple feedback active low-pass filter can achieve steep attenuation with a single op-amp and three passive components. The cutoff frequency is set by f = 1 / (2 * pi * R * C), and the feedback network determines the gain and roll-off rate.\n```\nR1 in 0 10k\nR2 in a 10k\nR3 a out 10k\nC1 out 0 1n\nU1 p a out OPAMP\n```"}

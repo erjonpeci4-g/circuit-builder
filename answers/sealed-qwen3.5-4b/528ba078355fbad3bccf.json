@@ -1,0 +1,1 @@
+{"seed": 103, "answer": "Use an NPN transistor with the base connected to the input via a 4.7k resistor to limit current to ~0.5 mA and the emitter to ground to ensure proper switching.\nThe base resistor value is calculated as $R_b = (3.3 - 0.7) / 0.5 \\text{ mA} \\approx 5 \\text{ k}\\Omega$.\n```\nR1 in b 5k\nQ1 vcc b e NPN\nR2 vcc out 750\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "A non-inverting amplifier with gain $G = 1 + R_f/R_g$ meets the 3dB gain requirement using 3k and 3k resistors.\n```\nU1 in fb out OPAMP\nR1 fb 0 3k\nR2 out fb 3k\n```"}

@@ -1,0 +1,1 @@
+{"seed": 1002, "answer": "Use a 0.7 V diode drop and a 500 ms RC time constant to delay the op-amp crossing the 4 V threshold, while a divider ensures the output hits 1 V at 50 ms.\n```\nR1 in r1 10k\nR2 r1 out 10k\nD1 r1 in 1N4148\nC1 r1 0 1u\nU1 in r1 out OPAMP\n```"}
