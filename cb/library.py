@@ -44,7 +44,8 @@ def main():
     copy = {t: json.loads((HERE / f'results/sealed-copy/{t}-copy.json').read_text(encoding='utf-8'))['final']['copy + tuning + repair']['grade']['passed'] for t in tests}
     index = {'tests': [{'id': t, 'title': tests[t]['title'], 'first': result[t]['final']['model alone']['grade']['passed'], 'search': copy[t], 'passed': recs[t]['grade']['passed']} for t in tests],
              'ready': [{'id': t, 'kind': extra[t]['kind'], 'value': float(t.split('-')[1])} for t in extra if recs[t].get('board', {}).get('ok')],
-             'score': {'runs': score['full loop']['runs'], 'alone': score['model alone']['share'], 'search': score['copy + tuning + repair']['share'], 'full': score['full loop']['share']}}
+             'score': {'runs': score['full loop']['runs'], 'alone': score['model alone']['share'], 'search': score['copy + tuning + repair']['share'], 'full': score['full loop']['share'],
+                       'new_search': score['copy + tuning + repair']['groups']['new kind'], 'new_full': score['full loop']['groups']['new kind']}}
     show = [t for t in [*EXAMPLES, *tests] if recs[t].get('board', {}).get('ok')]
     index['examples'] = [{'id': t, 'title': tests[t]['title']} for t in dict.fromkeys(show)][:4]
     (lib / 'index.json').write_text(json.dumps(index), encoding='utf-8')

@@ -47,7 +47,7 @@ In plain words: the AI alone is nearly useless, search alone is good when a simi
 - 18 requests are few. The lead over search without AI (13 points) could be chance: the 95% range goes from 7 worse to 33 better. On new kinds alone it is 37 points (11 to 63).
 - The same author wrote the requests, the solutions and the search.
 - Small circuits, up to 9 V, 10 parts, one kind of op-amp in a simple model. No heat, no noise.
-- Among the 29 ready-made requests in the app, @READY@
+- Among the 29 ready-made requests in the app, 26 worked and 3 did not: all three are sharp low-pass filters (100 Hz, 3 kHz, 10 kHz), so that sentence is the weakest one.
 - Others did related work earlier (AnalogCoder, Masala-CHAI and more, listed in PLAN.md). This is not the first.
 
 ## Ten questions you may get

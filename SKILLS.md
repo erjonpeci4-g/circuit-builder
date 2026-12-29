@@ -16,8 +16,8 @@
 | Strong baseline without AI | `baseline()` in `cb/run.py` | 39%, which makes the 52% honest |
 | Sealed test, fixed settings, ranges | `cb/score.py`, `cb/versus.py`, PLAN.md | Settings and file fingerprint committed before scoring |
 | Running untrusted model output safely | `cb/client.py`, `cb/parts.py` | Only R, C, D, Q, U lines are read; no network, limited memory and processes |
-| Automatic board layout (KiCad) | `cb/board.py` | @BOARDS@ |
-| Reproducibility | `cb/repeat.py`, `results/repeat-sealed.json` | @REPEAT@ |
+| Automatic board layout (KiCad) | `cb/board.py` | 34 of 34 passing designs and all 36 reference circuits laid out with no KiCad rule error and nothing unconnected |
+| Reproducibility | `cb/repeat.py`, `results/repeat-sealed.json` | A second full run from the stored AI answers: 162 of 162 circuits and verdicts identical |
 
 ## Tried, and did not help
 - **Feedback to the model.** Telling it what was measured and asking again met 52%, fresh answers without feedback 63% (difference 11 points, 95% range 22 to 0). On the practice requests feedback had looked better, 83% against 72%, so it was kept. A lesson about choosing on 18 requests and one run.

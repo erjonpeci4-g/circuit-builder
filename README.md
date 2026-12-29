@@ -55,4 +55,4 @@ This takes the stored AI answers of the first run, does everything after them ag
 - The op-amp is a simple model with the main numbers of one datasheet. No noise, no temperature.
 - Boards: two layers, up to about 20 parts, one connector, no mounting holes. KiCad finds no rule errors, which does not mean an engineer has reviewed them.
 
-See [EXPLAIN.md](EXPLAIN.md) for how it works, [SKILLS.md](SKILLS.md) for what each part achieved, [PLAN.md](PLAN.md) for decisions and earlier work by others, and [CREDITS.md](CREDITS.md) for licences.
+In the full project, `EXPLAIN.md` tells how it works, `SKILLS.md` what each part achieved, and `PLAN.md` the decisions and earlier work by others. Licences: [CREDITS.md](CREDITS.md).

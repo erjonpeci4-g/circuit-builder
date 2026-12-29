@@ -64,11 +64,14 @@ Share of 18 requests x 3 runs whose final circuit passed all five steps of the g
 - Feedback cost 11 points (-22 to 0). Practice had suggested the opposite. The setting was fixed beforehand and stays; dropping it needs a new test on new requests.
 - Never met: s03, s05, s06, s07, s11, s14, s16. Of the 26 missed tries, 18 fail on the target, 6 only with inexact parts, 1 at power-on, 1 cannot be read.
 - The two simulators agreed in all 486 graded results.
+- Repeat: everything after the stored AI answers of run 0 done again from nothing gave 162 of 162 identical circuits and verdicts (`results/repeat-sealed.json`, 15 minutes).
+- Requests the app offers ready-made: 26 of 29 solved in one run. The misses are sharp low-pass filters at 100 Hz, 3 kHz and 10 kHz; the app does not offer them ready.
+- Boards: 34 of 34 passing designs laid out, 0 KiCad errors, 0 warnings, 0 unconnected.
 
 ## Steps
 - [x] Search for existing work, licences, both simulators, textbook check
 - [x] 36 requests with reference solutions, grader and its test
 - [x] Tuner, repair step, board layout (all 36 reference circuits laid out without rule errors), app page
 - [x] Compare the two models on practice, fix settings, sealed test once
-- [ ] Ready designs, app library, cross-check with Xyce 7.10
-- [ ] Documents, handoff, zip test
+- [x] Ready designs, app library, cross-check with Xyce 7.10
+- [x] Documents, handoff, zip test
