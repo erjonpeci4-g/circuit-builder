@@ -79,6 +79,7 @@ def design(job, kind, x):
                 if r['board'].get('ok'):
                     pack(out / name, name, LIVE)
                     r['files'] = f'live/{name}'
+            r['file'] = name  # the page builds the addresses of the pictures and the zip from this
             LIVE.mkdir(parents=True, exist_ok=True)
             (LIVE / f'{name}.json').write_text(json.dumps(r), encoding='utf-8')
             job.update(done=True, id=name)

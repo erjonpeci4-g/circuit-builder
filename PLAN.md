@@ -75,3 +75,6 @@ Share of 18 requests x 3 runs whose final circuit passed all five steps of the g
 - [x] Compare the two models on practice, fix settings, sealed test once
 - [x] Ready designs, app library, cross-check with Xyce 7.10
 - [x] Documents, handoff, zip test
+
+## Live design, tried from the zip in an empty folder (29 December 2026)
+`make a signal 7 times bigger` took 47 s, `cut everything above 700 Hz` 105 s; both passed and got a board. The first try showed a missing board picture for live designs; fixed, and `tests/test_live.py` now covers that path.
