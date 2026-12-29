@@ -74,4 +74,4 @@ python -m cb.repeat sealed qwen3.5-4b
 - The op-amp is a simple model with the main numbers of one datasheet. No noise, no temperature.
 - Boards: two layers, up to about 20 parts, one connector, no mounting holes. KiCad finds no rule errors, which does not mean an engineer has reviewed them.
 
-In the full project, `EXPLAIN.md` tells how it works, `SKILLS.md` what each part achieved, and `PLAN.md` the decisions and earlier work by others. Licences: [CREDITS.md](CREDITS.md).
+In the full project, `SKILLS.md` tells what each part achieved and `PLAN.md` the decisions and earlier work by others. Licences: [CREDITS.md](CREDITS.md).
