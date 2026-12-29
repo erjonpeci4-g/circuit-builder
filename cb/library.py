@@ -12,7 +12,7 @@ from .custom import ready
 from .grade import tasks
 from .pipeline import boards, pack, record
 
-EXAMPLES = ['s07', 's06', 's16', 's13']  # one filter, one switch, one trick with diodes, one with memory
+EXAMPLES = ['s10', 's13', 's17', 's08']  # hum remover, switch with memory, sharp filter, mixer
 
 
 def main():

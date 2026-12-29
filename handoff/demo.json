@@ -1,0 +1,867 @@
+{
+ "what": "Real results of the sealed test, scored once, misses included. Simulated only, nothing was built.",
+ "date": "2026-12-29",
+ "model": "Qwen3.5 4B, 4-bit",
+ "methods": {
+  "copy the closest example": {
+   "share": 0.0,
+   "lowest_run": 0.0,
+   "highest_run": 0.0,
+   "interval_95": [
+    0.0,
+    0.0
+   ],
+   "groups": {
+    "known kind": 0.0,
+    "new kind": 0.0
+   }
+  },
+  "copy + tuning": {
+   "share": 0.2778,
+   "lowest_run": 0.2777777777777778,
+   "highest_run": 0.2777777777777778,
+   "interval_95": [
+    0.1111111111111111,
+    0.5
+   ],
+   "groups": {
+    "known kind": 0.5556,
+    "new kind": 0.0
+   }
+  },
+  "copy + tuning + repair": {
+   "share": 0.3889,
+   "lowest_run": 0.3888888888888889,
+   "highest_run": 0.3888888888888889,
+   "interval_95": [
+    0.16666666666666666,
+    0.6111111111111112
+   ],
+   "groups": {
+    "known kind": 0.6667,
+    "new kind": 0.1111
+   }
+  },
+  "model alone, no examples": {
+   "share": 0.0,
+   "lowest_run": 0.0,
+   "highest_run": 0.0,
+   "interval_95": [
+    0.0,
+    0.0
+   ],
+   "groups": {
+    "known kind": 0.0,
+    "new kind": 0.0
+   }
+  },
+  "model alone": {
+   "share": 0.037,
+   "lowest_run": 0.0,
+   "highest_run": 0.05555555555555555,
+   "interval_95": [
+    0.0,
+    0.1111111111111111
+   ],
+   "groups": {
+    "known kind": 0.0741,
+    "new kind": 0.0
+   }
+  },
+  "best of 4, no tuning": {
+   "share": 0.0556,
+   "lowest_run": 0.05555555555555555,
+   "highest_run": 0.05555555555555555,
+   "interval_95": [
+    0.0,
+    0.16666666666666666
+   ],
+   "groups": {
+    "known kind": 0.1111,
+    "new kind": 0.0
+   }
+  },
+  "4 answers + tuning, no examples": {
+   "share": 0.037,
+   "lowest_run": 0.0,
+   "highest_run": 0.1111111111111111,
+   "interval_95": [
+    0.0,
+    0.09259259259259259
+   ],
+   "groups": {
+    "known kind": 0.0741,
+    "new kind": 0.0
+   }
+  },
+  "one answer + tuning": {
+   "share": 0.2037,
+   "lowest_run": 0.16666666666666666,
+   "highest_run": 0.2222222222222222,
+   "interval_95": [
+    0.05555555555555555,
+    0.3703703703703704
+   ],
+   "groups": {
+    "known kind": 0.4074,
+    "new kind": 0.0
+   }
+  },
+  "4 answers + tuning": {
+   "share": 0.2407,
+   "lowest_run": 0.16666666666666666,
+   "highest_run": 0.2777777777777778,
+   "interval_95": [
+    0.07407407407407407,
+    0.42592592592592593
+   ],
+   "groups": {
+    "known kind": 0.4815,
+    "new kind": 0.0
+   }
+  },
+  "4 answers + tuning + repair": {
+   "share": 0.4259,
+   "lowest_run": 0.3888888888888889,
+   "highest_run": 0.5,
+   "interval_95": [
+    0.24074074074074073,
+    0.6296296296296297
+   ],
+   "groups": {
+    "known kind": 0.5185,
+    "new kind": 0.3333
+   }
+  },
+  "same, no feedback": {
+   "share": 0.6296,
+   "lowest_run": 0.5555555555555556,
+   "highest_run": 0.6666666666666666,
+   "interval_95": [
+    0.4259259259259259,
+    0.8333333333333334
+   ],
+   "groups": {
+    "known kind": 0.7407,
+    "new kind": 0.5185
+   }
+  },
+  "full loop": {
+   "share": 0.5185,
+   "lowest_run": 0.4444444444444444,
+   "highest_run": 0.5555555555555556,
+   "interval_95": [
+    0.31481481481481477,
+    0.7407407407407408
+   ],
+   "groups": {
+    "known kind": 0.5556,
+    "new kind": 0.4815
+   }
+  }
+ },
+ "requests": [
+  {
+   "id": "s01",
+   "title": "1.8 V from a 3.3 V supply",
+   "story": "Make a steady 1.8 V from a 3.3 V supply for a circuit that behaves like 10 kilohm to ground.",
+   "group": "known kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 vcc out 27k\nR2 out 0 10k",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 vcc out 3.6k\nR2 out 0 7.5k",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "output between 1.76 and 1.84 V",
+      "ngspice": 1.7934782608695656,
+      "xyce": 1.79347826087,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "draws at most 2 mA from the supply",
+      "ngspice": 0.41847826086956524,
+      "xyce": 0.41847826086960005,
+      "unit": "mA",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s02",
+   "title": "Cut hiss above 5 kHz into a heavy load",
+   "story": "Weaken hiss above 5 kHz. The next stage is heavy, about 10 kilohm, and the wanted signal must hardly shrink.",
+   "group": "known kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in out 100k\nC1 out 0 3.3n",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in out 680\nC1 out 0 47n",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "gain at 100 Hz between -1 and 0.1 dB",
+      "ngspice": -0.5729601596995247,
+      "xyce": -0.572960159699119,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 5 kHz between -4.2 and -2.4 dB",
+      "ngspice": -3.3218517240507444,
+      "xyce": -3.321851724050662,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 50 kHz at most -18 dB",
+      "ngspice": -20.08399451990647,
+      "xyce": -20.083994519906646,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s03",
+   "title": "100 times bigger, up to 20 kHz",
+   "story": "Amplify a small audio signal 100 times without turning it upside down, evenly over the whole hearing range up to 20 kHz. One op-amp is too slow for this.",
+   "group": "known kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 in fb1 9k\nR2 fb1 out1 90k\nR3 fb2 9k\nR4 out1 fb2 90k\nU1 in fb1 out1 OPAMP\nU2 fb2 out out OPAMP",
+    "ai_failed_at": "readable",
+    "final_circuit": "U1 0 fb out OPAMP\nR1 fb out 470k\nR2 fb in 4.7k\nC1 out in 22n\nC99 in fb 1.8n",
+    "passed": false,
+    "failed_at": "target",
+    "why": "gain at 20 kHz between 39 and 41 dB: got 37.4 dB",
+    "measured": [
+     {
+      "requirement": "gain at 100 Hz between 39.3 and 40.7 dB",
+      "ngspice": 39.99939563369309,
+      "xyce": 39.99939563369345,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 1 kHz between 39.3 and 40.7 dB",
+      "ngspice": 40.02745248411319,
+      "xyce": 40.02745248411372,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 20 kHz between 39 and 41 dB",
+      "ngspice": 37.44288097112626,
+      "xyce": 37.4428809711261,
+      "unit": "dB",
+      "ok": false
+     }
+    ],
+    "copies_ok_of_100": 25
+   }
+  },
+  {
+   "id": "s04",
+   "title": "Flip a signal and make it 4.7 times bigger, gently",
+   "story": "Amplify a signal 4.7 times and turn it upside down. The source is weak, so the input must look like at least 45 kilohm.",
+   "group": "known kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "2/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in m 47k\nR2 m out 220k\nU1 0 m out OPAMP",
+    "ai_failed_at": null,
+    "final_circuit": "R1 in m 100k\nR2 m out 470k\nU1 0 m out OPAMP",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "gain at 1 kHz between 13.04 and 13.84 dB",
+      "ngspice": 13.441788003220712,
+      "xyce": 13.441788003219957,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "inverted: phase at 1 kHz between 170 and 190 degrees",
+      "ngspice": 179.70007602658796,
+      "xyce": 179.70007602658794,
+      "unit": "deg",
+      "ok": true
+     },
+     {
+      "requirement": "input resistance at 1 kHz at least 45 kilohm",
+      "ngspice": 100.00180402452183,
+      "xyce": 100.00180402452324,
+      "unit": "kohm",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s05",
+   "title": "Cut sharply below 200 Hz",
+   "story": "Pass everything well above 200 Hz untouched and cut sharply below it, twice as steeply as a simple filter.",
+   "group": "known kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in a 15k\nC1 a 0 560n\nU1 a in out OPAMP\nR2 out b 15k\nC2 b 0 560n\nU2 b in out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in a 100\nC1 in 0 18n\nR2 a b 680\nC2 a out 10n\nU1 b out 0 OPAMP\nR99 in a 270\nC99 out in 56n",
+    "passed": false,
+    "failed_at": "target",
+    "why": "gain at 50 Hz at most -21.5 dB: got -13.8 dB",
+    "measured": [
+     {
+      "requirement": "gain at 50 Hz at most -21.5 dB",
+      "ngspice": -13.848993634102126,
+      "xyce": -13.848993634103365,
+      "unit": "dB",
+      "ok": false
+     },
+     {
+      "requirement": "gain at 200 Hz between -4.2 and -2 dB",
+      "ngspice": -3.8989125310082913,
+      "xyce": -3.8989125310080452,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 2 kHz between -0.3 and 0.3 dB",
+      "ngspice": -0.0641168030210231,
+      "xyce": -0.06411680302073845,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  },
+  {
+   "id": "s06",
+   "title": "Let a weak 3.3 V pin switch a 9 V LED",
+   "story": "A 3.3 V control pin should switch an LED that runs from 9 V. The LED is already wired from the 9 V supply to \"out\", so pull current out of \"out\" when \"in\" is 3.3 V. The pin can only give 0.5 mA.",
+   "group": "known kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 vcc out 150\nR2 in b 10k\nQ1 b out e NPN",
+    "ai_failed_at": "readable",
+    "final_circuit": "R1 vcc out 150\nR2 in b 10k\nQ1 b out e NPN",
+    "passed": false,
+    "failed_at": "readable",
+    "why": "\"e\" is connected to only one part, so it leads nowhere",
+    "measured": [],
+    "copies_ok_of_100": null
+   }
+  },
+  {
+   "id": "s07",
+   "title": "Pick out a 1 kHz tone and lift it",
+   "story": "Pick out a 1 kHz tone, make it about 3 times stronger, and weaken everything far from it.",
+   "group": "known kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "U1 in m out OPAMP\nR1 in m1 1k\nC1 m1 m 1u\nR2 m out 10k\nR3 m out 100k\nR4 m m 1k",
+    "ai_failed_at": "readable",
+    "final_circuit": "C1 in m 27n\nR1 0 m 9.1k\nC2 out 0 1u\nU1 0 m out OPAMP",
+    "passed": false,
+    "failed_at": "real parts",
+    "why": "only 5 of 100 copies built from ordinary parts still work",
+    "measured": [
+     {
+      "requirement": "gain at 100 Hz at most -3 dB",
+      "ngspice": -3.595629301988759,
+      "xyce": -3.5958263180238004,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 1 kHz between 9 and 11 dB",
+      "ngspice": 9.809241123134418,
+      "xyce": 9.809044110196584,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 10 kHz at most -3 dB",
+      "ngspice": -3.261307321175856,
+      "xyce": -3.2615040247538762,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 5
+   }
+  },
+  {
+   "id": "s08",
+   "title": "Mix two signals, one 2 times and one 5 times",
+   "story": "Add two signals: the first 2 times stronger, the second 5 times stronger. The result must be upside down.",
+   "group": "known kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in m 10k\nR2 in2 m 2k\nR3 m out 100k\nU1 0 m out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in m 62k\nR2 in2 m 24k\nR3 m out 120k\nU1 0 m out OPAMP",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "gain from \"in\" at 1 kHz between 5.62 and 6.42 dB",
+      "ngspice": 5.735490371006195,
+      "xyce": 5.735490371007831,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain from \"in2\" at 1 kHz between 13.58 and 14.38 dB",
+      "ngspice": 13.979099326739153,
+      "xyce": 13.97909932673963,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "inverted: phase at 1 kHz between 170 and 190 degrees",
+      "ngspice": 179.58219683377683,
+      "xyce": 179.58219683377686,
+      "unit": "deg",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 96
+   }
+  },
+  {
+   "id": "s09",
+   "title": "Hold off for a moment after power arrives",
+   "story": "When 5 V arrives at the input, keep the output low for a moment, then let it rise.",
+   "group": "known kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in out 10k\nC1 out 0 10u\nU1 in out out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in out 3.6k\nC1 out 0 68u\nR2 out 0 3meg",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "output at most 1 V, 50 ms after the input rises",
+      "ngspice": 0.9232538713982199,
+      "xyce": 0.9232549966998496,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "output at least 4 V, 500 ms after the input rises",
+      "ngspice": 4.336977665642946,
+      "xyce": 4.336977843102635,
+      "unit": "V",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s10",
+   "title": "Remove 50 Hz mains hum",
+   "story": "Remove the 50 Hz hum of the power grid while keeping slower and faster signals, using only resistors and capacitors.",
+   "group": "new kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "C1 in out 10n\nR1 out 0 8.2k",
+    "ai_failed_at": "target",
+    "final_circuit": "C1 in a 100n\nR1 a 0 5.6k\nC2 a out 100n\nR2 out in 120k",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "gain at 5 Hz between -3 and 0.1 dB",
+      "ngspice": -1.5537018550864912,
+      "xyce": -1.5537018550862376,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 50 Hz at most -15 dB",
+      "ngspice": -18.69075276080767,
+      "xyce": -18.69075276080796,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 500 Hz between -3 and 0.1 dB",
+      "ngspice": -1.456936996501304,
+      "xyce": -1.4569369965017134,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s11",
+   "title": "Delay a tone by a quarter turn without changing its size",
+   "story": "Shift a 1 kHz tone back by a quarter of a cycle while leaving the strength of every frequency unchanged.",
+   "group": "new kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "U1 in fb out OPAMP\nR1 fb 0 1k\nC1 fb 0 100n\nR2 fb 0 10k\nC2 fb 0 1n",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in out 10\nC1 in vcc 1.8u\nR2 in out 10\nC2 out vcc 330n\nC99 0 out 10n",
+    "passed": false,
+    "failed_at": "target",
+    "why": "phase at 1 kHz between -100 and -80 degrees: got -0.612 deg",
+    "measured": [
+     {
+      "requirement": "gain at 100 Hz between -0.4 and 0.4 dB",
+      "ngspice": -0.00434680947034454,
+      "xyce": -0.004346809470097549,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 1 kHz between -0.4 and 0.4 dB",
+      "ngspice": -0.004836834093053568,
+      "xyce": -0.004836834092907873,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 10 kHz between -0.4 and 0.4 dB",
+      "ngspice": -0.0535621717403702,
+      "xyce": -0.05356217174001702,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "phase at 1 kHz between -100 and -80 degrees",
+      "ngspice": -0.6116709144943057,
+      "xyce": -0.6116709144945675,
+      "unit": "deg",
+      "ok": false
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  },
+  {
+   "id": "s12",
+   "title": "Amplify only the difference of two wires",
+   "story": "Amplify the difference \"in\" minus \"in2\" 5 times and ignore anything the two wires have in common.",
+   "group": "new kind",
+   "runs_met": "1/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 in m 9.1k\nR2 in2 m 9.1k\nR3 m out 47k\nU1 m m out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 out m 1.5meg\nR2 in2 m 10\nR3 in2 m 75k\nU1 in m out OPAMP",
+    "passed": false,
+    "failed_at": "real parts",
+    "why": "only 2 of 100 copies built from ordinary parts still work",
+    "measured": [
+     {
+      "requirement": "gain for the difference at 1 kHz between 13.5 and 14.5 dB",
+      "ngspice": 13.785854752561677,
+      "xyce": 13.785659558963674,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "not inverted: phase at 1 kHz between -10 and 10 degrees",
+      "ngspice": -0.257265509053672,
+      "xyce": -0.25725972776028433,
+      "unit": "deg",
+      "ok": true
+     },
+     {
+      "requirement": "gain for what both share at 1 kHz at most -20 dB",
+      "ngspice": -80.12299131043224,
+      "xyce": -80.12305583383927,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 2
+   }
+  },
+  {
+   "id": "s13",
+   "title": "A switch that ignores jitter",
+   "story": "Switch cleanly even when the input jitters: the output goes low when the input rises past 3 V and goes high again only when it falls below 2 V.",
+   "group": "new kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": true,
+   "first_run": {
+    "ai_wrote": "R1 in p 10k\nR2 vcc p 10k\nU1 p m out OPAMP\nR3 out m 10k\nR4 out m 10k\nR5 in m 0 10k",
+    "ai_failed_at": "readable",
+    "final_circuit": "R1 m p 3.9k\nR2 out p 110k\nR3 vcc m 56k\nR4 m 0 56k\nU1 m in out OPAMP",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "output drops when the rising input is between 2.85 and 3.15 V",
+      "ngspice": 2.9991134795232903,
+      "xyce": 2.998786245757185,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "output returns when the falling input is between 1.85 and 2.15 V",
+      "ngspice": 2.0004549272751486,
+      "xyce": 2.0007942869670985,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "output swings at least 4.5 V",
+      "ngspice": 5.054853682410369,
+      "xyce": 5.0551409299833105,
+      "unit": "V",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 100
+   }
+  },
+  {
+   "id": "s14",
+   "title": "Keep 2 mA flowing whatever the load",
+   "story": "Pull a steady 2 mA through a load that can change between 100 ohm and 2 kilohm. The load is already wired from the 9 V supply to \"out\".",
+   "group": "new kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "Q1 vcc out e NPN\nR1 out 0 4.5k",
+    "ai_failed_at": "readable",
+    "final_circuit": "R1 0 out 620k\nQ1 0 out 0 PNP\nR2 out 0 4.3k",
+    "passed": false,
+    "failed_at": "target",
+    "why": "current between 1.8 and 2.2 mA with a 2 kilohm load: got 1.44 mA",
+    "measured": [
+     {
+      "requirement": "current between 1.8 and 2.2 mA with a 100 ohm load",
+      "ngspice": 2.0593161893025247,
+      "xyce": 2.059316175839996,
+      "unit": "mA",
+      "ok": true
+     },
+     {
+      "requirement": "current between 1.8 and 2.2 mA with a 2 kilohm load",
+      "ngspice": 1.4353190745073237,
+      "xyce": 1.4353190679685,
+      "unit": "mA",
+      "ok": false
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  },
+  {
+   "id": "s15",
+   "title": "Protect an input from voltages that are too high",
+   "story": "Let small signals through but never let the output go beyond about 0.9 V in either direction, even when the input is at +5 V or -5 V.",
+   "group": "new kind",
+   "runs_met": "2/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 in out 1k\nD1 out 0 1N4148",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in out 10k\nR2 out 0 2.2k\nD1 0 out 1N4148\nR99 0 out 7.5k",
+    "passed": false,
+    "failed_at": "target",
+    "why": "output between 0.17 and 0.21 V when the input is 0.2 V: got 0.0287 V",
+    "measured": [
+     {
+      "requirement": "output at most 0.9 V when the input is 5 V",
+      "ngspice": 0.716453213387854,
+      "xyce": 0.7164532133878,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "output at least -0.9 V when the input is -5 V",
+      "ngspice": -0.4986768394432729,
+      "xyce": -0.4986651826707,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "output between 0.17 and 0.21 V when the input is 0.2 V",
+      "ngspice": 0.028656591475569346,
+      "xyce": 0.02865659144156,
+      "unit": "V",
+      "ok": false
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  },
+  {
+   "id": "s16",
+   "title": "Keep only the upper half of a tiny wave",
+   "story": "Keep only the positive half of a tiny 0.2 V wave at 1 kHz and give zero during the negative half. A plain diode cannot do this because it wastes 0.6 V.",
+   "group": "new kind",
+   "runs_met": "0/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 in m 10k\nR2 vcc p 10k\nD1 p m 1N4148\nU1 p m out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 vcc m 2.2meg\nR2 m 0 560k\nR3 in m 160k\nR4 m out 22k\nR5 in out 150k\nR99 0 in 24k",
+    "passed": false,
+    "failed_at": "target",
+    "why": "average output between 0.054 and 0.074 V: got 0.0804 V",
+    "measured": [
+     {
+      "requirement": "highest output between 0.18 and 0.22 V",
+      "ngspice": 0.18058365522143066,
+      "xyce": 0.1805838102712,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "lowest output between -0.02 and 0.02 V",
+      "ngspice": -0.019796564127886898,
+      "xyce": -0.01979671917769,
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "requirement": "average output between 0.054 and 0.074 V",
+      "ngspice": 0.0803935332064843,
+      "xyce": 0.08039354554677189,
+      "unit": "V",
+      "ok": false
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  },
+  {
+   "id": "s17",
+   "title": "Cut extremely sharply above 1 kHz",
+   "story": "Pass everything well below 1 kHz untouched and cut extremely sharply above it: at 4 kHz only a hundredth may be left.",
+   "group": "new kind",
+   "runs_met": "3/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "R1 in a 15k\nR2 a b 15k\nR3 b c 15k\nR4 c p 15k\nC1 a b 10n\nC2 b c 10n\nC3 c p 10n\nC4 p out 10n\nU1 p out out OPAMP",
+    "ai_failed_at": "target",
+    "final_circuit": "R1 in a 910\nR2 a b 120k\nC1 b c 15n\nR4 c out 510\nC2 a 0 330n\nC3 b 0 390p\nC4 c 0 39n\nU1 b out out OPAMP",
+    "passed": true,
+    "failed_at": null,
+    "why": "",
+    "measured": [
+     {
+      "requirement": "gain at 100 Hz between -0.4 and 0.4 dB",
+      "ngspice": -0.03084822056048164,
+      "xyce": -0.03084822056005099,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 1 kHz between -4.5 and -1.5 dB",
+      "ngspice": -2.989575646495019,
+      "xyce": -2.9895756464951444,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 4 kHz at most -40 dB",
+      "ngspice": -43.043383672121706,
+      "xyce": -43.043383672122395,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 98
+   }
+  },
+  {
+   "id": "s18",
+   "title": "Strength falls evenly with frequency",
+   "story": "Make each frequency weaker in proportion: 10 times amplification at 100 Hz, none at 1 kHz, and never more than 200 times for very slow signals.",
+   "group": "new kind",
+   "runs_met": "1/3",
+   "runs_met_ai_alone": "0/3",
+   "met_search_without_ai": false,
+   "first_run": {
+    "ai_wrote": "U1 0 m out OPAMP\nR1 in m out 1k",
+    "ai_failed_at": "readable",
+    "final_circuit": "R1 in out 10\nC1 out in 100n\nR2 out in 10\nR99 out in 11k",
+    "passed": false,
+    "failed_at": "target",
+    "why": "gain at 100 Hz between 19 and 21 dB: got -0.00434 dB",
+    "measured": [
+     {
+      "requirement": "gain at 0.1 Hz at most 46 dB",
+      "ngspice": -0.004339887261540495,
+      "xyce": -0.004339887261393843,
+      "unit": "dB",
+      "ok": true
+     },
+     {
+      "requirement": "gain at 100 Hz between 19 and 21 dB",
+      "ngspice": -0.004339886833811538,
+      "xyce": -0.004339886833727599,
+      "unit": "dB",
+      "ok": false
+     },
+     {
+      "requirement": "gain at 1 kHz between -1 and 1 dB",
+      "ngspice": -0.004339844489276922,
+      "xyce": -0.004339844489559611,
+      "unit": "dB",
+      "ok": true
+     }
+    ],
+    "copies_ok_of_100": 0
+   }
+  }
+ ]
+}

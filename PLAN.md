@@ -41,10 +41,34 @@ One run on 18 requests does not prove that the smaller model is better. It was p
 - Sealed test: 3 runs of every request, once. Nothing is changed afterwards.
 - SHA-256 of `tasks/sealed.json`: `b47f30bcc7859e1e13cfb18f1c4927b930118cdd927d163eb2a508c17c53145a`
 
+## Results, sealed test scored once on 29 December 2026
+Share of 18 requests x 3 runs whose final circuit passed all five steps of the grader. Files: `results/score-sealed-qwen3.5-4b.json`, `results/versus-sealed.json`.
+
+| Method | All | Runs | 95% range | Known kind | New kind |
+|---|---|---|---|---|---|
+| Copy the closest practice circuit | 0% | - | 0-0% | 0% | 0% |
+| Copy + tuning, no AI | 28% | - | 11-50% | 56% | 0% |
+| Copy + tuning + repair, no AI | 39% | - | 17-61% | 67% | 11% |
+| Model alone, no examples | 0% | 0-0% | 0-0% | 0% | 0% |
+| Model alone | 4% | 0-6% | 0-11% | 7% | 0% |
+| Best of 4 answers, no tuning | 6% | 6-6% | 0-17% | 11% | 0% |
+| 4 answers + tuning, no examples | 4% | 0-11% | 0-9% | 7% | 0% |
+| One answer + tuning | 20% | 17-22% | 6-37% | 41% | 0% |
+| 4 answers + tuning | 24% | 17-28% | 7-43% | 48% | 0% |
+| 4 answers + tuning + repair | 43% | 39-50% | 24-63% | 52% | 33% |
+| **Full loop (with feedback)** | **52%** | 44-56% | 31-74% | 56% | 48% |
+| Same number of answers, no feedback | 63% | 56-67% | 43-83% | 74% | 52% |
+
+- Full loop against model alone: +48 points (95% range 28 to 69).
+- Full loop against the search without AI: +13 (-7 to 33); on new kinds +37 (11 to 63), on known kinds -11 (-33 to 0). The no-AI search also does less computing: it starts from one circuit, the loop from up to 12.
+- Feedback cost 11 points (-22 to 0). Practice had suggested the opposite. The setting was fixed beforehand and stays; dropping it needs a new test on new requests.
+- Never met: s03, s05, s06, s07, s11, s14, s16. Of the 26 missed tries, 18 fail on the target, 6 only with inexact parts, 1 at power-on, 1 cannot be read.
+- The two simulators agreed in all 486 graded results.
+
 ## Steps
 - [x] Search for existing work, licences, both simulators, textbook check
 - [x] 36 requests with reference solutions, grader and its test
 - [x] Tuner, repair step, board layout (all 36 reference circuits laid out without rule errors), app page
-- [ ] Compare the two models on practice, fix settings, sealed test once
+- [x] Compare the two models on practice, fix settings, sealed test once
 - [ ] Ready designs, app library, cross-check with Xyce 7.10
 - [ ] Documents, handoff, zip test

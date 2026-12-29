@@ -1,0 +1,242 @@
+[
+ {
+  "first": "full loop",
+  "second": "model alone",
+  "group": "all",
+  "difference": 0.4815,
+  "interval_95": [
+   0.2778,
+   0.6852
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "model alone",
+  "group": "known kind",
+  "difference": 0.4815,
+  "interval_95": [
+   0.1852,
+   0.7778
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "model alone",
+  "group": "new kind",
+  "difference": 0.4815,
+  "interval_95": [
+   0.2222,
+   0.7407
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "copy + tuning + repair",
+  "group": "all",
+  "difference": 0.1296,
+  "interval_95": [
+   -0.0741,
+   0.3333
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "copy + tuning + repair",
+  "group": "known kind",
+  "difference": -0.1111,
+  "interval_95": [
+   -0.3333,
+   0.0
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "copy + tuning + repair",
+  "group": "new kind",
+  "difference": 0.3704,
+  "interval_95": [
+   0.1111,
+   0.6296
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "4 answers + tuning + repair",
+  "group": "all",
+  "difference": 0.0926,
+  "interval_95": [
+   0.0185,
+   0.1852
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "4 answers + tuning + repair",
+  "group": "known kind",
+  "difference": 0.037,
+  "interval_95": [
+   0.0,
+   0.1111
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "4 answers + tuning + repair",
+  "group": "new kind",
+  "difference": 0.1481,
+  "interval_95": [
+   0.0,
+   0.3333
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "same, no feedback",
+  "group": "all",
+  "difference": -0.1111,
+  "interval_95": [
+   -0.2222,
+   0.0
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "same, no feedback",
+  "group": "known kind",
+  "difference": -0.1852,
+  "interval_95": [
+   -0.3704,
+   0.0
+  ]
+ },
+ {
+  "first": "full loop",
+  "second": "same, no feedback",
+  "group": "new kind",
+  "difference": -0.037,
+  "interval_95": [
+   -0.1481,
+   0.0741
+  ]
+ },
+ {
+  "first": "one answer + tuning",
+  "second": "model alone",
+  "group": "all",
+  "difference": 0.1667,
+  "interval_95": [
+   0.037,
+   0.3148
+  ]
+ },
+ {
+  "first": "one answer + tuning",
+  "second": "model alone",
+  "group": "known kind",
+  "difference": 0.3333,
+  "interval_95": [
+   0.1111,
+   0.5926
+  ]
+ },
+ {
+  "first": "one answer + tuning",
+  "second": "model alone",
+  "group": "new kind",
+  "difference": 0.0,
+  "interval_95": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "one answer + tuning",
+  "group": "all",
+  "difference": 0.037,
+  "interval_95": [
+   0.0,
+   0.0926
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "one answer + tuning",
+  "group": "known kind",
+  "difference": 0.0741,
+  "interval_95": [
+   0.0,
+   0.1852
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "one answer + tuning",
+  "group": "new kind",
+  "difference": 0.0,
+  "interval_95": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "first": "4 answers + tuning + repair",
+  "second": "4 answers + tuning",
+  "group": "all",
+  "difference": 0.1852,
+  "interval_95": [
+   0.0556,
+   0.3333
+  ]
+ },
+ {
+  "first": "4 answers + tuning + repair",
+  "second": "4 answers + tuning",
+  "group": "known kind",
+  "difference": 0.037,
+  "interval_95": [
+   0.0,
+   0.1111
+  ]
+ },
+ {
+  "first": "4 answers + tuning + repair",
+  "second": "4 answers + tuning",
+  "group": "new kind",
+  "difference": 0.3333,
+  "interval_95": [
+   0.1111,
+   0.5926
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "4 answers + tuning, no examples",
+  "group": "all",
+  "difference": 0.2037,
+  "interval_95": [
+   0.0556,
+   0.3889
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "4 answers + tuning, no examples",
+  "group": "known kind",
+  "difference": 0.4074,
+  "interval_95": [
+   0.1481,
+   0.6667
+  ]
+ },
+ {
+  "first": "4 answers + tuning",
+  "second": "4 answers + tuning, no examples",
+  "group": "new kind",
+  "difference": 0.0,
+  "interval_95": [
+   0.0,
+   0.0
+  ]
+ }
+]
