@@ -25,6 +25,10 @@ def main():
         for t in T:
             result[t] = json.loads((HERE / f'results/{folder}/{t}-0.json').read_text(encoding='utf-8'))
             result[t]['final'] = json.loads((HERE / f'results/regraded/{folder}/{t}-0.json').read_text(encoding='utf-8'))['final']
+    for f in (HERE / f'results/again-{model}').glob('*-0.json'):  # the sharp filters, designed once more with the corrected checks
+        r = json.loads(f.read_text(encoding='utf-8'))
+        r['final'] = json.loads((HERE / f'results/regraded/again-{model}/{f.name}').read_text(encoding='utf-8'))['final']
+        result[r['task']] = r
     with Bench() as b, ThreadPoolExecutor(3) as pool:
         both = {**tests, **extra}
         recs = dict(zip(both, pool.map(lambda t: record(b, both[t], result[t]['rounds'][0]['answers'][0], result[t]['final']['full loop'], len(result[t]['rounds'])), both)))

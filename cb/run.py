@@ -5,7 +5,8 @@ python -m cb.run work <practice|sealed> <model name> [runs]    simulates, tunes,
 python -m cb.run work <practice|sealed> copy                   the baseline without AI
 
 "work" stops a request when it needs a new answer from the model and lists it in answers/<set>-<model>/wanted.json; "ask"
-writes those answers. The set "ready" holds the requests the app opens with: only the full loop runs on them. The two take turns until nothing is wanted, so the graphics card is only held while the model
+writes those answers. The set "ready" holds the requests the app opens with: only the full loop runs on them.
+"again" is its sharp low-pass filters, designed once more after the checks were corrected. The two take turns until nothing is wanted, so the graphics card is only held while the model
 writes. Every answer and every result is stored, so an interrupted run continues where it stopped.
 """
 import hashlib
@@ -207,7 +208,7 @@ def main():
     runs = int(sys.argv[4]) if len(sys.argv) > 4 else 1
     out = HERE / 'results' / f'{which}-{model}'
     out.mkdir(parents=True, exist_ok=True)
-    T, waiting = ready() if which == 'ready' else list(tasks((which,)).values()), []
+    T, waiting = [t for t in ready() if which == 'ready' or t['kind'] == 'low'] if which in ('ready', 'again') else list(tasks((which,)).values()), []
     with Bench() as b:
         d = Designer(b, book)
 
@@ -218,7 +219,7 @@ def main():
                 return
             t0 = time.time()
             try:
-                r = baseline(d, task) if run == 'copy' else only_loop(d, task, run) if which == 'ready' else one(d, task, run)
+                r = baseline(d, task) if run == 'copy' else only_loop(d, task, run) if which in ('ready', 'again') else one(d, task, run)
             except Waiting:
                 waiting.append(path.stem)
                 return

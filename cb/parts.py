@@ -24,7 +24,7 @@ PORTS = {'in', 'in2', 'out', 'vcc', 'vee', '0'}
 
 
 class BadCircuit(ValueError):
-    """The text is not a circuit we can accept. The message says why, in words a model or person can act on."""
+    """The text is not an acceptable circuit. The message says why, in words a model or person can act on."""
 
 
 @dataclass(frozen=True)

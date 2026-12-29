@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A double-pole Sallen-Key high-pass filter provides the required 40 dB/decade slope and flat passband. The corner frequency is set to 300 Hz using R = 10k and C = 0.053\u00b5F.\n```\nR1 in a 10k\nR2 a b 10k\nC1 a 0 0.053u\nC2 b out 0.053u\nU1 b out out OPAMP\n```"}

@@ -11,6 +11,10 @@ compared with its checks. Rules:
 Two rules came later, from looking at designs that still passed: the pin limit of the LED driver, and "everywhere" instead of
 one point further out (a filter was right at that point and had a peak behind it).
 
+A third came with the second design round of the app's sharp filters: one was right at the measured frequencies and five times too
+loud between two of them. "Everything" now covers that stretch too, but only for the sentences of the app. The sealed requests keep
+the checks they were scored with.
+
 first-scoring is the Git tag of the state before this file.
 """
 import copy
@@ -69,8 +73,13 @@ def _tri(f, v1=5):
 def extra(t):
     """(new benches, new checks) for one request. A new bench gets the number after the existing ones."""
     k, new = t['kind'], len(t['benches'])
-    if k in ('low-pass', 'high-pass', 'band-pass', 'second-order low-pass', 'second-order high-pass', 'active band-pass', 'notch', 'fourth-order low-pass', 'low', 'high'):
+    if k in ('low-pass', 'high-pass', 'band-pass', 'second-order low-pass', 'second-order high-pass', 'active band-pass', 'notch', 'fourth-order low-pass'):
         return _further(t)
+    if k in ('low', 'high'):  # the app's own sentences: "cuts everything above", "weakens everything below"
+        benches, checks = _further(t)
+        a, b = sorted((c for c in t['checks'] if c['m'] == 'gain'), key=lambda c: c['f'])[slice(1, 3) if k == 'low' else slice(0, 2)]
+        bench, check = _range(a['f'], b['f'], None, a['max'] if k == 'low' else b['max'], new + len(benches))
+        return [*benches, bench], [*checks, check]
     if k == 'all-pass':  # "the strength of every frequency unchanged"
         return _split([_range(10, 1e5, -0.4, 0.4, new)])
     if k == 'treble boost':  # "high notes": to the end of hearing

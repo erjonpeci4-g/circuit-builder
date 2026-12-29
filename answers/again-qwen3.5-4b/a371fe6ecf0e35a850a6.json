@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A double-pole active low-pass filter (two stages cascaded) provides a steeper roll-off than a single stage. The cutoff frequency is set to 3 kHz, and two identical stages (R=82k, C=6.5nF) give a -40 dB/decade slope.\n```\nR1 in a 82k\nC1 a out 6.5n\nR2 out b 82k\nC2 b out 6.5n\nU1 p out out OPAMP\n```"}

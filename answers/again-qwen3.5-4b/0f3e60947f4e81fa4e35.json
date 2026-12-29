@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A passive high-pass filter with a steeper roll-off uses a capacitor in series with a resistor and a second capacitor in parallel to ground to create a second pole. The cutoff frequency is set to 3 kHz using f = 1 / (2 * pi * R * C).\n```\nC1 in a 10n\nR1 a out 560\nC2 out 0 100n\n```"}

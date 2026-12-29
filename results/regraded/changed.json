@@ -1,5 +1,16 @@
 [
  {
+  "set": "again-qwen3.5-4b",
+  "task": "low-3000",
+  "netlist": "C1 in a 3.3u\nR1 a out 10\nR2 in b 24\nC2 b 0 3.3u\nC3 out vcc 39u\nU1 b out out OPAMP",
+  "passes_now": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 3 kHz to 12 kHz at most -2 dB: got 11.8 dB",
+  "where": [
+   "full loop #0"
+  ]
+ },
+ {
   "set": "practice-copy",
   "task": "p09",
   "netlist": "R1 in m 1.5meg\nR2 m out 1.5meg\nU1 0 m out OPAMP",

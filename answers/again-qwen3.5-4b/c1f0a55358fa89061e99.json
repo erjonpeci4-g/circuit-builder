@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "Use a Sallen-Key high-pass filter topology with two capacitors and two resistors to achieve the steeper roll-off required.\nThe cutoff frequency is set by $f_c = \\frac{1}{2\\pi RC}$ using $R=31.8k\\Omega$ and $C=50nF$.\n```\nR1 in a 31.8k\nR2 a p 31.8k\nC1 a 0 50n\nC2 p out 50n\nU1 p out out OPAMP\n```"}

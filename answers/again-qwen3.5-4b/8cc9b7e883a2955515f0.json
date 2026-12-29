@@ -1,0 +1,1 @@
+{"seed": 2, "answer": "A double-pole Sallen-Key filter provides the required -40 dB/decade roll-off above 10 kHz. The cutoff frequency is set by f = 1/(2\u03c0RC) using matched components for a maximally flat response, with R=10k\u03a9 and C=159nF.\n```\nR1 in a 10k\nR2 a b 10k\nC1 b out 159n\nC2 b 0 159n\nU1 in b out out OPAMP\n```"}

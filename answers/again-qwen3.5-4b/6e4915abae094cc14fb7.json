@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A Sallen-Key high-pass filter with two stages provides the required steep roll-off; set R=10k and C=1n for a corner frequency of 16 Hz, then add a gain stage to reach unity gain at 1 kHz. The cutoff frequency is calculated as f = 1 / (2 * pi * R * C).\n```\nR1 in p 10k\nR2 p a 10k\nC1 in a 1n\nC2 a out 1n\nU1 p out out OPAMP\nR3 out 0 100k\n```"}

@@ -792,6 +792,15 @@
   "netlist": "R1 in a 270\nR2 a b 2.2meg\nC1 b 0 33p\nC2 a 0 560n\nU1 b out out OPAMP\nC99 out a 1u"
  },
  {
+  "group": "bad",
+  "task": "low-3000",
+  "what": "makes 6.5 kHz five times louder, between two measured points",
+  "passed": false,
+  "failed_at": "target",
+  "why": "gain everywhere from 3 kHz to 12 kHz at most -2 dB: got 11.8 dB",
+  "netlist": "C1 in a 3.3u\nR1 a out 10\nR2 in b 24\nC2 b 0 3.3u\nC3 out vcc 39u\nU1 b out out OPAMP"
+ },
+ {
   "group": "broken",
   "task": "p01",
   "what": "R1: 10 times too big",

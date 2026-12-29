@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "This design uses two cascaded RC high-pass stages to achieve a steeper roll-off (order 2) than a single stage. The cutoff frequency is set to 100 Hz using the formula f = 1 / (2 * pi * R * C), where R is 16 k\u03a9 and C is 10 nF for each stage.\n```\nR1 in a 16k\nC1 a 0 10n\nR2 a b 16k\nC2 b 0 10n\n```"}

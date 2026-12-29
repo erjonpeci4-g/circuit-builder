@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A passive RC high-pass filter with a corner frequency of 3 kHz provides a single pole slope of 20 dB/decade. Using the formula $f_c = 1 / (2 \\pi R C)$, selecting $R = 10\\text{k}\\Omega$ and $C = 5.3\\text{nF}$ sets the cutoff precisely at 3 kHz, meeting the gain requirements below and above this point.\n```\nC1 in out 5.3n\nR1 out 0 10k\n```"}

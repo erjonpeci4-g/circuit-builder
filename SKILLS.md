@@ -5,7 +5,7 @@
 | Checking simulators before trusting them (ngspice, Xyce) | `cb/textbook.py`, `results/textbook.json` | 10 of 10 textbook values matched by both |
 | Cross-checking a tool against its official release | `docker/`, `results/xyce710.json` | Xyce 7.10.0 built from source: 94 measurements identical, no verdict changed |
 | Writing tasks with measurable targets and reference solutions | `cb/tasks_source.py`, `cb/promises.py`, `tasks/` | 36 requests, 36 references pass, also after the checks were made stricter |
-| Building a grader and testing the grader | `cb/grade.py`, `cb/grader_test.py`, `results/grader.json` | 47 of 47 good circuits pass, 41 of 41 wrong ones fail, 20 of them real designs that had fooled the first version. Of 500 circuits with one random mistake, 462 fail; the other 38 still meet every requirement |
+| Building a grader and testing the grader | `cb/grade.py`, `cb/grader_test.py`, `results/grader.json` | 47 of 47 good circuits pass, 42 of 42 wrong ones fail, 21 of them real designs that had fooled an earlier version. Of 500 circuits with one random mistake, 462 fail; the other 38 still meet every requirement |
 | Correcting a result after publishing it | `cb/promises.py`, `cb/regrade.py`, `results/regraded/` | A review found holes in the grader. Every request was compared with its checks and the saved designs were graded again: 52% became 41% |
 | Catching what a simulator hides | "wakes up" step in `cb/grade.py` | 23 amplifiers wired backwards were all caught, 19 of them only by this power-on step |
 | Two simulators as independent judges | `cb/deck.py`, `cb/sim.py`, `compare()` in `cb/grade.py` | In 486 graded results of the sealed test they never disagreed beyond the limits. It guards the result; it did not change it |
@@ -17,7 +17,7 @@
 | Strong baseline without AI | `baseline()` in `cb/run.py` | 28%, which puts the 41% in proportion |
 | Sealed test, fixed settings, ranges | `cb/score.py`, `cb/versus.py`, PLAN.md | Settings and file fingerprint committed before the first scoring |
 | Running untrusted model output safely | `cb/client.py`, `cb/parts.py` | Only R, C, D, Q, U lines are read; no network, limited memory and processes |
-| Automatic board layout (KiCad) | `cb/board.py` | 32 of 32 passing designs and all 36 reference circuits laid out with no KiCad rule error and nothing unconnected |
+| Automatic board layout (KiCad) | `cb/board.py` | 35 of 35 passing designs and all 36 reference circuits laid out with no KiCad rule error and nothing unconnected |
 | Reproducibility | `cb/repeat.py`, `results/repeat-sealed.json` | A second full run from the stored AI answers: 162 of 162 circuits and verdicts identical (done with the first grader) |
 
 ## Tried, and did not help

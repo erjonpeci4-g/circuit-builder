@@ -10,7 +10,7 @@ from .grade import tasks
 
 if __name__ == '__main__':
     T = {**tasks(), **{t['id']: t for t in ready()}}
-    files = [f for d in sorted((HERE / 'results').iterdir()) if d.is_dir() and d.name.split('-')[0] in ('practice', 'sealed', 'ready') for f in sorted(d.glob('*.json'))]
+    files = [f for d in sorted((HERE / 'results').iterdir()) if d.is_dir() and d.name.split('-')[0] in ('practice', 'sealed', 'ready', 'again') for f in sorted(d.glob('*.json'))]
     saved = {f: json.loads(f.read_text(encoding='utf-8')) for f in files}
     jobs = list(dict.fromkeys((r['task'], v['netlist']) for r in saved.values() for v in r['final'].values()))
     print(len(files), 'files,', len(jobs), 'different designs', flush=True)

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To achieve twice the slope of a simple filter (4th order), use two cascaded Sallen-Key stages.\nThe cutoff frequency for each stage is $f_c = 1 / (2\\pi R\\sqrt{C_1 C_2})$, so for $f_c \\approx 300$ Hz with $C=10$ nF, $R$ should be around $9.2$ k$\\Omega$.\n```\nR1 in a 9.2k\nR2 a p 9.2k\nC1 a out 10n\nC2 p 0 10n\nU1 p a out OPAMP\n```"}

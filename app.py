@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import threading
 import time
 import traceback
@@ -132,6 +133,12 @@ class Page(BaseHTTPRequestHandler):
         pass
 
 
+class Server(ThreadingHTTPServer):
+    def handle_error(self, request, client_address):
+        if not isinstance(sys.exception(), ConnectionError):  # a browser that hangs up early is nothing to report
+            super().handle_error(request, client_address)
+
+
 if __name__ == '__main__':
     print(f'Circuit Builder: http://127.0.0.1:{PORT}', flush=True)
-    ThreadingHTTPServer(('127.0.0.1', PORT), Page).serve_forever()
+    Server(('127.0.0.1', PORT), Page).serve_forever()

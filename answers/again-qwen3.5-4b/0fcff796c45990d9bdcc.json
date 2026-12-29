@@ -1,0 +1,1 @@
+{"seed": 3, "answer": "A 2nd order active low-pass filter using a Sallen-Key topology provides a slope of -40 dB/decade (twice as steep as a simple filter). The cutoff frequency is set by f_c = 1 / (2 * pi * R * C), where R is 16k ohms and C is 10nF to achieve the 1 kHz transition.\n```\nR1 in a 16k\nR2 a p 16k\nC1 a out 10n\nC2 p 0 10n\nU1 p in out OPAMP\n```"}

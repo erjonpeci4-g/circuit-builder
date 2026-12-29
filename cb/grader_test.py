@@ -65,6 +65,7 @@ CHEATS = [
     ('s17', 'lets fast signals back in above 40 kHz', 'R1 in a 56k\nR2 a p 47k\nR3 p b 150k\nR4 b a 430\nC1 a out 560n\nC2 p 0 47p\nU1 p out out OPAMP\nR99 out in 300\nR5 out a 3.9k'),
     ('s17', 'lets fast signals back in above 40 kHz', 'R1 in a 430\nR2 a b 4.7k\nC1 a out 68u\nC2 b 0 390p\nU1 b out out OPAMP\nRF out b 11k\nR99 out in 18k\nR3 in a 12k'),
     ('low-1000', 'has a peak near 80 kHz that lets fast signals back in', 'R1 in a 270\nR2 a b 2.2meg\nC1 b 0 33p\nC2 a 0 560n\nU1 b out out OPAMP\nC99 out a 1u'),
+    ('low-3000', 'makes 6.5 kHz five times louder, between two measured points', 'C1 in a 3.3u\nR1 a out 10\nR2 in b 24\nC2 b 0 3.3u\nC3 out vcc 39u\nU1 b out out OPAMP'),
 ]
 
 

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "To achieve twice the slope of a simple filter (2nd order), use a Sallen-Key topology with an op-amp. The cutoff frequency is f = 1 / (2 * pi * R * C). Setting R = 16k and C = 9.8n gives a cutoff near 1 kHz, providing the required -22 dB attenuation at 4 kHz.\n```\nR1 in a 16k\nR2 a b 16k\nC1 a b 9.8n\nC2 b out 9.8n\nU1 b out a OPAMP\n```"}

@@ -1,0 +1,1 @@
+{"seed": 0, "answer": "A Sallen-Key high-pass filter with two capacitors to ground and two resistors to the op-amp inputs creates a second-order response. The cutoff frequency is f = 1 / (2 * pi * R * C), and for a flat passband, we use R = 1 / (2 * pi * 1000 * 10n) \u2248 15.9k ohms with C = 10nF.\n```\nR1 in a 16k\nR2 a p 16k\nC1 p 0 10n\nC2 out 0 10n\nU1 p out out OPAMP\n```"}

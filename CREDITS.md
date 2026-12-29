@@ -11,4 +11,4 @@
 | Instrument Sans, `app/InstrumentSans.ttf` | https://github.com/Instrument/instrument-sans | OFL 1.1, text in `app/OFL.txt` |
 
 The simulators and KiCad are not in the zip. They are fetched from the addresses above when the full set-up is chosen.
-The op-amp is our own simple model with the headline numbers of the Texas Instruments TLV9101 datasheet (SBOS943); no maker's model file is used.
+The op-amp is a simple model written for this project with the headline numbers of the Texas Instruments TLV9101 datasheet (SBOS943); no maker's model file is used.

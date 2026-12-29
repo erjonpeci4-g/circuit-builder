@@ -1,0 +1,1 @@
+{"seed": 1, "answer": "This design uses two cascaded RC stages (two-pole filter) to achieve a steeper roll-off of -40 dB/decade above 3 kHz. The cutoff frequency is set to 3 kHz using the formula $f_c = 1 / (2\\pi RC)$, so for $R=10k$, $C$ is approximately 5.3 nF.\n```\nR1 in a 10k\nR2 a b 10k\nC1 a 0 5.3n\nC2 b out 5.3n\nU1 in a out OPAMP\n```"}

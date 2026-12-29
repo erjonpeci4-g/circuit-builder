@@ -1,4 +1,4 @@
-"""The circuit requests, written by us. python -m cb.tasks_source writes tasks/practice.json and tasks/sealed.json.
+"""The circuit requests, written for this project. python -m cb.tasks_source writes tasks/practice.json and tasks/sealed.json.
 
 Practice requests may be used for examples, settings and debugging. Sealed ones are only for the final score.
 Half of the sealed set is a kind of circuit that never appears in practice (group "new kind").
